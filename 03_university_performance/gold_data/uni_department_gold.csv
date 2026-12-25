@@ -1,0 +1,5 @@
+department,students,average_marks,pass_pct,high_risk_students
+Arts,80,60.2,76.3,13
+Commerce,164,59.4,73.2,26
+Computer Science,167,57.5,64.1,41
+Mechanical,89,58.2,68.5,21

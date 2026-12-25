@@ -1,0 +1,2594 @@
+log_id,machine_id,log_date,shift,planned_minutes,downtime_minutes,downtime_reason,units_produced,units_rejected
+L01267,M02,2025-10-01, Morning ,480,47,Machine breakdown,381,20
+L02257,M01,2025-12-12,Morning,480,50,Machine breakdown,380,12
+L02085,M03,29/11/2025,Morning,480,66,Tool change,295,9
+L00080,M08,2025-07-05,Evening,480,94,Material shortage,504,3
+L01291,M06,02/10/2025,Morning,480,52,Material shortage,214,6
+L00365,M07,2025-07-26,Morning,480,10,Material shortage,662,11
+L00063,M08,2025-07-04,Morning,480,42,Material shortage,603,4
+L00141,M07,2025-07-10, Morning ,480,54,Tool change,560,7
+L01221,M03,2025-09-27, Morning ,480,29,Tool change,310,9
+L01103,M08,2025-09-18,MORNING,480,94,Machine breakdown,544,7
+L00172,M06,2025-07-12,Evening,480,44,Power cut,180,8
+L00733,M07,2025-08-22,Morning,480,34,Machine breakdown,610,0
+L00113,M01,2025-07-09,MORNING,480,37,Tool change,424,6
+L00266,M05,2025-07-19,Evening,480,54,Machine breakdown,193,21
+L02410,M05,2025-12-23,Evening,480,70,Machine breakdown,193,11
+L02351,M08,2025-12-18,Morning,480,59,Material shortage,578,2
+X10,M01,2025-08-01,Morning,480,10,Power cut,100,150
+L01874,M01,2025-11-14,Evening,480,56,Tool change,349,10
+L02249,M05,2025-12-11,Morning,480,53,Machine breakdown,181,9
+L00647,M04,16/08/2025,MORNING,480,138,Tool change,229,12
+L00237,M07,17/07/2025,Morning,480,0,,661,4
+L00210,M01,2025-07-16,Evening,480,29,Tool change,396,8
+L00361,M05,26/07/2025,Morning,480,89,Machine breakdown,174,9
+L00205,M07,2025-07-15,Morning,480,31,Material shortage,583,9
+L00049,M01,2025-07-04,Morning,480,27,Tool change,400,6
+L02297,M05,2025-12-15,Morning,480,62,Power cut,186,15
+L00185,M05,2025-07-14,Morning,480,99,Power cut,167,19
+L02259,M02,2025-12-12,Morning,480,94,Power cut,385,13
+L01005,M07,2025-09-11,Morning,480,9,Material shortage,679,9
+L01925,M03,18/11/2025,MORNING,480,70,Tool change,274,4
+L01167,M08,2025-09-23,Morning,480,56,Tool change,553,5
+L01206,M03,2025-09-26,Evening,480,49,Tool change,275,8
+L01303,M04,03/10/2025,Morning,480,82,Machine breakdown,274,15
+L01896,M04,2025-11-15,Evening,480,154,Tool change,216,12
+L00061,M07,2025-07-04,Morning,480,35,Machine breakdown,629,3
+L00643,M02,2025-08-16,Morning,480,56,Power cut,383,6
+L01240,M04,2025-09-29,Evening,480,149,Machine breakdown,227,11
+L00369,M01,2025-07-28,Morning,480,97,Material shortage,354,10
+L02074,M05,2025-11-28,Evening,480,58,Tool change,193,15
+L01528,M04,2025-10-20,Evening,480,137,Tool change,235,9
+L01736,M04,2025-11-04,Evening,480,140,Tool change,227,13
+L01297,M01,2025-10-03,Morning,480,79,Machine breakdown,339,5
+L02034,M01,2025-11-26,Evening,480,64,Power cut,362,10
+L01469,M07,2025-10-15,Morning,480,61,Machine breakdown,542,5
+L01839,M08,2025-11-11,Morning,480,61,Tool change,570,3
+L00527,M08,2025-08-07,Morning,480,20,Tool change,668,5
+L01117,M07,2025-09-19,Morning,480,28,Machine breakdown,622,6
+L01299,M02,2025-10-03,Morning,480,58,Power cut,343,16
+L01051,M06,2025-09-15,Morning,480,20,Power cut,223,7
+L02374,M03,2025-12-20,Evening,480,92,Machine breakdown,280,8
+L02329,M05,2025-12-17,Morning,480,65,Machine breakdown,193,13
+L02139,M06,2025-12-03,Morning,480,109,Machine breakdown,154,9
+L00478,M07,2025-08-04, Evening ,480,58,Machine breakdown,615,4
+L00096,M08,2025-07-07,Evening,480,77,Tool change,555,5
+L02133,M03,2025-12-03,Morning,480,52,Machine breakdown,291,4
+L00019,M02,2025-07-02,MORNING,480,42,Material shortage,376,14
+L00834,M01,2025-08-30,Evening,480,12,Tool change,399,5
+L00538,M05,2025-08-08,Evening,480,93,Operator not available,177,19
+L02518,M03,2025-12-31,Evening,480,62,Material shortage,300,12
+L00432,M08,2025-07-31,Evening,480,96,Tool change,523,2
+L01932,M06,2025-11-18,Evening,480,76,Material shortage,184,5
+L00369,M01,2025-07-28,Morning,480,97,Material shortage,354,10
+L02341,M03,2025-12-18,Morning,480,74,Machine breakdown,287,9
+L01143,M04,22/09/2025,Morning,480,125,Power cut,243,14
+L01003,M06,2025-09-11,Morning,480,45,Power cut,200,14
+L01593,M05,2025-10-24,Morning,480,72,Tool change,178,19
+L02228,M02,2025-12-10,Evening,480,57,Material shortage,384,10
+L00577,M01,2025-08-12,Morning,480,21,Material shortage,435,8
+L02332,M06,17/12/2025,Evening,480,105,Operator not available,168,7
+L00918,M03,2025-09-05,Evening,480,90,Machine breakdown,258,9
+L01236,M02,2025-09-29,Evening,480,51,Machine breakdown,397,11
+L00112,M08,2025-07-08,Evening,480,29,Material shortage,629,4
+L02277,M03,2025-12-13,Morning,480,90,Power cut,265,4
+L00287,M08,2025-07-21,Morning,480,2,Machine breakdown,680,4
+L01248,M08,2025-09-29,Evening,480,46,Machine breakdown,590,10
+L00926,M07,2025-09-05,Evening,480,0,,661,4
+L00103,M04,2025-07-08,Morning,480,129,Power cut,244,9
+L00364,M06,2025-07-26,Evening,480,58,Machine breakdown,194,11
+L02041,M05,26/11/2025,Morning,480,57,Machine breakdown,179,24
+L01612,M06,2025-10-25,Evening,480,61,Machine breakdown,201,6
+L02078,M07,2025-11-28,Evening,480,80,Power cut,515,6
+L00073,M05,05/07/2025,Morning,480,101,Machine breakdown,163,7
+L01470,M07,2025-10-15,Evening,480,12,Machine breakdown,608,4
+L01690,M05,2025-10-31,Evening,480,104,Machine breakdown,156,10
+L00504,M04,2025-08-06,Evening,480,93,Material shortage,260,15
+L02187,M06,2025-12-06,Morning,480,0,,206,6
+L00967,M04,2025-09-09,Morning,480,94,Machine breakdown,269,14
+L01824,M08,2025-11-10,Evening,480,40,Power cut,630,6
+L00356,M02,2025-07-26,Evening,480,68,Tool change,379,10
+L02467,M02,2025-12-27,MORNING,480,38,Power cut,420,16
+L02412,M06,2025-12-23,Evening,480,73,Machine breakdown,191,7
+L01309,M07,03/10/2025,Morning,480,14,Machine breakdown,638,11
+L02461,M07,2025-12-26,Morning,480,42,Machine breakdown,558,4
+L02243,M02,2025-12-11,Morning,480,79,Power cut,363,7
+L02507,M06,2025-12-30,Morning,480,43,Material shortage,192,8
+L02214,M03,2025-12-09,Evening,480,83,Material shortage,264,1
+L01222,M03,2025-09-27,Evening,480,67,Tool change,280,7
+L00138,M05,2025-07-10,Evening,480,136,Machine breakdown,152,8
+L01461,M03,2025-10-15, Morning ,480,85,Operator not available,285,9
+L01773,M07,06/11/2025,MORNING,480,39,Machine breakdown,555,8
+L01330,M01,2025-10-06, Evening ,480,15,Machine breakdown,416,5
+L02395,M06,2025-12-22,Morning,480,59,Machine breakdown,180,12
+L00998,M03,2025-09-11,Evening,480,94,Power cut,257,3
+L02494,M07,2025-12-29,Evening,480,48,Material shortage,586,6
+L01478,M03,2025-10-16,Evening,480,54,Power cut,277,10
+L02483,M02,2025-12-29,Morning,480,44,Material shortage,405,13
+L02429,M07,2025-12-24,Morning,480,50,Machine breakdown,599,5
+L01322,M05,04/10/2025,Evening,480,74,Tool change,175,12
+L01878,M03,2025-11-14,EVENING,480,94,Machine breakdown,263,11
+L02394,M05,2025-12-22,Evening,480,64,Operator not available,183,17
+L00419,M02,2025-07-31,Morning,480,40,Tool change,393,9
+L01855,M08,2025-11-12,Morning,480,15,Machine breakdown,637,10
+L01079,M04,2025-09-17,Morning,480,132,Machine breakdown,231,3
+L01805,M07,2025-11-08, Morning ,480,0,,661,5
+L00616,M04,2025-08-14,Evening,480,155,Power cut,208,14
+L00737,M01,2025-08-23,Morning,480,60,Power cut,366,4
+L01289,M05,02/10/2025,Morning,480,67,Machine breakdown,189,17
+L01515,M06,2025-10-18,Morning,480,28,Machine breakdown,213,7
+L00664,M04,2025-08-18,Evening,480,173,Machine breakdown,199,15
+L00132,M02,2025-07-10,Evening,480,89,Machine breakdown,343,13
+L01873,M01,2025-11-14,Morning,480,25,Material shortage,434,12
+L00961,M01,09/09/2025,Morning,480,37,Machine breakdown,412,11
+L02210,M01,2025-12-09,Evening,480,37,Tool change,394,10
+L01081,M05,2025-09-17,Morning,480,85,Machine breakdown,179,19
+L01989,M03,2025-11-22,Morning,480,55,Machine breakdown,286,10
+L02072,M04,2025-11-28,EVENING,480,130,Tool change,237,7
+L01125,M03,2025-09-20,Morning,480,60,Tool change,275,8
+L00348,M06,2025-07-25,Evening,480,8,Operator not available,209,11
+L01598,M07,2025-10-24,Evening,480,63,Tool change,518,7
+L02431,M08,2025-12-24,Morning,480,30,Tool change,584,4
+L00770,M01,2025-08-26,Evening,480,78,Machine breakdown,339,8
+L01530,M05,2025-10-20,EVENING,480,93,Material shortage,170,13
+L02493,M07,2025-12-29,Morning,480,18,Machine breakdown,627,10
+L01988,M02,22/11/2025, Evening ,480,7,Tool change,458,10
+L00530,M01,2025-08-08,Evening,480,80,Tool change,395,7
+L01358,M07,2025-10-07,Evening,480,60,Material shortage,573,4
+L02299,M06,2025-12-15,Morning,480,54,Power cut,190,9
+L01560,M04,22/10/2025,Evening,480,108,Tool change,272,22
+L02336,M08,2025-12-17,Evening,480,61,Machine breakdown,617,6
+L00607,M08,2025-08-13,Morning,480,41,Material shortage,540,6
+L01940,M02,2025-11-19, Evening ,480,74,Tool change,362,13
+L02373,M03,20/12/2025, Morning ,480,71,Machine breakdown,281,11
+L01638,M03,2025-10-28,Evening,480,90,Material shortage,260,13
+L01669,M03,2025-10-30, Morning ,480,39,Machine breakdown,312,14
+L01745,M01,2025-11-05,Morning,480,29,Material shortage,390,5
+L01933,M07,2025-11-18,MORNING,480,38,Material shortage,617,9
+L01255,M04,2025-09-30,Morning,480,112,Tool change,236,14
+L01168,M08,2025-09-23,Evening,480,82,Power cut,559,5
+L01446,M03,2025-10-14, Evening ,480,66,Material shortage,288,8
+L00650,M05,2025-08-16,Evening,480,100,Machine breakdown,167,12
+L01369,M05,2025-10-08,Morning,480,55,Machine breakdown,188,18
+L00847,M08,2025-08-30,Morning,480,22,Machine breakdown,603,7
+L02019,M02,2025-11-25,Morning,480,8,Material shortage,416,11
+L00585,M05,2025-08-12,Morning,480,69,Tool change,159,12
+L01829,M03,2025-11-11, Morning ,480,71,Machine breakdown,267,4
+L01883,M06,2025-11-14,MORNING,480,40,Material shortage,196,7
+L00281,M05,2025-07-21,Morning,480,70,Machine breakdown,205,19
+L00241,M01,2025-07-18,Morning,480,25,Material shortage,412,8
+L01634,M01,2025-10-28, Evening ,480,65,Machine breakdown,347,7
+L02188,M06,2025-12-06,Evening,480,73,Operator not available,173,8
+L00935,M04,2025-09-06,Morning,480,150,Machine breakdown,211,12
+L01112,M04,2025-09-19, Evening ,480,142,Material shortage,218,8
+L01428,M02,2025-10-13, Evening ,480,102,Machine breakdown,316,7
+L00015,M08,01/07/2025,Morning,480,56,Machine breakdown,575,3
+L00892,M06,2025-09-03,Evening,480,54,Material shortage,199,8
+L01520,M08,18/10/2025,Evening,480,56,Material shortage,528,7
+L01463,M04,2025-10-15,Morning,480,130,Material shortage,235,10
+L00565,M03,2025-08-11,Morning,480,101,Material shortage,256,9
+L01126,M03,20/09/2025,Evening,480,55,Power cut,307,8
+L00143,M08,2025-07-10,Morning,480,56,Operator not available,591,2
+L01156,M02,2025-09-23,Evening,480,75,Machine breakdown,388,9
+L00085,M03,2025-07-07,Morning,480,71,Machine breakdown,300,9
+L01733,M03,2025-11-04,Morning,480,57,Power cut,278,9
+L01574,M03,2025-10-23,EVENING,480,93,Power cut,277,15
+L00222,M07,16/07/2025,Evening,480,47,Material shortage,570,6
+L01280,M08,2025-10-01,Evening,480,117,Material shortage,501,4
+L00279,M04,21/07/2025,Morning,480,90,Material shortage,272,12
+L01353,M05,2025-10-07,Morning,480,86,Material shortage,167,18
+L00482,M01,2025-08-05,Evening,480,29,Machine breakdown,409,11
+L02098,M01,2025-12-01,Evening,480,36,Tool change,392,7
+L01062,M03,2025-09-16,Evening,480,61,Machine breakdown,281,12
+L01991,M04,2025-11-22,Morning,480,121,Material shortage,244,14
+L01427,M02,2025-10-13,Morning,480,28,Operator not available,418,6
+L01730,M01,2025-11-04,Evening,480,92,Tool change,367,5
+L00628,M02,2025-08-15,Evening,480,104,Machine breakdown,333,12
+L00557,M07,2025-08-09,MORNING,480,14,Machine breakdown,660,5
+L00985,M05,2025-09-10,Morning,480,75,Machine breakdown,189,13
+L00363,M06,2025-07-26,Morning,480,105,Power cut,177,8
+L01982,M07,2025-11-21,Evening,480,60,Machine breakdown,569,4
+L01600,M08,2025-10-24,Evening,480,74,Operator not available,548,6
+L01394,M01,2025-10-10, Evening ,480,59,Tool change,356,10
+L01962,M05,20/11/2025,Evening,480,84,Tool change,179,23
+L00771,M02,2025-08-26,Morning,480,79,Operator not available,373,11
+L02313,M05,2025-12-16,Morning,480,84,Machine breakdown,182,16
+L00355,M02,2025-07-26,Morning,480,34,Tool change,425,10
+L02471,M04,2025-12-27,Morning,480,145,Operator not available,214,20
+L01934,M07,2025-11-18,Evening,480,41,Material shortage,572,6
+L00342,M03,2025-07-25,Evening,480,80,Machine breakdown,244,7
+L00473,M05,2025-08-04,Morning,480,82,Material shortage,178,17
+L00005,M03,2025-07-01,Morning,480,64,Machine breakdown,261,7
+L01678,M07,2025-10-30,Evening,480,18,Machine breakdown,603,6
+L01254,M03,2025-09-30,Evening,480,98,Material shortage,240,9
+L00646,M03,2025-08-16,Evening,480,75,Material shortage,274,6
+L00099,M02,08/07/2025,MORNING,480,3,Material shortage,420,10
+L02125,M07,2025-12-02,Morning,480,0,,651,10
+L02385,M01,2025-12-22,Morning,480,27,Tool change,388,9
+L00094,M07,2025-07-07,Evening,480,9,Machine breakdown,616,6
+L01947,M06,2025-11-19,Morning,480,46,Power cut,207,11
+L01630,M07,2025-10-27,Evening,480,47,Tool change,547,6
+L00038,M03,2025-07-03,Evening,480,50,Tool change,288,7
+L01703,M04,2025-11-01,Morning,480,127,Power cut,233,12
+L01897,M05,2025-11-15,Morning,480,53,Material shortage,184,14
+L01265,M01,2025-10-01,Morning,480,2,Tool change,409,8
+L01957,M03,2025-11-20,Morning,480,64,Power cut,292,5
+L00944,M08,2025-09-06,Evening,480,48,Machine breakdown,580,5
+L00069,M03,2025-07-05,Morning,480,35,Material shortage,306,10
+L02392,M04,2025-12-22,Evening,480,124,Tool change,230,5
+L00464,M08,2025-08-02,EVENING,480,60,Machine breakdown,557,2
+L02369,M01,2025-12-20,MORNING,480,28,Machine breakdown,379,8
+L01622,M03,2025-10-27,Evening,480,89,Material shortage,271,8
+L01541,M03,21/10/2025,MORNING,480,52,Material shortage,302,10
+L01070,M07,2025-09-16,Evening,480,44,Machine breakdown,586,10
+L02004,M02,2025-11-24,Evening,480,29,Material shortage,416,14
+L01920,M08,2025-11-17,Evening,480,77,Machine breakdown,484,2
+L01490,M01,17/10/2025,Evening,480,22,Machine breakdown,388,6
+L00898,M01,2025-09-04,Evening,480,47,Machine breakdown,391,8
+L01939,M02,2025-11-19,Morning,480,46,Power cut,412,10
+L01820,M06,2025-11-10,Evening,480,40,Machine breakdown,215,14
+L00810,M05,2025-08-28,Evening,480,78,Machine breakdown,179,22
+L01462,M03,2025-10-15,Evening,480,88,Machine breakdown,288,5
+L00070,M03,05/07/2025,Evening,480,111,Material shortage,238,8
+L00264,M04,2025-07-19,Evening,480,138,Material shortage,228,9
+L01643,M06,2025-10-28,Morning,480,41,Operator not available,181,11
+L01471,M08,2025-10-15,Morning,480,29,Machine breakdown,651,6
+L02456,M04,2025-12-26,Evening,480,141,Machine breakdown,248,13
+L00477,M07,2025-08-04,Morning,480,44,Machine breakdown,596,9
+L00313,M05,2025-07-23,Morning,480,55,Tool change,191,10
+L01981,M07,21/11/2025,Morning,480,39,Material shortage,604,5
+L02343,M04,2025-12-18,Morning,480,165,Tool change,212,11
+L01865,M05,2025-11-13,Morning,480,79,Tool change,192,14
+L00736,M08,2025-08-22,Evening,480,99,Material shortage,528,1
+L00991,M08,2025-09-10,Morning,480,31,Machine breakdown,591,10
+L00682,M05,2025-08-19,Evening,480,44,Power cut,184,12
+L01893,M03,2025-11-15,Morning,480,79,Power cut,288,8
+L02470,M03,2025-12-27,Evening,480,66,Material shortage,274,16
+L02264,M04,2025-12-12,Evening,480,153,Machine breakdown,223,20
+L00231,M04,2025-07-17,Morning,480,133,Material shortage,231,10
+L00666,M05,2025-08-18,Evening,480,98,Material shortage,173,14
+L01496,M04,2025-10-17,Evening,480,98,Machine breakdown,271,18
+L01913,M05,2025-11-17,Morning,480,91,Machine breakdown,171,14
+L01767,M04,2025-11-06,Morning,480,117,Machine breakdown,258,18
+L01662,M07,29/10/2025,Evening,480,46,Machine breakdown,544,6
+L02209,M01,09/12/2025, Morning ,480,59,Machine breakdown,379,7
+L01521,M01,2025-10-20,Morning,480,0,,433,8
+L00427,M06,31/07/2025,Morning,480,39,Operator not available,192,9
+L01258,M05,2025-09-30,Evening,480,58,Operator not available,193,13
+L02443,M06,25/12/2025,Morning,480,20,Power cut,208,5
+L00640,M08,15/08/2025,Evening,480,17,Tool change,553,6
+L00195,M02,2025-07-15,Morning,480,72,Material shortage,361,14
+L01858,M01,2025-11-13,Evening,480,42,Material shortage,414,10
+L01177,M05,2025-09-24,Morning,480,85,Material shortage,166,8
+L00102,M03,2025-07-08,Evening,480,58,Material shortage,285,8
+L00955,M06,2025-09-08,Morning,480,5,Machine breakdown,216,11
+L01229,M07,2025-09-27,Morning,480,42,Operator not available,587,8
+L01986,M01,2025-11-22,Evening,480,36,Machine breakdown,385,3
+L01704,M04,2025-11-01,Evening,480,189,Machine breakdown,199,9
+L02036,M02,2025-11-26,Evening,480,63,Material shortage,404,7
+L02365,M07,2025-12-19,Morning,480,2,Material shortage,641,3
+L01232,M08,2025-09-27,Evening,480,75,Power cut,529,6
+L00924,M06,2025-09-05,Evening,480,98,Machine breakdown,174,6
+L00653,M07,2025-08-16,Morning,480,69,Operator not available,563,2
+X9,M01,2025-08-01,Morning,480,600,Power cut,100,0
+L00233,M05,2025-07-17, Morning ,480,55,Machine breakdown,187,13
+L00512,M08,2025-08-06,Evening,480,35,Operator not available,560,5
+L01731,M02,04/11/2025,Morning,480,69,Machine breakdown,377,5
+L01149,M07,22/09/2025,Morning,480,50,Tool change,581,3
+L02227,M02,2025-12-10,Morning,480,44,Material shortage,378,15
+L00929,M01,2025-09-06,Morning,480,47,Material shortage,355,3
+L00505,M05,2025-08-06,Morning,480,26,Tool change,217,18
+L01124,M02,2025-09-20,Evening,480,27,Tool change,407,13
+L01163,M06,2025-09-23,Morning,480,0,,214,10
+L00274,M01,2025-07-21,Evening,480,59,Machine breakdown,387,9
+L00131,M02,10/07/2025, Morning ,480,71,Operator not available,341,12
+L02232,M04,2025-12-10,Evening,480,132,Machine breakdown,239,11
+L00644,M02,2025-08-16,Evening,480,52,Machine breakdown,359,13
+L01916,M06,2025-11-17,Evening,480,72,Material shortage,179,4
+L02430,M07,2025-12-24,Evening,480,67,Tool change,603,7
+L00516,M02,07/08/2025, Evening ,480,63,Tool change,352,10
+L02251,M06,2025-12-11,MORNING,480,0,,212,7
+L00200,M04,15/07/2025, Evening ,480,140,Power cut,231,12
+L00808,M04,2025-08-28,Evening,480,111,Material shortage,259,13
+L02185,M05,2025-12-06,Morning,480,41,Machine breakdown,190,14
+L00542,M07,2025-08-08,Evening,480,101,Power cut,517,3
+L02153,M05,2025-12-04,Morning,480,40,Material shortage,197,18
+L01697,M01,2025-11-01,Morning,480,53,Machine breakdown,379,3
+L02204,M06,08/12/2025,Evening,480,70,Machine breakdown,175,6
+L01811,M02,2025-11-10,Morning,480,51,Machine breakdown,414,14
+L01055,M08,2025-09-15,MORNING,480,70,Machine breakdown,576,2
+L00943,M08,2025-09-06,Morning,480,32,Material shortage,579,4
+L00077,M07,2025-07-05,Morning,480,72,Machine breakdown,491,4
+L01197,M07,2025-09-25,Morning,480,37,Machine breakdown,556,3
+L01892,M02,2025-11-15,Evening,480,64,Tool change,385,11
+L00587,M06,2025-08-12,Morning,480,46,Machine breakdown,199,5
+L00602,M05,2025-08-13,Evening,480,63,Tool change,192,12
+L01027,M02,2025-09-13,Morning,480,6,Material shortage,437,12
+L00729,M05,2025-08-22,Morning,480,70,Machine breakdown,178,14
+L02526,M07,2025-12-31,Evening,480,77,Power cut,552,9
+L01769,M05,2025-11-06,Morning,480,60,Material shortage,194,14
+L00696,M04,2025-08-20,Evening,480,138,Machine breakdown,238,10
+L01771,M06,2025-11-06, Morning ,480,24,Machine breakdown,197,7
+L00104,M04,2025-07-08,Evening,480,152,Machine breakdown,212,8
+L00840,M04,30/08/2025,Evening,480,129,Operator not available,236,19
+L01728,M08,2025-11-03,Evening,480,53,Machine breakdown,552,8
+L01640,M04,2025-10-28,Evening,480,132,Machine breakdown,258,9
+L01135,M08,20/09/2025,Morning,480,19,Power cut,625,9
+L01573,M03,2025-10-23,Morning,480,77,Material shortage,282,12
+L01278,M07,2025-10-01,Evening,480,61,Material shortage,549,4
+L01683,M02,2025-10-31, Morning ,480,30,Material shortage,399,12
+L01007,M08,2025-09-11,Morning,480,74,Machine breakdown,575,7
+L01627,M06,27/10/2025,Morning,480,69,Machine breakdown,196,6
+L00111,M08,2025-07-08,MORNING,480,3,Material shortage,642,5
+L00754,M01,2025-08-25,Evening,480,76,Machine breakdown,353,1
+L02106,M05,2025-12-01,Evening,480,100,Machine breakdown,171,7
+L01844,M02,12/11/2025,Evening,480,0,,403,13
+L00511,M08,2025-08-06,Morning,480,45,Material shortage,620,5
+L00982,M03,2025-09-10,Evening,480,93,Machine breakdown,259,11
+L01331,M02,2025-10-06,MORNING,480,53,Tool change,400,13
+L00588,M06,2025-08-12,Evening,480,33,Machine breakdown,210,13
+L01115,M06,2025-09-19,Morning,480,21,Material shortage,199,9
+L01067,M06,2025-09-16,Morning,480,57,Material shortage,183,7
+L02523,M06,2025-12-31,Morning,480,82,Material shortage,178,6
+L01591,M04,24/10/2025,Morning,480,87,Machine breakdown,271,12
+L00064,M08,2025-07-04,Evening,480,67,Material shortage,551,9
+L01388,M06,2025-10-09,Evening,480,77,Material shortage,185,6
+L01901,M07,2025-11-15,Morning,480,59,Machine breakdown,546,4
+L02328,M04,2025-12-17,Evening,480,103,Power cut,262,19
+L00083,M02,07/07/2025,Morning,480,42,Machine breakdown,412,16
+L00678,M03,2025-08-19,Evening,480,55,Tool change,307,11
+L01861,M03,2025-11-13,Morning,480,56,Power cut,257,3
+L02315,M06,2025-12-16,Morning,480,65,Material shortage,171,6
+L02421,M03,2025-12-24,Morning,480,71,Machine breakdown,272,5
+L00558,M07,2025-08-09,Evening,480,15,Machine breakdown,697,8
+L00921,M05,2025-09-05,Morning,480,57,Material shortage,182,14
+L01631,M08,2025-10-27,Morning,480,59,Machine breakdown,588,9
+L01578,M05,2025-10-23,Evening,480,50,Tool change,189,12
+L01732,M02,04/11/2025,Evening,480,48,Machine breakdown,380,8
+L01551,M08,21/10/2025,Morning,480,22,Tool change,635,3
+L02043,M06,2025-11-26,Morning,480,21,Power cut,209,6
+L01517,M07,18/10/2025,Morning,480,25,Material shortage,638,1
+L01821,M07,2025-11-10,Morning,480,23,Material shortage,627,3
+L00941,M07,2025-09-06,Morning,480,0,,663,10
+L00973,M07,2025-09-09,MORNING,480,0,,642,5
+L00055,M04,04/07/2025, Morning ,480,100,Material shortage,268,9
+L01153,M01,2025-09-23,Morning,480,25,Machine breakdown,398,4
+L00978,M01,2025-09-10,Evening,480,54,Machine breakdown,363,6
+L02524,M06,2025-12-31,Evening,480,37,Material shortage,203,7
+L00862,M07,2025-09-01,Evening,480,20,Tool change,626,12
+L01748,M02,2025-11-05,Evening,480,32,Tool change,406,18
+L01090,M01,2025-09-18,EVENING,480,84,Machine breakdown,347,9
+L01772,M06,2025-11-06,Evening,480,33,Tool change,202,5
+L01416,M04,11/10/2025,Evening,480,171,Machine breakdown,220,14
+L01546,M05,2025-10-21,Evening,480,34,Machine breakdown,199,14
+L01965,M07,2025-11-20,Morning,480,27,Tool change,637,6
+L00786,M01,2025-08-27,Evening,480,79,Machine breakdown,357,7
+L00130,M01,2025-07-10,Evening,480,33,Power cut,400,8
+L02445,M07,2025-12-25,Morning,480,20,Machine breakdown,655,7
+L01572,M02,2025-10-23,Evening,480,94,Machine breakdown,339,5
+L00217,M05,2025-07-16,Morning,480,60,Machine breakdown,178,13
+L01399,M04,10/10/2025,Morning,480,105,Tool change,254,10
+L02346,M05,2025-12-18,Evening,480,107,Machine breakdown,161,24
+L00757,M03,2025-08-25,MORNING,480,44,Machine breakdown,288,5
+L00552,M04,2025-08-09,Evening,480,165,Operator not available,207,4
+L00623,M08,2025-08-14,Morning,480,55,Power cut,599,10
+L01178,M05,2025-09-24,EVENING,480,83,Machine breakdown,181,13
+L01088,M08,2025-09-17,Evening,480,30,Machine breakdown,607,7
+L00672,M08,2025-08-18,Evening,480,67,Tool change,576,4
+L02090,M05,2025-11-29,Evening,480,113,Power cut,153,19
+L02399,M08,22/12/2025,Morning,480,91,Material shortage,529,9
+L01209,M05,2025-09-26,Morning,480,54,Tool change,180,11
+L01568,M08,2025-10-22,Evening,480,61,Machine breakdown,551,5
+L00324,M02,2025-07-24,EVENING,480,14,Material shortage,396,14
+L00586,M05,2025-08-12,Evening,480,109,Tool change,176,16
+L01926,M03,2025-11-18,Evening,480,44,Machine breakdown,282,11
+L00242,M01,18/07/2025,Evening,480,67,Power cut,322,9
+L00965,M03,2025-09-09,Morning,480,94,Material shortage,257,3
+L02247,M04,2025-12-11,Morning,480,114,Tool change,238,10
+L02319,M08,2025-12-16,Morning,480,66,Material shortage,538,8
+L01266,M01,01/10/2025,Evening,480,52,Machine breakdown,414,11
+L00912,M08,2025-09-04,Evening,480,60,Operator not available,595,9
+L00684,M06,2025-08-19,Evening,480,61,Machine breakdown,190,15
+L01924,M02,2025-11-18,Evening,480,64,Machine breakdown,375,13
+L00887,M04,2025-09-03,MORNING,480,81,Machine breakdown,274,15
+L00357,M03,2025-07-26,Morning,480,45,Material shortage,268,12
+L01487,M08,16/10/2025,MORNING,480,53,Machine breakdown,594,3
+L01491,M02,2025-10-17,Morning,480,18,Machine breakdown,438,5
+L02013,M07,2025-11-24,Morning,480,82,Machine breakdown,569,6
+L02377,M05,20/12/2025,Morning,480,58,Operator not available,181,15
+L02223,M08,2025-12-09,Morning,480,37,Operator not available,651,3
+L00521,M05,2025-08-07,Morning,480,88,Material shortage,160,11
+L00158,M07,2025-07-11,Evening,480,34,Machine breakdown,592,4
+L01737,M05,2025-11-04,Morning,480,62,Material shortage,204,14
+L01142,M03,2025-09-22,Evening,480,60,Machine breakdown,279,9
+L00201,M05,2025-07-15,MORNING,480,33,Tool change,196,16
+L01763,M02,2025-11-06,Morning,480,73,Machine breakdown,347,11
+L02485,M03,2025-12-29,Morning,480,37,Operator not available,318,9
+L02520,M04,2025-12-31,Evening,480,126,Tool change,241,10
+L00181,M03,2025-07-14,Morning,480,54,Tool change,289,14
+L00350,M07,2025-07-25,Evening,480,71,Power cut,574,5
+L00457,M05,2025-08-02,Morning,480,113,Machine breakdown,172,7
+L00905,M05,2025-09-04,Morning,480,31,Machine breakdown,191,17
+L02492,M06,2025-12-29,Evening,480,95,Material shortage,177,10
+L01383,M04,2025-10-09,Morning,480,148,Tool change,219,7
+L02424,M04,2025-12-24,Evening,480,155,Tool change,231,20
+L01537,M01,2025-10-21,Morning,480,16,Tool change,410,11
+L00995,M02,2025-09-11,Morning,480,0,,470,20
+L01561,M05,22/10/2025,Morning,480,61,Tool change,188,23
+L00330,M05,2025-07-24,Evening,480,77,Machine breakdown,180,9
+L02387,M02,2025-12-22,Morning,480,57,Machine breakdown,398,15
+L00345,M05,2025-07-25,Morning,480,92,Power cut,190,17
+L00260,M02,2025-07-19, Evening ,480,39,Material shortage,380,13
+L01224,M04,2025-09-27, Evening ,480,144,Machine breakdown,213,10
+L00219,M06,2025-07-16,Morning,480,4,Machine breakdown,212,15
+L02408,M04,2025-12-23,EVENING,480,158,Operator not available,212,11
+L00502,M03,06/08/2025,Evening,480,39,Machine breakdown,306,11
+L02032,M08,2025-11-25,Evening,480,76,Material shortage,549,7
+L02021,M03,25/11/2025,Morning,480,6,Power cut,333,15
+L02306,M01,2025-12-16,Evening,480,81,Material shortage,322,4
+L00373,M03,2025-07-28,Morning,480,22,Material shortage,326,13
+L00295,M04,2025-07-22,Morning,480,136,Power cut,239,13
+L01354,M05,2025-10-07,Evening,480,68,Power cut,192,21
+L01382,M03,09/10/2025,Evening,480,77,Machine breakdown,274,9
+L02525,M07,2025-12-31,Morning,480,0,,656,7
+L01688,M04,2025-10-31,Evening,480,151,Material shortage,229,10
+L00787,M02,27/08/2025,Morning,480,70,Tool change,403,13
+L02505,M05,2025-12-30,Morning,480,78,Power cut,172,11
+L00489,M05,2025-08-05,MORNING,480,57,Machine breakdown,198,15
+L01131,M06,2025-09-20, Morning ,480,55,Tool change,184,12
+L00735,M08,2025-08-22,Morning,480,69,Machine breakdown,539,1
+L02475,M06,2025-12-27,MORNING,480,21,Machine breakdown,212,7
+L00317,M07,2025-07-23,Morning,480,0,,641,5
+L00826,M05,2025-08-29,Evening,480,62,Power cut,187,13
+L00271,M08,19/07/2025,Morning,480,76,Operator not available,540,2
+L01004,M06,11/09/2025,Evening,480,66,Power cut,195,10
+L00708,M02,2025-08-21,Evening,480,55,Machine breakdown,387,12
+L01249,M01,30/09/2025,Morning,480,50,Machine breakdown,402,9
+L01456,M08,2025-10-14,Evening,480,90,Machine breakdown,547,5
+L00495,M08,2025-08-05,Morning,480,56,Material shortage,575,1
+L01753,M05,2025-11-05,Morning,480,63,Material shortage,193,18
+L01497,M05,2025-10-17,Morning,480,68,Machine breakdown,186,14
+L01315,M02,2025-10-04,Morning,480,66,Power cut,412,12
+L01994,M05,2025-11-22,Evening,480,53,Machine breakdown,206,19
+L02366,M07,2025-12-19,Evening,480,41,Machine breakdown,570,8
+L00531,M02,2025-08-08, Morning ,480,23,Operator not available,401,13
+L00283,M06,2025-07-21,Morning,480,70,Machine breakdown,196,6
+L00186,M05,2025-07-14,EVENING,480,90,Operator not available,187,16
+L00740,M02,2025-08-23,Evening,480,99,Machine breakdown,346,6
+L00962,M01,2025-09-09,Evening,480,40,Machine breakdown,392,6
+L01903,M08,2025-11-15, Morning ,480,61,Tool change,525,2
+L02224,M08,2025-12-09,Evening,480,46,Tool change,569,5
+L00788,M02,2025-08-27,Evening,480,23,Material shortage,424,16
+L00832,M08,2025-08-29, Evening ,480,21,Tool change,631,7
+L01032,M04,2025-09-13,Evening,480,146,Material shortage,222,12
+L01098,M05,2025-09-18,Evening,480,100,Tool change,182,15
+L02044,M06,26/11/2025,Evening,480,82,Tool change,186,4
+L02252,M06,11/12/2025,Evening,480,20,Tool change,214,10
+L02258,M01,2025-12-12,EVENING,480,71,Tool change,372,10
+L02375,M04,2025-12-20,Morning,480,144,Machine breakdown,235,5
+L02176,M08,2025-12-05,Evening,480,31,Operator not available,628,5
+L01590,M03,24/10/2025,Evening,480,36,Machine breakdown,297,12
+L02096,M08,2025-11-29,Evening,480,71,Tool change,531,1
+L01191,M04,2025-09-25,Morning,480,134,Machine breakdown,247,13
+L00954,M05,2025-09-08,Evening,480,81,Power cut,181,15
+L02342,M03,2025-12-18,Evening,480,98,Material shortage,277,13
+L00799,M08,2025-08-27,Morning,480,30,Machine breakdown,603,10
+L01298,M01,2025-10-03,Evening,480,72,Power cut,383,7
+L01316,M02,2025-10-04,Evening,480,61,Tool change,389,14
+L01290,M05,2025-10-02,Evening,480,91,Material shortage,181,15
+L00615,M04,2025-08-14,Morning,480,125,Tool change,242,11
+L02020,M02,2025-11-25,Evening,480,39,Machine breakdown,390,13
+L01995,M06,22/11/2025,Morning,480,47,Machine breakdown,200,8
+L01746,M01,05/11/2025,Evening,480,56,Tool change,359,7
+L01105,M01,2025-09-19,Morning,480,9,Machine breakdown,391,9
+L02058,M05,2025-11-27,EVENING,480,60,Tool change,187,19
+L00977,M01,2025-09-10,Morning,480,0,,442,13
+L01657,M05,2025-10-29,Morning,480,60,Material shortage,175,13
+L01698,M01,2025-11-01,Evening,480,50,Tool change,377,2
+L02174,M07,2025-12-05,Evening,480,18,Power cut,603,5
+L00469,M03,2025-08-04,Morning,480,16,Machine breakdown,320,9
+L00599,M04,2025-08-13,Morning,480,82,Power cut,274,14
+L01441,M01,2025-10-14,Morning,480,25,Operator not available,412,5
+L02504,M04,2025-12-30,Evening,480,127,Power cut,240,7
+L02246,M03,11/12/2025,EVENING,480,71,Tool change,272,13
+L02062,M07,2025-11-27,EVENING,480,70,Machine breakdown,560,5
+L02146,M01,2025-12-04,Evening,480,52,Material shortage,397,8
+L02212,M02,2025-12-09,Evening,480,94,Machine breakdown,367,8
+L00311,M04,2025-07-23,Morning,480,150,Power cut,244,12
+L02285,M07,2025-12-13,Morning,480,30,Material shortage,575,5
+L01295,M08,02/10/2025,Morning,480,64,Machine breakdown,603,9
+L00288,M08,21/07/2025,Evening,480,60,Material shortage,579,4
+L02042,M05,26/11/2025, Evening ,480,73,Machine breakdown,181,15
+L02420,M02,2025-12-24,Evening,480,48,Machine breakdown,388,13
+L00051,M02,04/07/2025,Morning,480,60,Machine breakdown,387,9
+L00785,M01,2025-08-27,Morning,480,10,Machine breakdown,390,8
+L01554,M01,2025-10-22, Evening ,480,77,Material shortage,365,10
+L01522,M01,2025-10-20,EVENING,480,48,Machine breakdown,413,7
+L02458,M05,2025-12-26,Evening,480,97,Machine breakdown,179,16
+L01172,M02,2025-09-24,Evening,480,46,Tool change,378,8
+L01734,M03,2025-11-04,Evening,480,80,Material shortage,275,8
+L00306,M01,2025-07-23,Evening,480,43,Tool change,398,6
+L00316,M06,2025-07-23,Evening,480,65,Machine breakdown,189,6
+L00745,M05,2025-08-23,Morning,480,44,Operator not available,193,17
+L00072,M04,2025-07-05,Evening,480,114,Material shortage,268,17
+L00309,M03,2025-07-23,Morning,480,15,Power cut,348,10
+L02221,M07,2025-12-09,Morning,480,0,,633,8
+L01946,M05,2025-11-19,Evening,480,80,Tool change,171,17
+L01614,M07,2025-10-25,Evening,480,33,Material shortage,601,8
+L02308,M02,2025-12-16,Evening,480,54,Machine breakdown,381,11
+L02305,M01,2025-12-16,Morning,480,0,,426,17
+L00335,M08,2025-07-24,Morning,480,72,Material shortage,571,6
+L00124,M06,2025-07-09,Evening,480,79,Machine breakdown,188,7
+L00910,M07,2025-09-04,Evening,480,17,Machine breakdown,646,7
+L02027,M06,25/11/2025,Morning,480,66,Machine breakdown,180,7
+L01714,M01,2025-11-03,Evening,480,45,Machine breakdown,373,8
+L02082,M01,29/11/2025,EVENING,480,62,Machine breakdown,385,7
+L01557,M03,2025-10-22,Morning,480,83,Machine breakdown,256,5
+L01069,M07,16/09/2025,Morning,480,35,Operator not available,599,11
+L01175,M04,2025-09-24,Morning,480,91,Operator not available,276,13
+L02290,M01,2025-12-15,Evening,480,52,Operator not available,380,6
+L01655,M04,2025-10-29,Morning,480,125,Operator not available,234,14
+L02250,M05,2025-12-11,Evening,480,94,Machine breakdown,176,16
+L01186,M01,2025-09-25,Evening,480,30,Material shortage,414,6
+L01119,M08,2025-09-19,Morning,480,30,Tool change,614,7
+L01742,M07,2025-11-04,Evening,480,31,Material shortage,659,6
+L00037,M03,2025-07-03,Morning,480,67,Material shortage,264,10
+L00843,M06,2025-08-30,Morning,480,0,,206,11
+L01323,M06,2025-10-04,Morning,480,33,Machine breakdown,207,3
+L00777,M05,2025-08-26,Morning,480,29,Machine breakdown,199,17
+L00601,M05,2025-08-13,MORNING,480,52,Power cut,192,15
+L01188,M02,2025-09-25, Evening ,480,61,Machine breakdown,376,8
+L02380,M06,2025-12-20,Evening,480,30,Machine breakdown,205,4
+L02432,M08,24/12/2025,Evening,480,23,Tool change,591,2
+L01099,M06,2025-09-18,Morning,480,25,Machine breakdown,198,7
+L01735,M04,2025-11-04,Morning,480,119,Material shortage,223,6
+L01012,M02,2025-09-12,Evening,480,72,Machine breakdown,356,13
+L01344,M08,06/10/2025,Evening,480,93,Machine breakdown,510,4
+L01641,M05,2025-10-28,Morning,480,47,Machine breakdown,199,16
+L00273,M01,2025-07-21,Morning,480,75,Tool change,391,7
+L02321,M01,17/12/2025,Morning,480,6,Tool change,449,8
+L00837,M03,30/08/2025,Morning,480,57,Machine breakdown,258,8
+L01311,M08,2025-10-03,Morning,480,43,Operator not available,638,6
+L00167,M04,2025-07-12,Morning,480,124,Tool change,250,11
+L01610,M05,25/10/2025,Evening,480,126,Operator not available,161,10
+L02363,M06,2025-12-19,Morning,480,59,Machine breakdown,166,3
+L01525,M03,2025-10-20,MORNING,480,75,Material shortage,274,3
+L02000,M08,2025-11-22,Evening,480,62,Material shortage,528,3
+L00957,M07,2025-09-08,Morning,480,0,,653,5
+L02325,M03,2025-12-17, Morning ,480,55,Material shortage,295,7
+L02121,M05,2025-12-02,Morning,480,80,Machine breakdown,178,22
+L00600,M04,2025-08-13, Evening ,480,123,Machine breakdown,254,12
+L00708,M02,2025-08-21,Evening,480,55,Machine breakdown,387,12
+L00852,M02,2025-09-01,Evening,480,70,Operator not available,374,8
+L00828,M06,2025-08-29,Evening,480,67,Power cut,186,9
+L02338,M01,2025-12-18,EVENING,480,70,Machine breakdown,361,4
+L01273,M05,2025-10-01,Morning,480,66,Power cut,180,12
+L01107,M02,2025-09-19,Morning,480,56,Machine breakdown,349,10
+L01380,M02,2025-10-09,EVENING,480,89,Tool change,320,8
+L01973,M03,2025-11-21,Morning,480,78,Machine breakdown,271,10
+L01527,M04,2025-10-20,Morning,480,142,Machine breakdown,225,12
+L02337,M01,18/12/2025,Morning,480,48,Power cut,427,3
+X7,M01,2025-08-01,Morning,480,600,Power cut,100,0
+L00817,M01,2025-08-29,Morning,480,0,,440,6
+L02262,M03,2025-12-12,Evening,480,55,Operator not available,263,7
+L00216,M04,2025-07-16,EVENING,480,64,Power cut,273,14
+L02460,M06,26/12/2025,Evening,480,90,Tool change,183,9
+L01477,M03,2025-10-16,Morning,480,52,Tool change,286,10
+L01812,M02,2025-11-10,Evening,480,53,Machine breakdown,395,11
+L01268,M02,2025-10-01,Evening,480,97,Machine breakdown,342,9
+L01719,M04,2025-11-03,Morning,480,118,Material shortage,261,16
+L01954,M01,2025-11-20,Evening,480,39,Power cut,396,14
+L01544,M04,21/10/2025,Evening,480,152,Operator not available,212,11
+L00460,M06,2025-08-02,Evening,480,34,Machine breakdown,200,7
+L00035,M02,2025-07-03,Morning,480,69,Tool change,385,9
+L01653,M03,2025-10-29,Morning,480,59,Power cut,265,4
+L00543,M08,08/08/2025,Morning,480,0,,585,8
+L00632,M04,2025-08-15,Evening,480,131,Power cut,221,2
+L00270,M07,2025-07-19, Evening ,480,50,Operator not available,596,6
+L00257,M01,2025-07-19,Morning,480,32,Tool change,406,9
+L00371,M02,2025-07-28,Morning,480,69,Power cut,349,16
+L00081,M01,2025-07-07, Morning ,480,29,Operator not available,393,8
+L02464,M08,2025-12-26,Evening,480,25,Power cut,614,8
+L01854,M07,2025-11-12, Evening ,480,57,Material shortage,544,9
+L00497,M01,2025-08-06,Morning,480,26,Material shortage,401,9
+L00959,M08,2025-09-08, Morning ,480,27,Machine breakdown,630,4
+L01162,M05,2025-09-23,Evening,480,99,Machine breakdown,168,9
+L01047,M04,2025-09-15,MORNING,480,126,Material shortage,242,11
+L00830,M07,2025-08-29,Evening,480,81,Tool change,563,4
+L00446,M07,2025-08-01,Evening,480,47,Power cut,568,4
+L00540,M06,2025-08-08,Evening,480,70,Machine breakdown,185,7
+L00123,M06,2025-07-09,Morning,480,44,Material shortage,189,8
+L01687,M04,2025-10-31,Morning,480,134,Tool change,243,10
+L02181,M03,2025-12-06,Morning,480,41,Tool change,285,13
+L01095,M04,2025-09-18,Morning,480,109,Machine breakdown,266,12
+L01420,M06,2025-10-11,Evening,480,55,Material shortage,199,11
+L01343,M08,06/10/2025,MORNING,480,120,Operator not available,497,5
+L01725,M07,2025-11-03,Morning,480,29,Machine breakdown,582,2
+L00620,M06,2025-08-14,Evening,480,85,Operator not available,180,4
+L01231,M08,2025-09-27,Morning,480,72,Material shortage,560,5
+L00958,M07,2025-09-08,Evening,480,54,Machine breakdown,566,6
+L00433,M01,2025-08-01,Morning,480,55,Machine breakdown,385,4
+L00062,M07,04/07/2025,Evening,480,34,Material shortage,610,6
+L02521,M05,2025-12-31,Morning,480,101,Power cut,163,15
+L01355,M06,2025-10-07,Morning,480,38,Material shortage,198,14
+L02059,M06,27/11/2025,Morning,480,72,Machine breakdown,185,5
+L00827,M06,2025-08-29,Morning,480,82,Machine breakdown,180,4
+L00759,M04,25/08/2025,Morning,480,145,Operator not available,236,13
+L00144,M08,2025-07-10,Evening,480,33,Machine breakdown,595,7
+L00612,M02,2025-08-14,Evening,480,12,Material shortage,436,12
+L01834,M05,2025-11-11,Evening,480,87,Material shortage,164,16
+L02157,M07,2025-12-04,Morning,480,37,Tool change,664,9
+L01144,M04,2025-09-22, Evening ,480,194,Operator not available,192,15
+L01057,M01,2025-09-16,Morning,480,29,Machine breakdown,436,10
+L01886,M07,2025-11-14,Evening,480,11,Machine breakdown,632,5
+L00174,M07,2025-07-12, Evening ,480,110,Operator not available,476,2
+L00503,M04,2025-08-06,Morning,480,120,Tool change,226,11
+L02296,M04,2025-12-15, Evening ,480,127,Tool change,241,5
+L02049,M01,2025-11-27,Morning,480,61,Machine breakdown,368,9
+L00791,M04,2025-08-27,Morning,480,134,Material shortage,235,13
+L00915,M02,2025-09-05,Morning,480,66,Machine breakdown,358,14
+L00336,M08,2025-07-24,Evening,480,72,Material shortage,548,6
+L01597,M07,2025-10-24,Morning,480,20,Machine breakdown,641,4
+L02039,M04,2025-11-26,Morning,480,155,Machine breakdown,232,13
+L00541,M07,2025-08-08,Morning,480,60,Machine breakdown,586,4
+L00849,M01,2025-09-01,Morning,480,33,Operator not available,401,8
+L01564,M06,2025-10-22,Evening,480,79,Machine breakdown,181,7
+L01064,M04,2025-09-16,Evening,480,108,Operator not available,250,19
+L01410,M01,2025-10-11,EVENING,480,26,Material shortage,362,7
+L02433,M01,2025-12-25,Morning,480,61,Material shortage,395,7
+L01091,M02,18/09/2025,Morning,480,52,Tool change,403,11
+L01108,M02,2025-09-19,EVENING,480,50,Machine breakdown,400,17
+L02101,M03,01/12/2025,Morning,480,51,Tool change,298,10
+L02352,M08,2025-12-18,Evening,480,63,Power cut,559,6
+L00007,M04,2025-07-01,Morning,480,115,Tool change,244,8
+L00917,M03,05/09/2025,MORNING,480,61,Material shortage,273,5
+L00782,M07,26/08/2025,EVENING,480,46,Power cut,557,6
+L00243,M02,2025-07-18,Morning,480,47,Machine breakdown,386,14
+L02046,M07,2025-11-26,Evening,480,18,Operator not available,630,9
+L00569,M05,2025-08-11,Morning,480,106,Machine breakdown,148,9
+L01757,M07,2025-11-05,Morning,480,7,Power cut,604,3
+L01137,M01,2025-09-22,Morning,480,85,Tool change,370,8
+L02003,M02,2025-11-24,Morning,480,28,Tool change,385,10
+L00649,M05,2025-08-16,Morning,480,92,Machine breakdown,174,11
+L00392,M04,29/07/2025,Evening,480,121,Power cut,240,14
+L01439,M08,2025-10-13,Morning,480,66,Machine breakdown,536,9
+L01158,M03,2025-09-23,Evening,480,89,Power cut,263,5
+L02307,M02,2025-12-16,Morning,480,48,Material shortage,372,15
+L01835,M06,11/11/2025, Morning ,480,57,Machine breakdown,195,8
+L00146,M01,11/07/2025,Evening,480,59,Machine breakdown,391,11
+L02203,M06,2025-12-08,Morning,480,64,Material shortage,186,9
+L02347,M06,2025-12-18,Morning,480,74,Material shortage,168,8
+L00289,M01,2025-07-22,Morning,480,59,Machine breakdown,400,9
+L00034,M01,2025-07-03,Evening,480,53,Machine breakdown,381,2
+L01288,M04,2025-10-02,Evening,480,143,Tool change,235,13
+L01232,M08,2025-09-27,Evening,480,75,Power cut,529,6
+L00560,M08,2025-08-09,Evening,480,60,Machine breakdown,567,5
+L01243,M06,29/09/2025,Morning,480,48,Material shortage,205,13
+L00059,M06,2025-07-04,MORNING,480,56,Operator not available,196,10
+L01723,M06,2025-11-03,Morning,480,43,Tool change,198,14
+L00221,M07,2025-07-16,Morning,480,21,Material shortage,659,3
+L02069,M03,2025-11-28,Morning,480,39,Machine breakdown,275,7
+L02156,M06,2025-12-04,Evening,480,41,Machine breakdown,212,13
+L00232,M04,2025-07-17,Evening,480,141,Material shortage,220,8
+L01489,M01,17/10/2025, Morning ,480,40,Operator not available,410,6
+L01340,M06,2025-10-06,Evening,480,64,Tool change,191,8
+L00147,M02,2025-07-11,Morning,480,63,Machine breakdown,374,9
+L01460,M02,2025-10-15,Evening,480,60,Machine breakdown,415,14
+L00692,M02,2025-08-20,Evening,480,74,Tool change,351,7
+L01436,M06,2025-10-13,Evening,480,80,Material shortage,169,2
+L01894,M03,2025-11-15,Evening,480,61,Machine breakdown,277,9
+L00084,M02,2025-07-07,Evening,480,23,Material shortage,413,15
+L00660,M02,2025-08-18,Evening,480,16,Machine breakdown,444,12
+L01636,M02,2025-10-28,Evening,480,36,Machine breakdown,426,18
+L00869,M03,2025-09-02,Morning,480,25,Operator not available,324,6
+L00244,M02,2025-07-18,Evening,480,87,Machine breakdown,360,7
+L02161,M01,2025-12-05,Morning,480,30,Machine breakdown,416,7
+X19,M01,2025-08-01,Morning,480,600,Power cut,100,0
+L01979,M06,2025-11-21,Morning,480,80,Machine breakdown,177,9
+L01251,M02,2025-09-30,Morning,480,55,Material shortage,399,12
+L00285,M07,21/07/2025,Morning,480,44,Machine breakdown,572,5
+L00182,M03,2025-07-14,Evening,480,42,Tool change,296,8
+L00750,M07,2025-08-23,Evening,480,9,Machine breakdown,635,8
+L00009,M05,01/07/2025,Morning,480,96,Material shortage,176,15
+L00576,M08,2025-08-11,Evening,480,83,Machine breakdown,530,2
+L00269,M07,2025-07-19, Morning ,480,0,,658,6
+L02005,M03,2025-11-24,Morning,480,61,Tool change,269,10
+L02487,M04,2025-12-29,Morning,480,102,Material shortage,248,10
+L00455,M04,2025-08-02,Morning,480,128,Machine breakdown,234,10
+L01201,M01,2025-09-26,MORNING,480,83,Machine breakdown,328,10
+L02516,M02,31/12/2025,Evening,480,77,Machine breakdown,330,9
+L01312,M08,2025-10-03,Evening,480,52,Machine breakdown,553,7
+L00808,M04,2025-08-28,Evening,480,111,Material shortage,259,13
+L01859,M02,13/11/2025,Morning,480,55,Machine breakdown,422,12
+L02162,M01,05/12/2025,Evening,480,44,Machine breakdown,377,11
+L01971,M02,21/11/2025,Morning,480,30,Machine breakdown,420,15
+L01449,M05,2025-10-14,Morning,480,62,Machine breakdown,187,15
+L01230,M07,2025-09-27,Evening,480,46,Machine breakdown,570,0
+L01467,M06,2025-10-15,Morning,480,70,Machine breakdown,166,5
+L01816,M04,2025-11-10,EVENING,480,92,Machine breakdown,271,23
+L02284,M06,2025-12-13,Evening,480,82,Power cut,181,9
+L01216,M08,2025-09-26,Evening,480,88,Material shortage,499,6
+L01867,M06,13/11/2025,Morning,480,82,Machine breakdown,193,9
+L01482,M05,2025-10-16,Evening,480,84,Machine breakdown,166,9
+L01357,M07,2025-10-07, Morning ,480,0,,654,9
+L02376,M04,2025-12-20,Evening,480,161,Machine breakdown,218,9
+L01360,M08,2025-10-07,Evening,480,70,Tool change,569,8
+L01253,M03,30/09/2025,Morning,480,58,Machine breakdown,300,6
+L02234,M05,2025-12-10,Evening,480,65,Power cut,207,17
+L00465,M01,2025-08-04, Morning ,480,51,Machine breakdown,381,3
+L01075,M02,2025-09-17,Morning,480,56,Machine breakdown,397,10
+L00261,M03,2025-07-19,Morning,480,48,Tool change,276,5
+L00661,M03,2025-08-18,Morning,480,61,Machine breakdown,276,17
+L02484,M02,2025-12-29,Evening,480,75,Machine breakdown,381,10
+L02265,M05,12/12/2025,Morning,480,53,Machine breakdown,209,17
+L01596,M06,2025-10-24,Evening,480,41,Machine breakdown,202,8
+L02191,M08,2025-12-06,Morning,480,55,Machine breakdown,538,5
+L00117,M03,2025-07-09,Morning,480,43,Machine breakdown,279,6
+L00383,M08,2025-07-28, Morning ,480,61,Material shortage,595,6
+L00461,M07,2025-08-02,MORNING,480,45,Machine breakdown,622,7
+L02067,M02,28/11/2025,Morning,480,77,Power cut,348,7
+L01584,M08,2025-10-23,Evening,480,56,Machine breakdown,610,6
+L00800,M08,2025-08-27,Evening,480,72,Operator not available,594,7
+L01726,M07,2025-11-03,Evening,480,41,Machine breakdown,519,2
+L01935,M08,2025-11-18,Morning,480,9,Material shortage,660,9
+L02113,M01,02/12/2025,Morning,480,18,Power cut,396,8
+L00500,M02,2025-08-06,Evening,480,33,Machine breakdown,388,13
+L00712,M04,2025-08-21,Evening,480,131,Material shortage,227,11
+L00159,M08,11/07/2025,Morning,480,41,Tool change,604,9
+L02155,M06,2025-12-04,Morning,480,17,Material shortage,204,5
+L00405,M03,2025-07-30,Morning,480,84,Tool change,271,11
+L00430,M07,2025-07-31,Evening,480,0,,612,9
+L00453,M03,2025-08-02,MORNING,480,57,Machine breakdown,275,6
+L00994,M01,2025-09-11,Evening,480,70,Machine breakdown,347,8
+L01993,M05,22/11/2025,Morning,480,36,Tool change,208,16
+L02513,M01,31/12/2025,Morning,480,23,Machine breakdown,409,10
+L00945,M01,2025-09-08, Morning ,480,58,Material shortage,352,9
+L00157,M07,2025-07-11,Morning,480,33,Machine breakdown,562,4
+L00046,M07,2025-07-03,Evening,480,82,Machine breakdown,562,2
+L01333,M03,2025-10-06,Morning,480,59,Machine breakdown,271,12
+L00685,M07,2025-08-19,Morning,480,48,Machine breakdown,603,7
+L01166,M07,2025-09-23,Evening,480,87,Machine breakdown,518,5
+L02218,M05,2025-12-09,Evening,480,60,Power cut,184,16
+L02024,M04,2025-11-25,Evening,480,156,Machine breakdown,223,9
+L01432,M04,2025-10-13,Evening,480,130,Operator not available,243,12
+L01795,M02,2025-11-08,Morning,480,83,Tool change,386,13
+L00811,M06,2025-08-28, Morning ,480,21,Material shortage,214,10
+L01227,M06,2025-09-27,Morning,480,17,Machine breakdown,194,10
+L01438,M07,2025-10-13,Evening,480,47,Tool change,608,7
+L01799,M04,2025-11-08,Morning,480,143,Machine breakdown,213,13
+L01212,M06,2025-09-26,Evening,480,92,Operator not available,182,5
+L00758,M03,2025-08-25,Evening,480,43,Machine breakdown,298,10
+L01009,M01,12/09/2025, Morning ,480,36,Machine breakdown,383,8
+L00366,M07,2025-07-26,Evening,480,37,Machine breakdown,555,4
+L00528,M08,2025-08-07,Evening,480,84,Power cut,594,6
+L01501,M07,2025-10-17,Morning,480,44,Material shortage,591,6
+L01710,M07,2025-11-01,Evening,480,43,Tool change,567,6
+L01348,M02,2025-10-07,Evening,480,53,Machine breakdown,380,20
+L00482,M01,2025-08-05,Evening,480,29,Machine breakdown,409,11
+L01582,M07,2025-10-23,Evening,480,27,Machine breakdown,602,3
+L02261,M03,2025-12-12,Morning,480,45,Machine breakdown,314,8
+L01569,M01,2025-10-23,Morning,480,22,Tool change,380,7
+L00564,M02,2025-08-11,Evening,480,42,Tool change,396,14
+L01686,M03,2025-10-31,Evening,480,49,Machine breakdown,305,9
+L02066,M01,2025-11-28,Evening,480,20,Tool change,394,6
+L00467,M02,2025-08-04,Morning,480,20,Material shortage,403,5
+L00621,M07,14/08/2025,Morning,480,49,Machine breakdown,590,10
+L00449,M01,2025-08-02,Morning,480,0,,439,11
+L01349,M03,07/10/2025,MORNING,480,81,Machine breakdown,252,4
+L00652,M06,16/08/2025,Evening,480,27,Machine breakdown,202,6
+L00162,M01,2025-07-12,Evening,480,23,Tool change,418,5
+L01524,M02,2025-10-20,Evening,480,100,Machine breakdown,323,7
+L01895,M04,2025-11-15,Morning,480,129,Tool change,229,6
+L00506,M05,2025-08-06,Evening,480,87,Machine breakdown,173,24
+L02330,M05,2025-12-17, Evening ,480,107,Material shortage,175,12
+L01785,M05,2025-11-07,Morning,480,64,Material shortage,188,12
+L00730,M05,2025-08-22,Evening,480,88,Machine breakdown,189,14
+L00177,M01,2025-07-14,Morning,480,28,Operator not available,414,7
+L00609,M01,14/08/2025,Morning,480,17,Tool change,423,12
+L02248,M04,2025-12-11,Evening,480,118,Power cut,245,10
+L02367,M08,2025-12-19,Morning,480,63,Material shortage,559,4
+L02358,M03,19/12/2025,Evening,480,42,Tool change,328,4
+L01949,M07,2025-11-19,Morning,480,60,Machine breakdown,628,5
+L01529,M05,2025-10-20,Morning,480,101,Operator not available,171,14
+L00766,M07,2025-08-25,Evening,480,57,Machine breakdown,601,5
+L00796,M06,2025-08-27,Evening,480,35,Material shortage,195,8
+L01797,M03,2025-11-08,Morning,480,29,Tool change,285,9
+L00040,M04,2025-07-03, Evening ,480,144,Material shortage,233,7
+L02077,M07,2025-11-28,Morning,480,48,Material shortage,592,7
+L02245,M03,2025-12-11,Morning,480,73,Power cut,272,9
+L02448,M08,2025-12-25,Evening,480,54,Tool change,555,5
+L00875,M06,2025-09-02,Morning,480,0,,218,9
+L01838,M07,2025-11-11,Evening,480,66,Machine breakdown,589,7
+L00732,M06,2025-08-22,Evening,480,72,Material shortage,179,10
+L00841,M05,2025-08-30, Morning ,480,36,Machine breakdown,213,18
+L00402,M01,2025-07-30, Evening ,480,36,Machine breakdown,405,8
+L00970,M05,2025-09-09,Evening,480,101,Tool change,171,10
+L00109,M07,2025-07-08,MORNING,480,6,Tool change,612,8
+L02050,M01,2025-11-27,Evening,480,70,Machine breakdown,390,8
+L02037,M03,2025-11-26,Morning,480,85,Machine breakdown,262,6
+L00388,M02,2025-07-29,Evening,480,62,Material shortage,376,14
+L01750,M03,2025-11-05,EVENING,480,34,Tool change,288,13
+L02086,M03,2025-11-29,Evening,480,77,Tool change,269,8
+L02231,M04,2025-12-10,MORNING,480,136,Machine breakdown,224,11
+L01028,M02,2025-09-13,Evening,480,46,Machine breakdown,390,14
+L00377,M05,28/07/2025,Morning,480,56,Machine breakdown,192,18
+L02455,M04,2025-12-26, Morning ,480,99,Machine breakdown,249,15
+L00314,M05,2025-07-23,Evening,480,75,Machine breakdown,184,10
+L00249,M05,2025-07-18,MORNING,480,115,Tool change,163,15
+L01301,M03,2025-10-03,Morning,480,23,Material shortage,295,11
+L01073,M01,2025-09-17,Morning,480,18,Material shortage,441,1
+L00240,M08,2025-07-17,Evening,480,63,Tool change,535,4
+L01505,M01,2025-10-18,Morning,480,40,Power cut,440,11
+L02472,M04,2025-12-27,EVENING,480,128,Tool change,262,14
+L00731,M06,2025-08-22,Morning,480,32,Material shortage,193,6
+L01318,M03,2025-10-04,Evening,480,32,Material shortage,302,6
+L00456,M04,2025-08-02,Evening,480,118,Tool change,249,10
+L01862,M03,2025-11-13,Evening,480,78,Machine breakdown,285,10
+L00572,M06,2025-08-11,Evening,480,12,Power cut,209,10
+L02172,M06,2025-12-05,Evening,480,33,Machine breakdown,196,13
+L01093,M03,2025-09-18,Morning,480,78,Machine breakdown,266,7
+L01802,M05,2025-11-08,Evening,480,66,Machine breakdown,174,11
+L02175,M08,05/12/2025, Morning ,480,51,Material shortage,579,6
+L01819,M06,10/11/2025,Morning,480,112,Material shortage,156,6
+L01961,M05,2025-11-20,Morning,480,36,Machine breakdown,184,13
+L01565,M07,2025-10-22,Morning,480,0,,643,5
+L01210,M05,2025-09-26,Evening,480,86,Material shortage,176,14
+L02270,M07,2025-12-12,Evening,480,45,Material shortage,562,3
+L01902,M07,2025-11-15,Evening,480,24,Tool change,637,7
+L01533,M07,2025-10-20,Morning,480,25,Operator not available,613,11
+L00115,M02,2025-07-09,Morning,480,27,Tool change,428,23
+L01238,M03,2025-09-29,EVENING,480,80,Power cut,276,11
+L02094,M07,2025-11-29,Evening,480,50,Machine breakdown,535,3
+L02350,M07,2025-12-18,Evening,480,76,Machine breakdown,568,9
+L01336,M04,2025-10-06,Evening,480,158,Machine breakdown,216,5
+L01381,M03,2025-10-09,Morning,480,35,Material shortage,304,8
+L02438,M03,2025-12-25,Evening,480,94,Power cut,261,6
+L01109,M03,19/09/2025,Morning,480,66,Machine breakdown,283,4
+L02006,M03,2025-11-24,Evening,480,45,Machine breakdown,296,4
+L02339,M02,18/12/2025,MORNING,480,36,Tool change,394,10
+L01654,M03,29/10/2025,Evening,480,56,Machine breakdown,286,10
+L02360,M04,2025-12-19,Evening,480,152,Machine breakdown,213,17
+L00170,M05,12/07/2025,Evening,480,79,Power cut,177,13
+L00749,M07,2025-08-23,Morning,480,0,,631,7
+L00857,M05,2025-09-01,Morning,480,105,Machine breakdown,164,9
+L02427,M06,2025-12-24,Morning,480,46,Machine breakdown,184,5
+L01914,M05,2025-11-17,Evening,480,96,Machine breakdown,179,16
+L00523,M06,2025-08-07,Morning,480,37,Tool change,197,14
+L00293,M03,2025-07-22, Morning ,480,78,Tool change,271,7
+L01066,M05,2025-09-16,Evening,480,100,Power cut,154,13
+L00386,M01,29/07/2025,Evening,480,119,Machine breakdown,318,6
+L01406,M07,2025-10-10,Evening,480,10,Tool change,605,9
+L00713,M05,21/08/2025,Morning,480,58,Material shortage,189,20
+L00333,M07,2025-07-24,Morning,480,81,Tool change,491,5
+L01987,M02,2025-11-22,Morning,480,43,Power cut,433,5
+L00337,M01,2025-07-25,Morning,480,0,,427,10
+L01930,M05,2025-11-18,Evening,480,72,Operator not available,173,11
+L00571,M06,2025-08-11,Morning,480,40,Machine breakdown,186,5
+L00804,M02,2025-08-28,Evening,480,21,Power cut,389,12
+L00044,M06,2025-07-03,Evening,480,64,Tool change,186,9
+L01128,M04,2025-09-20,Evening,480,145,Tool change,238,6
+L00525,M07,2025-08-07,Morning,480,5,Power cut,646,3
+L00659,M02,2025-08-18, Morning ,480,23,Machine breakdown,401,11
+L01237,M03,2025-09-29,Morning,480,95,Tool change,255,9
+L00016,M08,2025-07-01,Evening,480,86,Operator not available,545,5
+L00722,M01,2025-08-22,Evening,480,68,Power cut,387,10
+L01998,M07,2025-11-22,Evening,480,28,Machine breakdown,623,4
+L02239,M08,2025-12-10, Morning ,480,62,Machine breakdown,486,6
+L00746,M05,2025-08-23,Evening,480,70,Machine breakdown,195,13
+L02383,M08,2025-12-20,Morning,480,13,Material shortage,592,8
+L00471,M04,2025-08-04,Morning,480,142,Machine breakdown,242,14
+L01345,M01,07/10/2025,Morning,480,38,Machine breakdown,391,7
+L00338,M01,2025-07-25,Evening,480,0,,420,11
+L00567,M04,2025-08-11,Morning,480,117,Machine breakdown,246,18
+L02447,M08,2025-12-25,Morning,480,22,Machine breakdown,596,9
+L02026,M05,25/11/2025,Evening,480,52,Material shortage,177,16
+L01395,M02,2025-10-10,Morning,480,25,Machine breakdown,413,16
+L01013,M03,2025-09-12,Morning,480,49,Power cut,298,5
+L01293,M07,2025-10-02,Morning,480,26,Tool change,626,7
+L01649,M01,2025-10-29,Morning,480,20,Machine breakdown,415,8
+L00218,M05,2025-07-16,Evening,480,90,Machine breakdown,188,10
+L00626,M01,2025-08-15,Evening,480,71,Material shortage,336,8
+L00053,M03,2025-07-04,Morning,480,24,Material shortage,325,2
+L01700,M02,2025-11-01,Evening,480,69,Material shortage,373,11
+L02150,M03,2025-12-04,Evening,480,78,Operator not available,293,12
+L02522,M05,2025-12-31,Evening,480,86,Machine breakdown,189,7
+L00196,M02,15/07/2025,Evening,480,60,Machine breakdown,362,11
+L02028,M06,2025-11-25,Evening,480,82,Tool change,160,8
+L01262,M07,2025-09-30,Evening,480,44,Tool change,521,12
+L01077,M03,2025-09-17,Morning,480,31,Machine breakdown,308,11
+L00645,M03,2025-08-16,Morning,480,56,Machine breakdown,276,11
+L00066,M01,2025-07-05,Evening,480,110,Tool change,311,6
+L01665,M01,2025-10-30,Morning,480,17,Machine breakdown,400,6
+X18,M01,2025-08-01,Morning,480,10,Power cut,100,150
+L01502,M07,2025-10-17,Evening,480,25,Material shortage,602,12
+L00424,M04,2025-07-31, Evening ,480,61,Machine breakdown,281,10
+L00399,M08,2025-07-29,Morning,480,33,Machine breakdown,603,8
+L00784,M08,2025-08-26,Evening,480,68,Tool change,540,7
+L01404,M06,2025-10-10,Evening,480,31,Machine breakdown,223,6
+L00284,M06,2025-07-21,Evening,480,20,Material shortage,203,4
+L01423,M08,2025-10-11,Morning,480,34,Machine breakdown,570,6
+L00997,M03,2025-09-11,Morning,480,36,Operator not available,302,6
+L01808,M08,2025-11-08,EVENING,480,89,Power cut,543,6
+L01720,M04,2025-11-03,Evening,480,185,Power cut,196,7
+L02266,M05,2025-12-12,Evening,480,94,Tool change,157,11
+L01026,M01,2025-09-13,Evening,480,87,Machine breakdown,347,8
+L01550,M07,2025-10-21,Evening,480,55,Material shortage,541,5
+L00039,M04,2025-07-03,Morning,480,111,Machine breakdown,259,13
+L02235,M06,2025-12-10, Morning ,480,40,Machine breakdown,187,8
+L01454,M07,2025-10-14,Evening,480,22,Material shortage,554,5
+L01967,M08,2025-11-20, Morning ,480,13,Machine breakdown,629,8
+L00128,M08,2025-07-09, Evening ,480,45,Material shortage,603,5
+L00307,M02,2025-07-23,Morning,480,49,Machine breakdown,401,15
+L01102,M07,2025-09-18, Evening ,480,25,Machine breakdown,592,6
+L01620,M02,2025-10-27,Evening,480,45,Operator not available,405,8
+L01689,M05,31/10/2025,MORNING,480,92,Machine breakdown,166,15
+L01146,M05,2025-09-22,Evening,480,55,Machine breakdown,195,20
+L00739,M02,2025-08-23,Morning,480,45,Machine breakdown,375,12
+L02205,M07,2025-12-08,Morning,480,16,Machine breakdown,616,8
+L02512,M08,2025-12-30,Evening,480,88,Material shortage,528,7
+L00904,M04,2025-09-04,EVENING,480,145,Machine breakdown,240,5
+L02051,M02,2025-11-27,Morning,480,46,Machine breakdown,392,12
+L00689,M01,20/08/2025,Morning,480,36,Tool change,411,8
+L00118,M03,2025-07-09,Evening,480,87,Material shortage,248,5
+L00769,M01,2025-08-26,MORNING,480,43,Machine breakdown,412,6
+L01810,M01,2025-11-10,Evening,480,84,Operator not available,364,6
+L02211,M02,2025-12-09,Morning,480,11,Material shortage,458,14
+L02124,M06,2025-12-02,EVENING,480,108,Power cut,164,5
+L02440,M04,2025-12-25,Evening,480,156,Material shortage,219,13
+L01294,M07,2025-10-02,Evening,480,58,Material shortage,591,2
+L02089,M05,2025-11-29,Morning,480,31,Power cut,193,11
+L01080,M04,2025-09-17,Evening,480,103,Material shortage,251,10
+L02326,M03,2025-12-17,Evening,480,68,Operator not available,296,10
+L01871,M08,2025-11-13,Morning,480,52,Operator not available,569,6
+L00227,M02,2025-07-17,MORNING,480,75,Machine breakdown,353,9
+L01495,M04,2025-10-17,Morning,480,106,Power cut,250,12
+L00795,M06,2025-08-27,Morning,480,57,Material shortage,193,14
+L01022,M07,2025-09-12,Evening,480,38,Operator not available,631,6
+L00553,M05,2025-08-09,Morning,480,86,Material shortage,169,17
+L01284,M02,2025-10-02,Evening,480,67,Machine breakdown,373,12
+L00829,M07,29/08/2025,Morning,480,56,Operator not available,598,9
+L01743,M08,2025-11-04,Morning,480,50,Machine breakdown,547,4
+L00198,M03,2025-07-15,Evening,480,63,Material shortage,248,6
+L01782,M03,2025-11-07,Evening,480,92,Machine breakdown,254,5
+L00304,M08,22/07/2025,Evening,480,73,Material shortage,525,5
+L02105,M05,2025-12-01,Morning,480,118,Power cut,163,16
+L00474,M05,2025-08-04,Evening,480,45,Material shortage,193,17
+L02271,M08,2025-12-12,Morning,480,51,Power cut,559,3
+L00492,M06,2025-08-05,Evening,480,53,Material shortage,195,8
+L00581,M03,2025-08-12,Morning,480,55,Operator not available,281,10
+L01651,M02,2025-10-29,Morning,480,12,Material shortage,409,8
+L01848,M04,12/11/2025,Evening,480,129,Tool change,237,11
+L00120,M04,2025-07-09, Evening ,480,151,Machine breakdown,208,7
+L02390,M03,2025-12-22,Evening,480,93,Machine breakdown,274,8
+L00582,M03,2025-08-12,Evening,480,35,Tool change,276,8
+L01712,M08,01/11/2025,Evening,480,70,Machine breakdown,509,2
+L01849,M05,2025-11-12,MORNING,480,14,Power cut,211,18
+L01516,M06,2025-10-18,Evening,480,17,Tool change,215,12
+L00734,M07,2025-08-22, Evening ,480,35,Machine breakdown,614,6
+L01756,M06,2025-11-05,Evening,480,75,Material shortage,185,6
+L00276,M02,2025-07-21,EVENING,480,66,Machine breakdown,364,9
+L02289,M01,2025-12-15,Morning,480,73,Machine breakdown,376,14
+L00603,M06,2025-08-13, Morning ,480,44,Machine breakdown,193,2
+L01707,M06,2025-11-01,Morning,480,26,Material shortage,209,8
+L00387,M02,29/07/2025, Morning ,480,63,Material shortage,366,12
+X17,M01,2025-08-01,Morning,480,600,Power cut,100,0
+L01384,M04,2025-10-09,Evening,480,163,Machine breakdown,221,11
+L01390,M07,2025-10-09,Evening,480,76,Tool change,560,2
+L01306,M05,03/10/2025,Evening,480,125,Material shortage,157,12
+L00805,M03,28/08/2025,Morning,480,50,Machine breakdown,307,7
+L00953,M05,2025-09-08, Morning ,480,56,Machine breakdown,187,14
+L00493,M07,2025-08-05,Morning,480,18,Machine breakdown,657,6
+L02437,M03,2025-12-25,Morning,480,76,Power cut,263,4
+L00697,M05,2025-08-20,Morning,480,56,Material shortage,170,17
+L01506,M01,18/10/2025,Evening,480,51,Machine breakdown,400,14
+L01042,M01,2025-09-15,Evening,480,76,Power cut,355,12
+L02459,M06,2025-12-26,MORNING,480,57,Operator not available,182,11
+L00166,M03,2025-07-12,Evening,480,58,Machine breakdown,281,11
+L00468,M02,2025-08-04,EVENING,480,39,Machine breakdown,414,11
+L02291,M02,2025-12-15, Morning ,480,61,Machine breakdown,399,4
+L02327,M04,17/12/2025,Morning,480,105,Tool change,222,12
+L02349,M07,2025-12-18,Morning,480,75,Tool change,525,9
+L00485,M03,2025-08-05,Morning,480,45,Operator not available,304,8
+L02183,M04,06/12/2025,Morning,480,145,Operator not available,224,12
+L00247,M04,2025-07-18,Morning,480,131,Machine breakdown,232,12
+L01063,M04,2025-09-16,Morning,480,144,Material shortage,238,12
+L02158,M07,2025-12-04,Evening,480,65,Tool change,551,7
+L00155,M06,2025-07-11, Morning ,480,98,Material shortage,167,7
+L02196,M02,2025-12-08,Evening,480,62,Tool change,384,7
+L00592,M08,2025-08-12,EVENING,480,30,Machine breakdown,596,10
+L00548,M02,09/08/2025,Evening,480,11,Tool change,371,10
+L01673,M05,2025-10-30,MORNING,480,27,Machine breakdown,195,12
+L00930,M01,2025-09-06,Evening,480,31,Power cut,391,13
+L01140,M02,2025-09-22,Evening,480,14,Machine breakdown,407,11
+L01806,M07,2025-11-08,Evening,480,60,Operator not available,558,6
+L00004,M02,2025-07-01,Evening,480,67,Machine breakdown,383,12
+L02114,M01,2025-12-02,Evening,480,44,Material shortage,420,11
+L02016,M08,24/11/2025,Evening,480,107,Material shortage,513,7
+L00028,M06,2025-07-02,Evening,480,87,Operator not available,172,7
+L00067,M02,05/07/2025,MORNING,480,56,Power cut,384,10
+L00119,M04,2025-07-09,Morning,480,118,Material shortage,244,19
+L01592,M04,24/10/2025,Evening,480,127,Machine breakdown,258,10
+L00003,M02,2025-07-01,Morning,480,73,Machine breakdown,360,11
+L01650,M01,2025-10-29, Evening ,480,64,Material shortage,378,9
+L01132,M06,2025-09-20,Evening,480,78,Material shortage,179,5
+L01860,M02,2025-11-13,Evening,480,69,Machine breakdown,382,17
+L02419,M02,2025-12-24,Morning,480,45,Machine breakdown,401,13
+L02442,M05,25/12/2025,Evening,480,82,Machine breakdown,175,18
+L02388,M02,2025-12-22,Evening,480,109,Machine breakdown,343,13
+L00412,M06,2025-07-30,Evening,480,61,Machine breakdown,189,8
+L00550,M03,2025-08-09,Evening,480,84,Tool change,265,7
+L01659,M06,2025-10-29,Morning,480,60,Machine breakdown,192,7
+X1,M01,2025-08-01,Morning,480,600,Power cut,100,0
+L00835,M02,2025-08-30, Morning ,480,48,Machine breakdown,413,5
+L00518,M03,07/08/2025,Evening,480,97,Tool change,267,9
+L02063,M08,2025-11-27,Morning,480,67,Power cut,580,2
+L00370,M01,2025-07-28,Evening,480,80,Tool change,360,10
+L00838,M03,30/08/2025,Evening,480,84,Material shortage,270,2
+L00250,M05,2025-07-18, Evening ,480,73,Machine breakdown,180,20
+L01339,M06,2025-10-06, Morning ,480,66,Machine breakdown,192,5
+L02194,M01,2025-12-08,EVENING,480,1,Material shortage,462,12
+L00533,M03,2025-08-08,Morning,480,44,Machine breakdown,304,9
+L01314,M01,04/10/2025,Evening,480,73,Machine breakdown,358,5
+L00272,M08,2025-07-19,Evening,480,37,Material shortage,590,12
+L00344,M04,2025-07-25,Evening,480,123,Material shortage,243,17
+L00278,M03,2025-07-21,Evening,480,104,Material shortage,241,5
+L00466,M01,04/08/2025,EVENING,480,37,Machine breakdown,396,6
+L00574,M07,2025-08-11, Evening ,480,36,Operator not available,639,3
+L00280,M04,21/07/2025,Evening,480,113,Tool change,241,16
+L00368,M08,26/07/2025,Evening,480,71,Machine breakdown,532,10
+L01992,M04,2025-11-22,Evening,480,137,Operator not available,229,10
+L00760,M04,2025-08-25,Evening,480,116,Operator not available,249,10
+X3,M01,2025-08-01,Morning,480,600,Power cut,100,0
+L00836,M02,30/08/2025,EVENING,480,61,Tool change,404,8
+L00086,M03,2025-07-07,Evening,480,20,Machine breakdown,329,9
+L00845,M07,2025-08-30,Morning,480,33,Material shortage,599,10
+L01595,M06,2025-10-24,Morning,480,48,Machine breakdown,198,9
+L01468,M06,2025-10-15,Evening,480,75,Machine breakdown,191,10
+L01147,M06,2025-09-22,Morning,480,53,Tool change,196,3
+L01016,M04,2025-09-12, Evening ,480,164,Material shortage,207,15
+L02480,M08,2025-12-27,Evening,480,52,Material shortage,572,6
+L01836,M06,11/11/2025,Evening,480,106,Material shortage,168,8
+L00353,M01,2025-07-26,Morning,480,16,Power cut,429,9
+L02070,M03,2025-11-28,Evening,480,37,Material shortage,317,8
+X14,M01,2025-08-01,Morning,480,10,Power cut,100,150
+L00008,M04,2025-07-01,Evening,480,138,Machine breakdown,229,15
+L02064,M08,2025-11-27,EVENING,480,81,Tool change,500,7
+L02072,M04,2025-11-28,EVENING,480,130,Tool change,237,7
+L02040,M04,2025-11-26,Evening,480,115,Machine breakdown,260,7
+L02275,M02,2025-12-13,Morning,480,27,Machine breakdown,437,9
+L02354,M01,2025-12-19,Evening,480,72,Tool change,362,12
+L00236,M06,2025-07-17,EVENING,480,76,Machine breakdown,175,3
+L02382,M07,2025-12-20,Evening,480,0,,615,6
+L01182,M07,2025-09-24,Evening,480,14,Machine breakdown,652,9
+L00950,M03,2025-09-08,Evening,480,47,Machine breakdown,296,7
+L01326,M07,2025-10-04,Evening,480,0,,677,8
+L02080,M08,2025-11-28,Evening,480,67,Power cut,542,6
+L00539,M06,2025-08-08,Morning,480,70,Machine breakdown,182,7
+L01096,M04,2025-09-18,Evening,480,145,Material shortage,224,6
+L01956,M02,2025-11-20, Evening ,480,93,Material shortage,354,7
+L01453,M07,2025-10-14,Morning,480,4,Material shortage,638,6
+L02344,M04,2025-12-18, Evening ,480,74,Machine breakdown,258,13
+L00764,M06,2025-08-25,Evening,480,42,Machine breakdown,188,6
+L01581,M07,2025-10-23,Morning,480,1,Power cut,678,3
+L00872,M04,02/09/2025, Evening ,480,119,Power cut,231,10
+L02301,M07,2025-12-15,Morning,480,10,Tool change,577,7
+L01195,M06,2025-09-25,Morning,480,62,Machine breakdown,177,7
+L00976,M08,2025-09-09,Evening,480,106,Material shortage,503,2
+L00889,M05,2025-09-03,Morning,480,34,Material shortage,204,10
+L01556,M02,2025-10-22,Evening,480,89,Power cut,360,10
+L01966,M07,2025-11-20,Evening,480,54,Tool change,534,8
+L02511,M08,2025-12-30,Morning,480,73,Operator not available,562,5
+L00633,M05,2025-08-15,Morning,480,91,Material shortage,169,15
+L01841,M01,2025-11-12,Morning,480,51,Machine breakdown,391,5
+L01269,M03,2025-10-01,Morning,480,62,Machine breakdown,282,10
+L00886,M03,2025-09-03,Evening,480,42,Material shortage,290,9
+L00142,M07,10/07/2025,Evening,480,24,Tool change,614,4
+L00816,M08,2025-08-28,EVENING,480,125,Machine breakdown,502,6
+L00082,M01,2025-07-07,Evening,480,23,Tool change,387,8
+L00156,M06,2025-07-11,Evening,480,75,Machine breakdown,160,8
+L01041,M01,2025-09-15,Morning,480,26,Machine breakdown,396,10
+L01493,M03,2025-10-17,Morning,480,66,Machine breakdown,291,6
+L01486,M07,2025-10-16,Evening,480,65,Machine breakdown,564,6
+L02123,M06,2025-12-02,Morning,480,59,Power cut,190,9
+L01695,M08,2025-10-31,Morning,480,0,,618,7
+L01476,M02,2025-10-16,Evening,480,94,Machine breakdown,298,9
+L00184,M04,2025-07-14,Evening,480,118,Machine breakdown,241,9
+L00611,M02,2025-08-14, Morning ,480,57,Machine breakdown,410,13
+L00618,M05,2025-08-14,EVENING,480,84,Power cut,166,7
+L00881,M01,2025-09-03, Morning ,480,53,Operator not available,353,5
+L02075,M06,28/11/2025, Morning ,480,17,Material shortage,207,6
+L00319,M08,2025-07-23,Morning,480,20,Tool change,597,3
+L01247,M08,2025-09-29, Morning ,480,70,Power cut,531,4
+L00161,M01,2025-07-12,Morning,480,44,Power cut,391,3
+L00362,M05,2025-07-26,Evening,480,93,Machine breakdown,174,12
+L01076,M02,2025-09-17,Evening,480,49,Operator not available,363,13
+L02007,M04,2025-11-24,Morning,480,122,Machine breakdown,248,19
+L00095,M08,2025-07-07,Morning,480,68,Machine breakdown,533,6
+L02322,M01,2025-12-17,Evening,480,43,Machine breakdown,412,5
+L02528,M08,2025-12-31,Evening,480,20,Tool change,617,7
+L00334,M07,24/07/2025,Evening,480,17,Machine breakdown,647,5
+L02379,M06,2025-12-20,Morning,480,90,Material shortage,175,5
+L00459,M06,2025-08-02,Morning,480,47,Tool change,195,3
+L01717,M03,03/11/2025,Morning,480,51,Tool change,275,8
+L02169,M05,05/12/2025,Morning,480,58,Operator not available,204,19
+L02008,M04,2025-11-24,Evening,480,113,Material shortage,232,14
+L00509,M07,06/08/2025,Morning,480,47,Machine breakdown,574,7
+L01257,M05,2025-09-30,Morning,480,13,Tool change,204,17
+L00448,M08,2025-08-01,Evening,480,69,Machine breakdown,571,2
+L00447,M08,2025-08-01,Morning,480,61,Operator not available,530,4
+L00975,M08,2025-09-09,Morning,480,21,Machine breakdown,578,4
+L00779,M06,26/08/2025,MORNING,480,37,Tool change,172,4
+L01045,M03,2025-09-15,Morning,480,78,Machine breakdown,251,12
+L02213,M03,2025-12-09,MORNING,480,57,Power cut,254,10
+L02035,M02,2025-11-26,Morning,480,48,Machine breakdown,381,14
+L00347,M06,2025-07-25,Morning,480,39,Machine breakdown,200,5
+L02063,M08,2025-11-27,Morning,480,67,Power cut,580,2
+L02065,M01,2025-11-28,Morning,480,62,Material shortage,381,8
+L00340,M02,2025-07-25,Evening,480,59,Tool change,379,13
+L02110,M07,2025-12-01,Evening,480,35,Machine breakdown,590,6
+L01089,M01,2025-09-18,Morning,480,48,Power cut,363,8
+L01019,M06,12/09/2025,Morning,480,86,Power cut,180,6
+L00974,M07,2025-09-09,Evening,480,45,Power cut,596,8
+L01039,M08,13/09/2025,Morning,480,17,Machine breakdown,649,4
+L00551,M04,2025-08-09,Morning,480,129,Operator not available,241,14
+L01959,M04,2025-11-20,Morning,480,112,Tool change,244,13
+L01543,M04,21/10/2025,Morning,480,106,Machine breakdown,249,10
+L01292,M06,2025-10-02,Evening,480,23,Material shortage,219,8
+L00484,M02,2025-08-05,Evening,480,51,Machine breakdown,412,12
+L00888,M04,2025-09-03,Evening,480,125,Machine breakdown,233,10
+L00401,M01,2025-07-30, Morning ,480,41,Machine breakdown,408,6
+L01868,M06,2025-11-13,Evening,480,44,Material shortage,212,8
+L01531,M06,2025-10-20,Morning,480,29,Material shortage,199,7
+L01325,M07,2025-10-04,Morning,480,34,Power cut,583,6
+L00992,M08,2025-09-10,Evening,480,57,Machine breakdown,574,3
+L00821,M03,2025-08-29,Morning,480,37,Machine breakdown,299,8
+L02226,M01,10/12/2025,Evening,480,82,Machine breakdown,372,5
+L00944,M08,2025-09-06,Evening,480,48,Machine breakdown,580,5
+L00451,M02,2025-08-02,Morning,480,49,Material shortage,377,11
+L01513,M05,2025-10-18,Morning,480,94,Tool change,172,17
+L02118,M03,2025-12-02,Evening,480,42,Machine breakdown,291,12
+L01768,M04,2025-11-06,Evening,480,161,Operator not available,207,9
+L00394,M05,29/07/2025,Evening,480,86,Machine breakdown,181,16
+L02501,M03,2025-12-30,Morning,480,98,Power cut,264,3
+L01928,M04,2025-11-18,Evening,480,174,Material shortage,205,6
+L00676,M02,2025-08-19,Evening,480,68,Material shortage,394,12
+L00824,M04,29/08/2025,Evening,480,99,Material shortage,268,14
+X4,M01,2025-08-01,Morning,480,10,Power cut,100,150
+L01264,M08,2025-09-30,Evening,480,46,Machine breakdown,542,10
+L00302,M07,2025-07-22,Evening,480,89,Material shortage,517,7
+L01151,M08,2025-09-22,MORNING,480,34,Tool change,608,1
+L01818,M05,10/11/2025,Evening,480,40,Machine breakdown,211,19
+L00480,M08,2025-08-04,Evening,480,57,Material shortage,574,7
+L01443,M02,2025-10-14,Morning,480,67,Power cut,374,11
+L00561,M01,2025-08-11,Morning,480,57,Machine breakdown,388,3
+L01853,M07,2025-11-12, Morning ,480,55,Machine breakdown,556,3
+L02317,M07,2025-12-16,Morning,480,0,,641,3
+L01889,M01,2025-11-15,Morning,480,33,Machine breakdown,413,8
+L00773,M03,2025-08-26,Morning,480,50,Material shortage,300,5
+L01875,M02,2025-11-14,MORNING,480,41,Machine breakdown,416,10
+L01542,M03,2025-10-21,Evening,480,108,Material shortage,246,4
+L00842,M05,2025-08-30,Evening,480,75,Material shortage,196,15
+L02324,M02,2025-12-17,Evening,480,53,Tool change,386,14
+L02368,M08,2025-12-19, Evening ,480,103,Machine breakdown,562,6
+L02163,M02,2025-12-05,MORNING,480,51,Machine breakdown,428,20
+L01831,M04,2025-11-11,Morning,480,114,Machine breakdown,228,13
+L00041,M05,2025-07-03,Morning,480,38,Tool change,197,12
+L02135,M04,2025-12-03,Morning,480,166,Machine breakdown,217,14
+L01713,M01,03/11/2025,Morning,480,75,Machine breakdown,392,9
+L01716,M02,2025-11-03,Evening,480,77,Material shortage,378,15
+L00663,M04,2025-08-18,Morning,480,134,Machine breakdown,228,6
+L01015,M04,2025-09-12,Morning,480,148,Operator not available,235,11
+L00584,M04,2025-08-12,EVENING,480,144,Tool change,230,18
+L01455,M08,2025-10-14,Morning,480,59,Machine breakdown,534,6
+L01847,M04,2025-11-12,Morning,480,127,Material shortage,255,11
+L01825,M01,2025-11-11,Morning,480,42,Machine breakdown,388,9
+L00359,M04,2025-07-26,Morning,480,103,Machine breakdown,245,14
+L00853,M03,2025-09-01,Morning,480,7,Operator not available,313,4
+L00105,M05,2025-07-08,Morning,480,85,Power cut,168,14
+L00235,M06,2025-07-17,MORNING,480,46,Machine breakdown,193,6
+L00695,M04,2025-08-20,Morning,480,145,Operator not available,219,13
+L00194,M01,2025-07-15,Evening,480,46,Material shortage,361,7
+L00617,M05,2025-08-14,Morning,480,55,Tool change,188,18
+L01396,M02,2025-10-10,Evening,480,90,Machine breakdown,340,8
+L01049,M05,2025-09-15,Morning,480,63,Tool change,192,9
+L01056,M08,2025-09-15, Evening ,480,0,,648,5
+L01424,M08,2025-10-11,EVENING,480,62,Machine breakdown,505,2
+L01157,M03,2025-09-23,Morning,480,111,Power cut,258,3
+L01917,M07,2025-11-17,Morning,480,7,Tool change,680,10
+L00634,M05,2025-08-15,Evening,480,49,Machine breakdown,192,14
+L00385,M01,2025-07-29,Morning,480,7,Material shortage,406,11
+L00850,M01,01/09/2025,Evening,480,95,Power cut,381,9
+L02294,M03,2025-12-15,Evening,480,92,Machine breakdown,261,10
+L00714,M05,2025-08-21,Evening,480,70,Machine breakdown,191,21
+L02355,M02,2025-12-19,Morning,480,40,Power cut,399,16
+L00090,M05,2025-07-07,Evening,480,77,Machine breakdown,179,18
+L01509,M03,2025-10-18,Morning,480,24,Material shortage,304,5
+L01363,M02,2025-10-08,Morning,480,68,Machine breakdown,360,10
+L00308,M02,23/07/2025,Evening,480,42,Material shortage,395,7
+L02279,M04,2025-12-13,Morning,480,128,Operator not available,224,18
+L01171,M02,24/09/2025,Morning,480,72,Operator not available,341,11
+L00743,M04,2025-08-23,Morning,480,112,Power cut,239,15
+L00922,M05,2025-09-05,EVENING,480,94,Machine breakdown,186,14
+L00211,M02,2025-07-16,Morning,480,43,Machine breakdown,396,14
+L00384,M08,2025-07-28,Evening,480,42,Operator not available,560,5
+L00691,M02,2025-08-20,Morning,480,71,Power cut,386,8
+L00709,M03,2025-08-21,Morning,480,25,Tool change,300,7
+L00403,M02,30/07/2025,MORNING,480,65,Machine breakdown,384,9
+L01850,M05,2025-11-12,Evening,480,94,Machine breakdown,175,10
+L02053,M03,2025-11-27,Morning,480,73,Machine breakdown,287,10
+L00999,M04,2025-09-11,Morning,480,137,Tool change,235,11
+L02010,M05,2025-11-24,Evening,480,62,Machine breakdown,195,19
+L02436,M02,2025-12-25,Evening,480,70,Machine breakdown,345,14
+L01208,M04,2025-09-26,EVENING,480,135,Machine breakdown,213,17
+L00404,M02,2025-07-30,Evening,480,44,Machine breakdown,391,10
+L02310,M03,2025-12-16,EVENING,480,62,Power cut,292,10
+L01083,M06,2025-09-17,Morning,480,2,Material shortage,228,15
+L01774,M07,2025-11-06,Evening,480,45,Operator not available,571,6
+L00442,M05,2025-08-01, Evening ,480,82,Power cut,195,21
+L01764,M02,2025-11-06,Evening,480,71,Machine breakdown,383,9
+L01437,M07,2025-10-13,Morning,480,23,Material shortage,656,7
+L00559,M08,2025-08-09,Morning,480,41,Operator not available,553,6
+L00861,M07,2025-09-01,Morning,480,0,,656,12
+L01134,M07,2025-09-20,Evening,480,22,Material shortage,643,4
+L02451,M02,2025-12-26,Morning,480,58,Material shortage,373,14
+L02148,M02,2025-12-04,Evening,480,76,Operator not available,361,6
+L00087,M04,2025-07-07,Morning,480,68,Material shortage,268,12
+L01679,M08,2025-10-30,Morning,480,42,Machine breakdown,597,6
+L02417,M01,2025-12-24,Morning,480,56,Machine breakdown,393,6
+L00463,M08,2025-08-02,Morning,480,52,Machine breakdown,581,6
+L00815,M08,2025-08-28,Morning,480,10,Machine breakdown,636,0
+L00854,M03,01/09/2025, Evening ,480,76,Operator not available,248,12
+L01006,M07,2025-09-11,Evening,480,43,Material shortage,587,8
+L01637,M03,2025-10-28,Morning,480,53,Operator not available,272,5
+L01694,M07,2025-10-31,Evening,480,45,Machine breakdown,589,5
+L00189,M07,2025-07-14,Morning,480,84,Material shortage,557,3
+L01562,M05,22/10/2025,Evening,480,106,Material shortage,183,14
+L00614,M03,2025-08-14,Evening,480,62,Tool change,293,8
+L00437,M03,01/08/2025, Morning ,480,78,Tool change,251,10
+L00164,M02,2025-07-12,Evening,480,72,Power cut,373,12
+L01972,M02,2025-11-21,Evening,480,39,Machine breakdown,429,16
+L01219,M02,27/09/2025,Morning,480,0,,446,18
+L01200,M08,2025-09-25,Evening,480,55,Power cut,520,5
+L00820,M02,29/08/2025,Evening,480,53,Machine breakdown,351,13
+L00515,M02,2025-08-07,Morning,480,24,Material shortage,442,22
+L00776,M04,2025-08-26,Evening,480,126,Operator not available,241,7
+L02416,M08,2025-12-23,Evening,480,48,Machine breakdown,610,3
+L01749,M03,2025-11-05,Morning,480,54,Machine breakdown,282,8
+L00487,M04,2025-08-05, Morning ,480,178,Machine breakdown,204,9
+L02273,M01,13/12/2025,Morning,480,72,Machine breakdown,334,9
+L00793,M05,2025-08-27,Morning,480,80,Machine breakdown,182,9
+L02177,M01,2025-12-06,Morning,480,36,Material shortage,414,6
+L00583,M04,12/08/2025,Morning,480,128,Machine breakdown,228,13
+L00578,M01,2025-08-12,Evening,480,52,Material shortage,343,8
+L00748,M06,2025-08-23,Evening,480,98,Tool change,169,6
+L00772,M02,2025-08-26,Evening,480,102,Machine breakdown,358,11
+L01952,M08,2025-11-19,Evening,480,96,Material shortage,554,5
+L02381,M07,20/12/2025,Morning,480,49,Tool change,538,8
+L00566,M03,2025-08-11,Evening,480,93,Material shortage,252,7
+L00178,M01,2025-07-14,Evening,480,108,Tool change,340,5
+L02439,M04,2025-12-25,Morning,480,149,Machine breakdown,239,8
+L01465,M05,2025-10-15,Morning,480,58,Machine breakdown,187,18
+L00580,M02,2025-08-12,Evening,480,81,Tool change,344,11
+X15,M01,2025-08-01,Morning,480,600,Power cut,100,0
+L00803,M02,2025-08-28,Morning,480,44,Machine breakdown,378,5
+L00259,M02,2025-07-19,Morning,480,43,Machine breakdown,386,9
+L00458,M05,02/08/2025,Evening,480,100,Tool change,180,16
+L00725,M03,2025-08-22,Morning,480,91,Machine breakdown,241,7
+L00116,M02,09/07/2025,Evening,480,51,Material shortage,408,13
+L02423,M04,2025-12-24,Morning,480,78,Material shortage,247,10
+L01104,M08,2025-09-18,Evening,480,56,Machine breakdown,558,5
+L02405,M03,23/12/2025,Morning,480,75,Material shortage,277,10
+L01783,M04,2025-11-07,Morning,480,109,Tool change,250,9
+L00547,M02,09/08/2025,Morning,480,72,Material shortage,383,10
+L01305,M05,2025-10-03,Morning,480,55,Material shortage,182,12
+L01826,M01,2025-11-11,Evening,480,99,Material shortage,350,4
+L00418,M01,2025-07-31,Evening,480,30,Material shortage,400,5
+L00047,M08,2025-07-03,Morning,480,8,Operator not available,674,7
+L00310,M03,2025-07-23,Evening,480,60,Machine breakdown,286,4
+L00878,M07,2025-09-02,Evening,480,28,Machine breakdown,580,10
+L01648,M08,2025-10-28,Evening,480,46,Tool change,595,6
+L02489,M05,2025-12-29,Morning,480,80,Tool change,180,17
+L02120,M04,2025-12-02,Evening,480,172,Tool change,198,8
+L01724,M06,03/11/2025,Evening,480,44,Power cut,194,11
+L02138,M05,2025-12-03,Evening,480,50,Machine breakdown,208,25
+L01846,M03,2025-11-12, Evening ,480,99,Power cut,260,7
+L01213,M07,2025-09-26,Morning,480,57,Tool change,542,1
+L00408,M04,30/07/2025,Evening,480,118,Machine breakdown,233,12
+L02099,M02,2025-12-01,Morning,480,76,Machine breakdown,338,10
+L00806,M03,28/08/2025,Evening,480,84,Machine breakdown,275,2
+L02031,M08,2025-11-25,Morning,480,18,Material shortage,651,5
+L00625,M01,2025-08-15,Morning,480,45,Operator not available,398,3
+L02491,M06,2025-12-29, Morning ,480,75,Power cut,199,6
+L02141,M07,2025-12-03,Morning,480,0,,656,3
+L02052,M02,2025-11-27,Evening,480,76,Material shortage,380,12
+L00193,M01,2025-07-15,Morning,480,50,Machine breakdown,380,7
+L01762,M01,2025-11-06,Evening,480,116,Operator not available,345,7
+L00122,M05,2025-07-09,Evening,480,46,Tool change,196,16
+L00312,M04,2025-07-23,Evening,480,164,Material shortage,194,13
+L01082,M05,17/09/2025,Evening,480,81,Machine breakdown,156,9
+L01043,M02,2025-09-15,Morning,480,33,Tool change,369,12
+L00741,M03,2025-08-23,Morning,480,69,Tool change,283,13
+L00883,M02,2025-09-03,MORNING,480,98,Material shortage,341,4
+L02071,M04,28/11/2025,Morning,480,156,Power cut,211,12
+L02396,M06,2025-12-22, Evening ,480,88,Machine breakdown,174,7
+L01377,M01,2025-10-09,Morning,480,64,Tool change,380,5
+L02340,M02,18/12/2025,Evening,480,64,Machine breakdown,377,15
+L00018,M01,2025-07-02,Evening,480,56,Tool change,393,4
+L00354,M01,2025-07-26,Evening,480,42,Machine breakdown,400,5
+L02033,M01,2025-11-26,Morning,480,59,Tool change,416,8
+L01263,M08,30/09/2025,MORNING,480,36,Power cut,585,7
+L00863,M08,2025-09-01,Morning,480,37,Operator not available,645,3
+L02140,M06,03/12/2025,Evening,480,81,Material shortage,174,8
+L00060,M06,2025-07-04,Evening,480,31,Tool change,194,7
+L01480,M04,2025-10-16,Evening,480,141,Tool change,227,14
+L01800,M04,2025-11-08,Evening,480,170,Machine breakdown,196,9
+L01095,M04,2025-09-18,Morning,480,109,Machine breakdown,266,12
+L01798,M03,2025-11-08,Evening,480,62,Machine breakdown,275,9
+L00422,M03,31/07/2025, Evening ,480,98,Machine breakdown,268,1
+L02274,M01,2025-12-13,Evening,480,19,Material shortage,404,8
+L00013,M07,2025-07-01,MORNING,480,31,Machine breakdown,567,3
+L01412,M02,2025-10-11,Evening,480,21,Machine breakdown,431,12
+L00372,M02,2025-07-28,Evening,480,68,Material shortage,358,11
+L00389,M03,2025-07-29,Morning,480,82,Material shortage,277,11
+L02142,M07,2025-12-03,Evening,480,30,Power cut,671,2
+L00420,M02,2025-07-31,Evening,480,87,Machine breakdown,339,4
+L01605,M03,2025-10-25,Morning,480,57,Machine breakdown,295,7
+L00938,M05,2025-09-06,Evening,480,89,Material shortage,170,11
+L00494,M07,2025-08-05,Evening,480,19,Tool change,650,2
+L02446,M07,2025-12-25,Evening,480,65,Power cut,545,5
+L02465,M01,27/12/2025,Morning,480,16,Power cut,396,13
+L01752,M04,2025-11-05,Evening,480,128,Power cut,219,13
+L00428,M06,2025-07-31,Evening,480,10,Operator not available,207,10
+L01936,M08,2025-11-18, Evening ,480,8,Material shortage,644,8
+L01308,M06,2025-10-03,Evening,480,78,Material shortage,183,6
+L00305,M01,2025-07-23,Morning,480,31,Operator not available,379,5
+L01685,M03,2025-10-31,MORNING,480,63,Operator not available,258,7
+L02320,M08,2025-12-16,Evening,480,78,Material shortage,534,1
+L00716,M06,2025-08-21,EVENING,480,83,Tool change,165,4
+L00981,M03,2025-09-10,Morning,480,70,Machine breakdown,276,12
+L00920,M04,2025-09-05,Evening,480,139,Machine breakdown,235,7
+L01307,M06,2025-10-03,Morning,480,45,Machine breakdown,192,11
+L00088,M04,2025-07-07,Evening,480,183,Operator not available,192,7
+L02200,M04,2025-12-08,Evening,480,146,Machine breakdown,223,13
+L00513,M01,07/08/2025,Morning,480,47,Operator not available,379,6
+L00110,M07,2025-07-08,Evening,480,30,Machine breakdown,591,8
+L00680,M04,2025-08-19,Evening,480,139,Machine breakdown,223,7
+L01931,M06,2025-11-18,Morning,480,32,Machine breakdown,211,11
+L01765,M03,2025-11-06,Morning,480,18,Material shortage,294,10
+L01274,M05,2025-10-01,Evening,480,99,Tool change,180,13
+L00229,M03,2025-07-17,Morning,480,77,Operator not available,267,5
+L02237,M07,10/12/2025,Morning,480,54,Machine breakdown,591,5
+L01442,M01,2025-10-14,Evening,480,29,Tool change,405,10
+L00662,M03,2025-08-18,Evening,480,71,Machine breakdown,275,9
+L01921,M01,2025-11-18,Morning,480,20,Tool change,416,12
+L01558,M03,22/10/2025,Evening,480,47,Machine breakdown,287,12
+L01668,M02,2025-10-30, Evening ,480,95,Machine breakdown,349,10
+L00738,M01,23/08/2025,Evening,480,57,Machine breakdown,396,4
+L01872,M08,13/11/2025,Evening,480,30,Machine breakdown,611,3
+L02462,M07,2025-12-26,Evening,480,110,Machine breakdown,506,5
+L01626,M05,2025-10-27,Evening,480,44,Material shortage,201,23
+L02134,M03,03/12/2025,Evening,480,103,Tool change,254,5
+L01999,M08,2025-11-22,Morning,480,39,Operator not available,594,5
+L00679,M04,2025-08-19,Morning,480,141,Machine breakdown,252,16
+L00822,M03,29/08/2025,Evening,480,76,Power cut,260,9
+L01136,M08,20/09/2025,Evening,480,66,Machine breakdown,534,6
+L00042,M05,2025-07-03,Evening,480,106,Power cut,172,9
+L02295,M04,2025-12-15,Morning,480,150,Operator not available,213,6
+L00213,M03,2025-07-16,Morning,480,91,Material shortage,242,6
+L00772,M02,2025-08-26,Evening,480,102,Machine breakdown,358,11
+L00323,M02,2025-07-24,Morning,480,47,Tool change,407,17
+L01702,M03,2025-11-01,Evening,480,52,Machine breakdown,294,12
+L02060,M06,27/11/2025,Evening,480,68,Machine breakdown,192,6
+L00931,M02,2025-09-06,Morning,480,95,Machine breakdown,355,12
+L00979,M02,2025-09-10, Morning ,480,94,Material shortage,375,4
+L00303,M08,2025-07-22,Morning,480,40,Machine breakdown,573,5
+L02384,M08,2025-12-20,Evening,480,0,,640,7
+L01260,M06,2025-09-30,Evening,480,75,Machine breakdown,178,8
+L00092,M06,07/07/2025,Evening,480,46,Machine breakdown,183,6
+L01044,M02,2025-09-15,Evening,480,30,Machine breakdown,409,12
+L01365,M03,2025-10-08,MORNING,480,58,Tool change,284,10
+L01207,M04,2025-09-26,Morning,480,109,Machine breakdown,250,12
+L00022,M03,2025-07-02,Evening,480,72,Machine breakdown,259,5
+L02506,M05,2025-12-30,Evening,480,65,Machine breakdown,196,19
+L00949,M03,2025-09-08,Morning,480,72,Machine breakdown,280,2
+L01106,M01,2025-09-19,Evening,480,45,Machine breakdown,415,13
+L01642,M05,2025-10-28,Evening,480,117,Material shortage,167,16
+L00423,M04,2025-07-31,Morning,480,100,Tool change,253,16
+L02476,M06,2025-12-27, Evening ,480,71,Material shortage,181,10
+L01670,M03,2025-10-30,Evening,480,56,Machine breakdown,287,10
+L01287,M04,2025-10-02,Morning,480,104,Material shortage,251,11
+L00208,M08,2025-07-15,Evening,480,78,Machine breakdown,544,4
+L00499,M02,2025-08-06,Morning,480,28,Power cut,415,10
+L02199,M04,2025-12-08,Morning,480,132,Operator not available,248,10
+L00071,M04,2025-07-05, Morning ,480,118,Tool change,245,15
+L02474,M05,2025-12-27,Evening,480,101,Tool change,176,15
+L01843,M02,2025-11-12,Morning,480,87,Material shortage,360,13
+L02477,M07,2025-12-27,MORNING,480,0,,656,1
+L02414,M07,2025-12-23,Evening,480,62,Machine breakdown,540,8
+L00021,M03,2025-07-02,Morning,480,20,Material shortage,297,7
+L00925,M07,2025-09-05,Morning,480,41,Machine breakdown,612,10
+L01038,M07,2025-09-13, Evening ,480,0,,582,11
+L00613,M03,2025-08-14,Morning,480,42,Machine breakdown,286,11
+L01310,M07,2025-10-03,Evening,480,36,Machine breakdown,621,6
+L01356,M06,2025-10-07,Evening,480,25,Machine breakdown,216,7
+L00045,M07,2025-07-03, Morning ,480,47,Machine breakdown,606,4
+L02510,M07,30/12/2025,Evening,480,28,Tool change,635,6
+L01851,M06,2025-11-12,Morning,480,45,Tool change,206,8
+L01625,M05,2025-10-27, Morning ,480,52,Power cut,189,19
+L01464,M04,2025-10-15,Evening,480,138,Tool change,216,13
+L00129,M01,2025-07-10,Morning,480,31,Machine breakdown,436,8
+L01856,M08,2025-11-12,Evening,480,46,Machine breakdown,606,10
+L00239,M08,2025-07-17,Morning,480,19,Machine breakdown,668,7
+L01425,M01,2025-10-13,Morning,480,2,Power cut,425,10
+L01097,M05,2025-09-18,Morning,480,69,Tool change,177,21
+L00665,M05,2025-08-18,Morning,480,114,Machine breakdown,169,15
+L00454,M03,2025-08-02,EVENING,480,69,Tool change,276,12
+L02015,M08,2025-11-24,Morning,480,73,Operator not available,587,4
+L01996,M06,2025-11-22,Evening,480,67,Material shortage,206,12
+L00687,M08,2025-08-19,Morning,480,38,Operator not available,611,6
+L01020,M06,12/09/2025,Evening,480,54,Machine breakdown,189,9
+L01003,M06,2025-09-11,Morning,480,45,Power cut,200,14
+L00520,M04,2025-08-07,Evening,480,148,Tool change,208,10
+L00178,M01,2025-07-14,Evening,480,108,Tool change,340,5
+L01904,M08,2025-11-15,Evening,480,89,Tool change,548,8
+L00204,M06,2025-07-15,Evening,480,56,Machine breakdown,194,5
+L01918,M07,2025-11-17, Evening ,480,83,Tool change,536,2
+L01366,M03,08/10/2025, Evening ,480,80,Tool change,279,7
+X6,M01,2025-08-01,Morning,480,10,Power cut,100,150
+L01130,M05,2025-09-20,Evening,480,44,Operator not available,191,13
+L00290,M01,2025-07-22,Evening,480,64,Machine breakdown,330,7
+L00048,M08,2025-07-03, Evening ,480,71,Machine breakdown,600,3
+L00160,M08,2025-07-11, Evening ,480,77,Machine breakdown,537,9
+L02370,M01,2025-12-20,Evening,480,60,Machine breakdown,386,4
+L01538,M01,2025-10-21,Evening,480,71,Machine breakdown,391,10
+L01196,M06,2025-09-25, Evening ,480,48,Machine breakdown,195,6
+L02263,M04,12/12/2025,Morning,480,150,Machine breakdown,233,8
+L00068,M02,2025-07-05,Evening,480,77,Tool change,362,15
+L01781,M03,07/11/2025,Morning,480,90,Tool change,266,10
+L01945,M05,2025-11-19,Morning,480,57,Tool change,203,14
+L01059,M02,2025-09-16,Morning,480,53,Tool change,388,6
+L01415,M04,2025-10-11,Morning,480,146,Machine breakdown,233,10
+L02045,M07,2025-11-26,Morning,480,23,Power cut,634,8
+L02490,M05,2025-12-29,Evening,480,78,Material shortage,194,18
+L02137,M05,2025-12-03,Morning,480,92,Operator not available,162,13
+L00406,M03,30/07/2025,Evening,480,50,Machine breakdown,301,16
+L01304,M04,03/10/2025,Evening,480,134,Material shortage,228,10
+L00286,M07,2025-07-21,Evening,480,22,Tool change,601,5
+L01828,M02,2025-11-11,Evening,480,56,Machine breakdown,367,15
+L00946,M01,2025-09-08,Evening,480,72,Machine breakdown,368,6
+L02519,M04,2025-12-31,Morning,480,113,Material shortage,251,8
+L01508,M02,2025-10-18,Evening,480,10,Machine breakdown,407,12
+L01184,M08,2025-09-24,Evening,480,74,Tool change,499,7
+L01646,M07,2025-10-28, Evening ,480,82,Tool change,580,9
+L01154,M01,2025-09-23, Evening ,480,49,Material shortage,387,9
+L02095,M08,2025-11-29,Morning,480,45,Machine breakdown,513,6
+L01877,M03,2025-11-14,Morning,480,78,Material shortage,284,10
+L02038,M03,2025-11-26,Evening,480,99,Tool change,261,4
+L00667,M06,2025-08-18,Morning,480,24,Machine breakdown,213,7
+L00252,M06,2025-07-18,Evening,480,74,Operator not available,165,3
+L02401,M01,2025-12-23,Morning,480,70,Power cut,370,7
+L01801,M05,2025-11-08,Morning,480,85,Machine breakdown,177,15
+L02190,M07,2025-12-06,Evening,480,38,Power cut,598,2
+L00604,M06,2025-08-13,Evening,480,81,Machine breakdown,185,9
+L00986,M05,2025-09-10,Evening,480,118,Power cut,160,9
+L02389,M03,2025-12-22,Morning,480,102,Operator not available,258,6
+L00906,M05,2025-09-04,Evening,480,83,Power cut,186,6
+L00526,M07,2025-08-07,Evening,480,29,Machine breakdown,563,5
+L01194,M05,25/09/2025,Evening,480,59,Machine breakdown,190,14
+L01837,M07,2025-11-11,Morning,480,8,Operator not available,599,9
+L00545,M01,2025-08-09,Morning,480,52,Power cut,395,10
+L00561,M01,2025-08-11,Morning,480,57,Machine breakdown,388,3
+L02444,M06,2025-12-25,Evening,480,128,Material shortage,159,6
+L01908,M02,2025-11-17,Evening,480,51,Machine breakdown,389,13
+L02288,M08,2025-12-13,Evening,480,102,Machine breakdown,567,11
+L02391,M04,2025-12-22,Morning,480,100,Material shortage,247,14
+L01607,M04,25/10/2025,Morning,480,129,Machine breakdown,245,14
+L01225,M05,27/09/2025,Morning,480,78,Machine breakdown,186,14
+L00673,M01,2025-08-19,Morning,480,26,Machine breakdown,377,10
+L00762,M05,2025-08-25, Evening ,480,100,Tool change,162,15
+L00378,M05,28/07/2025,Evening,480,88,Material shortage,178,9
+L02426,M05,2025-12-24,Evening,480,85,Tool change,185,16
+L01603,M02,2025-10-25,Morning,480,82,Machine breakdown,336,14
+L00744,M04,2025-08-23,Evening,480,107,Machine breakdown,238,16
+L01068,M06,16/09/2025,Evening,480,78,Machine breakdown,174,6
+L01891,M02,2025-11-15,Morning,480,48,Machine breakdown,359,18
+L00654,M07,2025-08-16,Evening,480,38,Material shortage,586,4
+L01888,M08,2025-11-14,Evening,480,36,Machine breakdown,581,2
+L02393,M05,2025-12-22,MORNING,480,68,Operator not available,188,19
+L00868,M02,2025-09-02,Evening,480,38,Machine breakdown,394,9
+L01570,M01,2025-10-23,Evening,480,56,Power cut,382,5
+L00848,M08,2025-08-30,EVENING,480,24,Machine breakdown,623,10
+L01092,M02,2025-09-18,Evening,480,39,Machine breakdown,385,8
+L01662,M07,29/10/2025,Evening,480,46,Machine breakdown,544,6
+L01512,M04,18/10/2025,EVENING,480,180,Machine breakdown,193,7
+L01444,M02,2025-10-14,Evening,480,72,Operator not available,361,13
+L00139,M06,2025-07-10,Morning,480,70,Tool change,181,10
+L00326,M03,2025-07-24,EVENING,480,80,Machine breakdown,272,9
+L00341,M03,2025-07-25,Morning,480,72,Material shortage,275,10
+L00554,M05,2025-08-09,Evening,480,97,Power cut,155,13
+L01040,M08,2025-09-13,Evening,480,45,Material shortage,561,4
+L01183,M08,2025-09-24,Morning,480,73,Machine breakdown,585,11
+L01639,M04,2025-10-28,Morning,480,121,Material shortage,263,10
+L02428,M06,2025-12-24,Evening,480,37,Tool change,213,7
+L02184,M04,2025-12-06,EVENING,480,149,Machine breakdown,224,20
+L01755,M06,2025-11-05,Morning,480,18,Machine breakdown,202,16
+L02195,M02,2025-12-08,Morning,480,58,Material shortage,369,8
+L01279,M08,01/10/2025,Morning,480,2,Power cut,624,7
+L01084,M06,2025-09-17,Evening,480,96,Power cut,174,7
+L01827,M02,11/11/2025,Morning,480,4,Material shortage,418,12
+L02173,M07,2025-12-05,Morning,480,0,,653,5
+L01969,M01,21/11/2025,Morning,480,44,Tool change,401,7
+L00328,M04,2025-07-24,Evening,480,162,Tool change,218,10
+L01434,M05,2025-10-13, Evening ,480,100,Material shortage,179,16
+L00100,M02,08/07/2025,Evening,480,54,Machine breakdown,411,11
+L00329,M05,2025-07-24,Morning,480,60,Material shortage,177,8
+L01857,M01,2025-11-13,Morning,480,63,Material shortage,394,8
+L01203,M02,2025-09-26,Morning,480,54,Tool change,351,11
+L00596,M02,2025-08-13,Evening,480,86,Machine breakdown,358,7
+L00591,M08,12/08/2025, Morning ,480,79,Tool change,533,3
+L01000,M04,2025-09-11,Evening,480,140,Machine breakdown,225,9
+L00825,M05,2025-08-29,Morning,480,63,Machine breakdown,198,9
+L01418,M05,2025-10-11,Evening,480,41,Power cut,206,15
+L02186,M05,2025-12-06,Evening,480,86,Operator not available,190,21
+L01164,M06,2025-09-23,Evening,480,46,Machine breakdown,196,12
+L00809,M05,2025-08-28,Morning,480,27,Power cut,205,19
+L00728,M04,2025-08-22,Evening,480,146,Operator not available,225,11
+L01285,M03,2025-10-02,Morning,480,42,Machine breakdown,292,7
+L01567,M08,2025-10-22,Morning,480,23,Tool change,628,9
+L02014,M07,2025-11-24,Evening,480,62,Operator not available,530,7
+L01604,M02,2025-10-25,Evening,480,61,Tool change,370,18
+L02207,M08,2025-12-08,Morning,480,59,Tool change,568,4
+L01078,M03,2025-09-17,Evening,480,74,Machine breakdown,282,8
+L01965,M07,2025-11-20,Morning,480,27,Tool change,637,6
+L00183,M04,2025-07-14,MORNING,480,118,Tool change,231,12
+L00375,M04,2025-07-28,Morning,480,125,Machine breakdown,237,14
+L00856,M04,2025-09-01,Evening,480,144,Machine breakdown,229,7
+L02356,M02,2025-12-19,EVENING,480,32,Machine breakdown,439,9
+L01552,M08,21/10/2025,Evening,480,46,Machine breakdown,589,8
+L00579,M02,2025-08-12,Morning,480,10,Machine breakdown,422,18
+L02127,M08,2025-12-02,Morning,480,46,Machine breakdown,607,5
+L01052,M06,15/09/2025,Evening,480,63,Operator not available,190,7
+L00790,M03,2025-08-27,Evening,480,52,Machine breakdown,287,8
+L01761,M01,2025-11-06,Morning,480,66,Machine breakdown,385,15
+L00942,M07,2025-09-06,Evening,480,59,Material shortage,599,5
+L00173,M07,2025-07-12,Morning,480,0,,619,7
+L01692,M06,2025-10-31,Evening,480,70,Machine breakdown,191,4
+L00331,M06,2025-07-24, Morning ,480,46,Machine breakdown,185,13
+L00952,M04,2025-09-08,Evening,480,136,Tool change,239,13
+L00488,M04,05/08/2025,Evening,480,130,Machine breakdown,226,9
+L00797,M07,2025-08-27,Morning,480,0,,698,8
+L02122,M05,2025-12-02,Evening,480,58,Tool change,192,20
+L01370,M05,2025-10-08,EVENING,480,86,Tool change,166,11
+L02357,M03,2025-12-19,Morning,480,48,Material shortage,305,6
+L00594,M01,2025-08-13,Evening,480,66,Tool change,373,4
+L00470,M03,2025-08-04,Evening,480,82,Tool change,264,9
+L02435,M02,2025-12-25,Morning,480,39,Material shortage,412,7
+L00698,M05,20/08/2025,Evening,480,107,Tool change,170,14
+L02466,M01,27/12/2025,Evening,480,75,Power cut,387,5
+L01400,M04,2025-10-10,Evening,480,138,Material shortage,234,18
+L00322,M01,2025-07-24,Evening,480,29,Power cut,437,10
+L02109,M07,01/12/2025,Morning,480,48,Operator not available,613,6
+L01976,M04,2025-11-21, Evening ,480,111,Tool change,242,13
+L01421,M07,2025-10-11, Morning ,480,16,Machine breakdown,618,4
+L02129,M01,03/12/2025,Morning,480,62,Machine breakdown,354,6
+L00908,M06,2025-09-04,Evening,480,31,Machine breakdown,224,10
+L02463,M08,2025-12-26,Morning,480,75,Material shortage,532,4
+L00783,M08,2025-08-26,Morning,480,66,Material shortage,559,6
+L00165,M03,2025-07-12,Morning,480,67,Material shortage,291,9
+L01485,M07,2025-10-16, Morning ,480,66,Machine breakdown,581,4
+L00251,M06,2025-07-18,Morning,480,100,Machine breakdown,180,2
+L01440,M08,2025-10-13,Evening,480,44,Material shortage,605,11
+L01085,M07,2025-09-17,Morning,480,62,Tool change,575,7
+L00202,M05,2025-07-15, Evening ,480,72,Tool change,188,20
+L00778,M05,26/08/2025,Evening,480,95,Operator not available,162,9
+L02418,M01,2025-12-24,Evening,480,60,Tool change,397,12
+L00780,M06,2025-08-26,EVENING,480,59,Machine breakdown,188,8
+L00400,M08,2025-07-29,Evening,480,25,Machine breakdown,629,9
+L00802,M01,2025-08-28,Evening,480,27,Tool change,394,8
+L02047,M08,2025-11-26,Morning,480,57,Machine breakdown,557,3
+L00814,M07,2025-08-28,Evening,480,19,Material shortage,630,7
+L02216,M04,2025-12-09,Evening,480,119,Machine breakdown,254,8
+L00029,M07,02/07/2025,Morning,480,42,Tool change,527,5
+L00642,M01,2025-08-16,Evening,480,36,Machine breakdown,402,10
+L00753,M01,2025-08-25,Morning,480,11,Machine breakdown,442,8
+L00082,M01,2025-07-07,Evening,480,23,Tool change,387,8
+L00927,M08,2025-09-05,Morning,480,6,Power cut,654,6
+L01618,M01,2025-10-27,Evening,480,74,Power cut,366,6
+L01061,M03,2025-09-16,Morning,480,43,Machine breakdown,297,6
+L01817,M05,2025-11-10,Morning,480,68,Machine breakdown,193,20
+L00452,M02,2025-08-02,Evening,480,69,Power cut,373,15
+L01611,M06,2025-10-25,Morning,480,55,Material shortage,189,3
+L02517,M03,2025-12-31,Morning,480,123,Material shortage,234,7
+L00127,M08,2025-07-09,Morning,480,82,Machine breakdown,502,5
+L02411,M06,2025-12-23,Morning,480,68,Machine breakdown,183,1
+L01372,M06,2025-10-08,Evening,480,98,Operator not available,171,4
+L00933,M03,2025-09-06,Morning,480,105,Operator not available,252,4
+L01758,M07,05/11/2025,Evening,480,49,Tool change,532,10
+L01024,M08,12/09/2025, Evening ,480,67,Tool change,512,8
+L00706,M01,21/08/2025,Evening,480,30,Machine breakdown,412,8
+L01141,M03,2025-09-22,Morning,480,55,Machine breakdown,284,10
+L01129,M05,2025-09-20,Morning,480,71,Tool change,197,15
+L01282,M01,2025-10-02,Evening,480,23,Material shortage,398,6
+L00380,M06,2025-07-28,Evening,480,21,Tool change,192,8
+L00536,M04,2025-08-08,EVENING,480,107,Tool change,255,16
+L01575,M04,2025-10-23,Morning,480,113,Power cut,253,10
+L00352,M08,2025-07-25,Evening,480,92,Machine breakdown,582,3
+L00294,M03,2025-07-22,EVENING,480,124,Machine breakdown,225,1
+L01721,M05,03/11/2025,Morning,480,105,Tool change,165,12
+L02197,M03,2025-12-08,Morning,480,59,Tool change,304,6
+L01417,M05,11/10/2025,Morning,480,70,Operator not available,171,15
+L01169,M01,2025-09-24,Morning,480,21,Machine breakdown,382,12
+L00885,M03,2025-09-03,Morning,480,0,,323,11
+L01116,M06,2025-09-19, Evening ,480,74,Machine breakdown,171,3
+L02023,M04,2025-11-25,Morning,480,137,Material shortage,226,9
+L01023,M08,2025-09-12,Morning,480,34,Tool change,588,3
+L00024,M04,2025-07-02,Evening,480,131,Machine breakdown,242,7
+L01615,M08,2025-10-25,Morning,480,95,Tool change,510,3
+L01942,M03,2025-11-19,Evening,480,38,Material shortage,290,10
+L02131,M02,2025-12-03,Morning,480,34,Machine breakdown,418,10
+L00756,M02,2025-08-25,EVENING,480,99,Tool change,336,5
+L00091,M06,2025-07-07,Morning,480,26,Power cut,193,8
+L00960,M08,08/09/2025,Evening,480,93,Machine breakdown,537,4
+L01159,M04,2025-09-23,Morning,480,144,Machine breakdown,234,5
+L01018,M05,2025-09-12,Evening,480,72,Machine breakdown,199,20
+L00524,M06,2025-08-07,Evening,480,53,Machine breakdown,189,6
+L00001,M01,2025-07-01,Morning,480,72,Material shortage,344,9
+L02206,M07,08/12/2025,Evening,480,72,Machine breakdown,578,6
+L00683,M06,2025-08-19, Morning ,480,110,Tool change,164,6
+L00234,M05,2025-07-17,Evening,480,79,Material shortage,176,14
+L00382,M07,2025-07-28,Evening,480,74,Tool change,501,4
+L02111,M08,2025-12-01,Morning,480,65,Material shortage,601,4
+L01492,M02,2025-10-17,Evening,480,73,Machine breakdown,352,14
+L01740,M06,2025-11-04,Evening,480,74,Material shortage,176,10
+L01252,M02,2025-09-30,Evening,480,54,Machine breakdown,345,6
+L01744,M08,2025-11-04,Evening,480,53,Operator not available,549,3
+L00916,M02,2025-09-05,Evening,480,38,Material shortage,419,10
+L00705,M01,2025-08-21,Morning,480,45,Power cut,394,10
+L01975,M04,2025-11-21,MORNING,480,125,Power cut,235,19
+L01727,M08,2025-11-03,Morning,480,67,Material shortage,583,9
+L01977,M05,2025-11-21,Morning,480,83,Operator not available,167,10
+L01645,M07,2025-10-28,Morning,480,6,Machine breakdown,651,8
+L00598,M03,2025-08-13, Evening ,480,70,Tool change,285,6
+L01793,M01,2025-11-08,Morning,480,66,Machine breakdown,340,5
+L01422,M07,2025-10-11,EVENING,480,24,Machine breakdown,600,3
+L01792,M08,2025-11-07,Evening,480,34,Machine breakdown,599,9
+L00224,M08,2025-07-16,EVENING,480,65,Machine breakdown,517,2
+L00134,M03,2025-07-10,Evening,480,63,Material shortage,282,5
+L02400,M08,2025-12-22,EVENING,480,74,Material shortage,554,11
+L00214,M03,16/07/2025,Evening,480,87,Power cut,270,9
+X13,M01,2025-08-01,Morning,480,600,Power cut,100,0
+L00573,M07,2025-08-11, Morning ,480,0,,630,5
+L01747,M02,2025-11-05,MORNING,480,62,Tool change,369,11
+L01545,M05,2025-10-21,Morning,480,33,Machine breakdown,184,16
+L00203,M06,2025-07-15,Morning,480,62,Tool change,171,4
+L00078,M07,2025-07-05, Evening ,480,57,Material shortage,593,10
+L01813,M03,10/11/2025,Morning,480,53,Machine breakdown,281,9
+L02509,M07,2025-12-30,Morning,480,56,Material shortage,567,6
+L01413,M03,2025-10-11,Morning,480,57,Machine breakdown,290,10
+L02415,M08,2025-12-23,Morning,480,27,Machine breakdown,613,1
+L00440,M04,2025-08-01,Evening,480,101,Tool change,242,19
+L02488,M04,2025-12-29,Evening,480,135,Material shortage,213,9
+L00175,M08,2025-07-12,Morning,480,69,Tool change,583,4
+L02280,M04,2025-12-13,Evening,480,160,Operator not available,231,14
+L01458,M01,2025-10-15,Evening,480,79,Power cut,358,5
+L00343,M04,2025-07-25,Morning,480,158,Operator not available,220,13
+L01033,M05,13/09/2025,Morning,480,51,Material shortage,198,11
+L00303,M08,2025-07-22,Morning,480,40,Machine breakdown,573,5
+L01576,M04,2025-10-23,Evening,480,154,Material shortage,219,11
+L00253,M07,2025-07-18,Morning,480,45,Machine breakdown,563,4
+L00298,M05,2025-07-22,Evening,480,107,Machine breakdown,161,16
+L00546,M01,2025-08-09,Evening,480,56,Machine breakdown,390,9
+L00544,M08,2025-08-08, Evening ,480,40,Material shortage,598,9
+L02316,M06,2025-12-16,Evening,480,59,Material shortage,182,6
+L02497,M01,2025-12-30,Morning,480,41,Machine breakdown,405,5
+L01347,M02,2025-10-07,Morning,480,23,Power cut,424,11
+L00595,M02,2025-08-13,Morning,480,25,Tool change,382,10
+L00909,M07,2025-09-04,Morning,480,67,Machine breakdown,551,3
+L01978,M05,2025-11-21,Evening,480,94,Tool change,168,16
+L00491,M06,2025-08-05,Morning,480,51,Power cut,197,5
+L02359,M04,2025-12-19,Morning,480,123,Tool change,236,14
+L01633,M01,2025-10-28,Morning,480,26,Machine breakdown,418,5
+L02002,M01,2025-11-24, Evening ,480,19,Material shortage,401,7
+L02278,M03,2025-12-13,Evening,480,55,Tool change,290,4
+L02276,M02,2025-12-13,Evening,480,25,Material shortage,358,8
+L02304,M08,2025-12-15,Evening,480,38,Machine breakdown,630,7
+L00395,M06,2025-07-29,Morning,480,56,Material shortage,179,7
+L01796,M02,2025-11-08,Evening,480,77,Material shortage,331,3
+L00686,M07,2025-08-19,Evening,480,54,Tool change,538,5
+L01321,M05,2025-10-04, Morning ,480,76,Material shortage,181,16
+L00789,M03,2025-08-27,Morning,480,35,Operator not available,290,11
+L02364,M06,2025-12-19,EVENING,480,79,Machine breakdown,165,12
+L00255,M08,18/07/2025,Morning,480,15,Tool change,630,10
+L02500,M02,2025-12-30,Evening,480,36,Power cut,394,12
+L01787,M06,2025-11-07,Morning,480,32,Machine breakdown,205,6
+L01270,M03,01/10/2025, Evening ,480,79,Tool change,252,9
+X11,M01,2025-08-01,Morning,480,600,Power cut,100,0
+L02165,M03,2025-12-05,Morning,480,124,Operator not available,229,5
+L00409,M05,2025-07-30,MORNING,480,56,Tool change,199,18
+L01951,M08,2025-11-19,Morning,480,35,Tool change,598,10
+L00358,M03,2025-07-26,Evening,480,61,Material shortage,293,9
+L01223,M04,2025-09-27, Morning ,480,92,Power cut,273,9
+L00630,M03,2025-08-15,EVENING,480,72,Machine breakdown,266,8
+L00702,M07,2025-08-20,Evening,480,68,Operator not available,570,6
+L01684,M02,2025-10-31,Evening,480,86,Tool change,360,10
+L00296,M04,2025-07-22,Evening,480,145,Tool change,230,8
+L00710,M03,2025-08-21,Evening,480,49,Machine breakdown,289,10
+L02333,M07,2025-12-17,Morning,480,56,Machine breakdown,576,9
+L00012,M06,2025-07-01,Evening,480,56,Tool change,182,7
+L00641,M01,2025-08-16, Morning ,480,78,Material shortage,359,10
+L02362,M05,2025-12-19,Evening,480,136,Operator not available,151,13
+L01334,M03,2025-10-06,Evening,480,63,Power cut,282,9
+L02225,M01,2025-12-10,MORNING,480,40,Material shortage,390,6
+L01448,M04,2025-10-14, Evening ,480,151,Machine breakdown,223,15
+L00282,M05,2025-07-21, Evening ,480,58,Machine breakdown,183,19
+L01037,M07,2025-09-13,Morning,480,17,Material shortage,615,8
+L00947,M02,2025-09-08,Morning,480,0,,437,7
+L00517,M03,2025-08-07,Morning,480,37,Operator not available,300,4
+L00923,M06,2025-09-05,Morning,480,46,Machine breakdown,193,8
+L00619,M06,14/08/2025,Morning,480,14,Power cut,207,6
+L00149,M03,2025-07-11,Morning,480,31,Tool change,290,14
+L00398,M07,2025-07-29,EVENING,480,25,Material shortage,585,6
+L01882,M05,2025-11-14,Evening,480,109,Material shortage,172,15
+L01776,M08,2025-11-06,Evening,480,61,Tool change,585,7
+L01352,M04,2025-10-07,Evening,480,143,Machine breakdown,219,7
+L00720,M08,2025-08-21,Evening,480,41,Tool change,611,5
+L01511,M04,2025-10-18,Morning,480,146,Machine breakdown,225,11
+L01602,M01,2025-10-25,Evening,480,90,Machine breakdown,368,7
+L01842,M01,2025-11-12,Evening,480,31,Tool change,414,13
+L02011,M06,2025-11-24,Morning,480,8,Machine breakdown,208,9
+L01547,M06,2025-10-21,Morning,480,60,Material shortage,192,9
+L02166,M03,05/12/2025,Evening,480,27,Tool change,286,8
+L02498,M01,30/12/2025,Evening,480,79,Machine breakdown,353,3
+L01296,M08,2025-10-02,Evening,480,56,Tool change,581,5
+L01277,M07,2025-10-01,Morning,480,0,,664,6
+L00656,M08,2025-08-16,Evening,480,59,Material shortage,599,6
+L00627,M02,2025-08-15,Morning,480,48,Machine breakdown,406,11
+L00556,M06,2025-08-09,Evening,480,22,Material shortage,214,8
+L02081,M01,2025-11-29,Morning,480,54,Operator not available,392,5
+L01111,M04,19/09/2025,Morning,480,129,Power cut,236,19
+L01189,M03,25/09/2025,Morning,480,70,Tool change,300,13
+L02179,M02,2025-12-06, Morning ,480,68,Power cut,360,6
+L01121,M01,2025-09-20,Morning,480,57,Machine breakdown,391,9
+L01145,M05,2025-09-22,Morning,480,64,Machine breakdown,195,15
+L00638,M07,2025-08-15,Evening,480,34,Tool change,599,3
+L00108,M06,2025-07-08,Evening,480,87,Tool change,154,5
+L01880,M04,2025-11-14, Evening ,480,159,Machine breakdown,211,9
+L01218,M01,2025-09-27,Evening,480,53,Tool change,392,15
+L01870,M07,2025-11-13, Evening ,480,46,Machine breakdown,541,6
+L00327,M04,24/07/2025,Morning,480,145,Machine breakdown,221,11
+L01368,M04,2025-10-08,EVENING,480,160,Machine breakdown,215,13
+L01133,M07,20/09/2025,Morning,480,24,Machine breakdown,564,3
+L01180,M06,2025-09-24,Evening,480,49,Machine breakdown,191,8
+L01708,M06,2025-11-01,Evening,480,73,Machine breakdown,182,7
+L01555,M02,2025-10-22,Morning,480,29,Material shortage,438,17
+L02335,M08,2025-12-17,Morning,480,77,Machine breakdown,529,7
+L00668,M06,2025-08-18,Evening,480,38,Tool change,201,8
+L01852,M06,2025-11-12,Evening,480,67,Operator not available,180,5
+L00874,M05,2025-09-02,EVENING,480,57,Material shortage,193,12
+L00376,M04,2025-07-28,Evening,480,154,Tool change,216,8
+L01929,M05,18/11/2025,Morning,480,116,Tool change,171,16
+L01647,M08,2025-10-28,Morning,480,44,Machine breakdown,579,8
+L01054,M07,2025-09-15,Evening,480,57,Tool change,602,8
+L00481,M01,2025-08-05,Morning,480,56,Machine breakdown,386,5
+L00987,M06,2025-09-10,Morning,480,82,Machine breakdown,174,6
+L00597,M03,13/08/2025,Morning,480,67,Machine breakdown,295,13
+L01503,M08,2025-10-17,Morning,480,23,Machine breakdown,633,6
+L01373,M07,2025-10-08,MORNING,480,65,Tool change,583,6
+L02482,M01,2025-12-29,Evening,480,73,Machine breakdown,391,9
+L00721,M01,2025-08-22,Morning,480,17,Machine breakdown,432,5
+L01510,M03,2025-10-18,Evening,480,29,Tool change,300,6
+L02334,M07,2025-12-17,Evening,480,42,Machine breakdown,592,9
+L00472,M04,2025-08-04,Evening,480,166,Machine breakdown,215,9
+L01387,M06,2025-10-09,Morning,480,44,Machine breakdown,196,4
+L00017,M01,2025-07-02, Morning ,480,77,Tool change,402,10
+L01960,M04,20/11/2025,Evening,480,163,Machine breakdown,204,11
+L01869,M07,2025-11-13,Morning,480,3,Operator not available,633,7
+L00076,M06,2025-07-05,Evening,480,74,Operator not available,187,10
+L00135,M04,2025-07-10,Morning,480,128,Operator not available,246,16
+L00002,M01,2025-07-01,Evening,480,69,Machine breakdown,387,7
+L00763,M06,2025-08-25,Morning,480,3,Power cut,215,6
+L00438,M03,2025-08-01,Evening,480,103,Machine breakdown,250,6
+L02151,M04,2025-12-04,MORNING,480,173,Power cut,203,6
+L02454,M03,2025-12-26,Evening,480,103,Power cut,257,7
+L00320,M08,23/07/2025,Evening,480,84,Tool change,532,7
+L01778,M01,2025-11-07,Evening,480,87,Power cut,333,10
+L01711,M08,2025-11-01,Morning,480,31,Machine breakdown,578,10
+L02132,M02,2025-12-03,Evening,480,45,Machine breakdown,382,12
+L00932,M02,2025-09-06,EVENING,480,47,Machine breakdown,357,10
+L02084,M02,2025-11-29,Evening,480,65,Power cut,341,8
+L00519,M04,07/08/2025,Morning,480,89,Machine breakdown,262,13
+L00690,M01,2025-08-20,EVENING,480,45,Machine breakdown,355,13
+L01807,M08,08/11/2025,Morning,480,61,Machine breakdown,609,5
+L00700,M06,2025-08-20,EVENING,480,57,Machine breakdown,191,9
+L01346,M01,2025-10-07,Evening,480,58,Tool change,398,3
+L00568,M04,2025-08-11,Evening,480,127,Power cut,247,12
+L00209,M01,2025-07-16,Morning,480,78,Tool change,367,4
+L01276,M06,2025-10-01,EVENING,480,44,Operator not available,199,10
+L00379,M06,2025-07-28,Morning,480,55,Material shortage,202,7
+L01192,M04,2025-09-25,Evening,480,162,Machine breakdown,210,12
+L01559,M04,22/10/2025,Morning,480,122,Power cut,240,7
+L01087,M08,2025-09-17,Morning,480,22,Machine breakdown,590,3
+L01937,M01,2025-11-19,Morning,480,63,Tool change,375,9
+L00983,M04,2025-09-10,Morning,480,143,Material shortage,218,8
+L01114,M05,19/09/2025,Evening,480,114,Machine breakdown,172,11
+L02168,M04,2025-12-05,Evening,480,154,Operator not available,224,7
+L01963,M06,2025-11-20,Morning,480,58,Machine breakdown,182,8
+L01181,M07,2025-09-24,MORNING,480,48,Tool change,567,4
+L01466,M05,2025-10-15,Evening,480,37,Machine breakdown,182,17
+L01619,M02,2025-10-27,Morning,480,66,Power cut,362,10
+L01919,M08,2025-11-17,Morning,480,42,Tool change,636,6
+L00415,M08,2025-07-30,Morning,480,53,Tool change,586,9
+L00476,M06,2025-08-04,Evening,480,43,Tool change,199,12
+L01699,M02,2025-11-01, Morning ,480,40,Machine breakdown,391,18
+L02298,M05,2025-12-15,Evening,480,99,Machine breakdown,175,9
+L01577,M05,2025-10-23,Morning,480,55,Machine breakdown,206,16
+L01536,M08,2025-10-20,Evening,480,87,Power cut,544,5
+L01115,M06,2025-09-19,Morning,480,21,Material shortage,199,9
+L01008,M08,2025-09-11,Evening,480,88,Tool change,528,2
+L00648,M04,16/08/2025,Evening,480,182,Material shortage,187,7
+L00707,M02,2025-08-21,Morning,480,53,Machine breakdown,381,7
+L01788,M06,2025-11-07,Evening,480,88,Operator not available,171,4
+L00522,M05,2025-08-07,Evening,480,81,Machine breakdown,168,17
+L00718,M07,2025-08-21,Evening,480,6,Tool change,635,7
+L01715,M02,2025-11-03,Morning,480,32,Tool change,418,13
+L01155,M02,2025-09-23,Morning,480,72,Material shortage,395,12
+X5,M01,2025-08-01,Morning,480,600,Power cut,100,0
+L00988,M06,2025-09-10,Evening,480,78,Material shortage,194,12
+L01885,M07,2025-11-14,Morning,480,29,Material shortage,622,5
+L00871,M04,2025-09-02,Morning,480,113,Machine breakdown,249,19
+L01498,M05,2025-10-17,Evening,480,71,Machine breakdown,157,10
+L01138,M01,2025-09-22,Evening,480,34,Machine breakdown,410,5
+L00866,M01,2025-09-02,Evening,480,66,Machine breakdown,371,9
+L00768,M08,2025-08-25,Evening,480,105,Material shortage,524,5
+L00190,M07,2025-07-14,Evening,480,46,Machine breakdown,644,3
+L00635,M06,2025-08-15,Morning,480,95,Machine breakdown,164,6
+L01205,M03,26/09/2025,Morning,480,100,Material shortage,265,9
+L00180,M02,2025-07-14,Evening,480,79,Power cut,364,5
+L00150,M03,2025-07-11,Evening,480,89,Material shortage,255,7
+L01122,M01,2025-09-20,Evening,480,79,Machine breakdown,345,7
+L01779,M02,07/11/2025,Morning,480,47,Power cut,412,8
+L02149,M03,2025-12-04,Morning,480,51,Power cut,287,10
+L02403,M02,2025-12-23,Morning,480,47,Power cut,374,13
+L00640,M08,15/08/2025,Evening,480,17,Tool change,553,6
+L01729,M01,2025-11-04,Morning,480,65,Machine breakdown,370,10
+L00864,M08,2025-09-01,Evening,480,71,Machine breakdown,558,8
+L02402,M01,2025-12-23, Evening ,480,12,Power cut,423,8
+X12,M01,2025-08-01,Morning,480,10,Power cut,100,150
+L01617,M01,2025-10-27, Morning ,480,15,Operator not available,459,13
+L00346,M05,2025-07-25,Evening,480,76,Machine breakdown,178,10
+L01864,M04,2025-11-13,Evening,480,124,Machine breakdown,232,10
+L01275,M06,2025-10-01,Morning,480,52,Material shortage,193,10
+L02056,M04,2025-11-27,Evening,480,163,Tool change,232,15
+L01320,M04,2025-10-04,Evening,480,167,Machine breakdown,203,11
+L01661,M07,2025-10-29,Morning,480,11,Tool change,651,2
+L00051,M02,04/07/2025,Morning,480,60,Machine breakdown,387,9
+L02052,M02,2025-11-27,Evening,480,76,Material shortage,380,12
+L01879,M04,14/11/2025,Morning,480,138,Machine breakdown,207,9
+L02107,M06,2025-12-01,Morning,480,42,Tool change,196,11
+L00969,M05,2025-09-09,Morning,480,81,Operator not available,179,19
+L00263,M04,2025-07-19,Morning,480,167,Power cut,219,9
+L00121,M05,2025-07-09,Morning,480,87,Tool change,179,13
+L00988,M06,2025-09-10,Evening,480,78,Material shortage,194,12
+L01317,M03,2025-10-04,Morning,480,71,Machine breakdown,270,10
+L01887,M08,14/11/2025,Morning,480,49,Machine breakdown,621,7
+L00220,M06,2025-07-16,Evening,480,74,Operator not available,160,8
+L00268,M06,2025-07-19,Evening,480,57,Tool change,197,8
+L01393,M01,2025-10-10,Morning,480,21,Machine breakdown,459,7
+L01217,M01,2025-09-27,Morning,480,37,Machine breakdown,402,9
+L00844,M06,30/08/2025,Evening,480,55,Machine breakdown,194,9
+L00291,M02,2025-07-22,Morning,480,40,Machine breakdown,440,18
+L00693,M03,2025-08-20,Morning,480,70,Machine breakdown,263,9
+L00698,M05,20/08/2025,Evening,480,107,Tool change,170,14
+L01286,M03,2025-10-02,Evening,480,41,Machine breakdown,289,5
+L00479,M08,2025-08-04,Morning,480,57,Machine breakdown,619,11
+L01414,M03,2025-10-11,Evening,480,87,Material shortage,245,6
+L00717,M07,2025-08-21,MORNING,480,21,Material shortage,608,8
+L02303,M08,2025-12-15,Morning,480,20,Tool change,667,4
+L01571,M02,2025-10-23,Morning,480,39,Operator not available,377,9
+L00075,M06,05/07/2025,MORNING,480,79,Tool change,180,10
+L01211,M06,2025-09-26,Morning,480,61,Machine breakdown,193,4
+L00575,M08,2025-08-11,Morning,480,51,Tool change,633,4
+L02345,M05,2025-12-18,Morning,480,78,Machine breakdown,164,15
+L01457,M01,2025-10-15,Morning,480,53,Machine breakdown,360,7
+L01539,M02,2025-10-21,Morning,480,58,Tool change,389,17
+L01804,M06,2025-11-08,Evening,480,96,Power cut,177,5
+L01621,M03,2025-10-27,Morning,480,83,Tool change,257,5
+L00774,M03,2025-08-26,Evening,480,78,Tool change,281,6
+L02514,M01,31/12/2025, Evening ,480,60,Tool change,392,4
+L01036,M06,2025-09-13, Evening ,480,88,Operator not available,180,9
+L01790,M07,2025-11-07,EVENING,480,8,Machine breakdown,616,6
+L01876,M02,14/11/2025,Evening,480,31,Material shortage,416,12
+L00318,M07,2025-07-23,Evening,480,59,Machine breakdown,600,7
+L00964,M02,2025-09-09,Evening,480,39,Material shortage,366,14
+L00655,M08,2025-08-16,MORNING,480,23,Power cut,606,7
+L01021,M07,2025-09-12,Morning,480,12,Power cut,598,4
+L01250,M01,2025-09-30,Evening,480,2,Power cut,425,7
+L02241,M01,11/12/2025,Morning,480,48,Machine breakdown,388,7
+L01941,M03,2025-11-19,MORNING,480,67,Tool change,275,10
+L01693,M07,2025-10-31,MORNING,480,3,Material shortage,641,6
+L01234,M01,2025-09-29,Evening,480,35,Machine breakdown,412,3
+L01985,M01,2025-11-22,Morning,480,50,Tool change,373,5
+L01866,M05,2025-11-13,Evening,480,75,Material shortage,183,12
+L00956,M06,2025-09-08, Evening ,480,41,Machine breakdown,197,7
+L02001,M01,2025-11-24,Morning,480,30,Machine breakdown,411,11
+L02450,M01,2025-12-26,Evening,480,62,Machine breakdown,388,10
+L01204,M02,2025-09-26,Evening,480,95,Material shortage,356,9
+L00902,M03,2025-09-04,Evening,480,60,Machine breakdown,302,9
+L01671,M04,2025-10-30, Morning ,480,138,Power cut,219,16
+L00514,M01,2025-08-07,Evening,480,81,Machine breakdown,371,6
+L01337,M05,2025-10-06,Morning,480,61,Machine breakdown,186,12
+L00441,M05,2025-08-01,Morning,480,58,Material shortage,166,11
+L00622,M07,2025-08-14, Evening ,480,14,Machine breakdown,670,8
+L01185,M01,25/09/2025,Morning,480,25,Machine breakdown,419,6
+L00984,M04,2025-09-10,Evening,480,115,Material shortage,244,11
+L02371,M02,2025-12-20,Morning,480,18,Material shortage,414,11
+L01881,M05,2025-11-14,Morning,480,42,Machine breakdown,202,12
+L01401,M05,2025-10-10,Morning,480,101,Machine breakdown,145,10
+L00206,M07,2025-07-15,Evening,480,66,Operator not available,567,11
+L02192,M08,06/12/2025,Evening,480,51,Machine breakdown,610,6
+L01313,M01,2025-10-04,Morning,480,53,Machine breakdown,366,6
+L00057,M05,2025-07-04,MORNING,480,77,Machine breakdown,186,17
+L01709,M07,2025-11-01,MORNING,480,0,,640,2
+L01409,M01,2025-10-11,Morning,480,47,Machine breakdown,358,9
+L00501,M03,2025-08-06,Morning,480,71,Material shortage,266,10
+L01160,M04,2025-09-23,Evening,480,138,Material shortage,235,12
+L02255,M08,2025-12-11,Morning,480,62,Material shortage,570,4
+L01256,M04,2025-09-30,Evening,480,141,Machine breakdown,228,7
+L00532,M02,08/08/2025,Evening,480,58,Tool change,361,10
+L00426,M05,2025-07-31,Evening,480,70,Machine breakdown,178,12
+L01675,M06,2025-10-30,Morning,480,59,Material shortage,180,7
+L00742,M03,2025-08-23,Evening,480,82,Tool change,277,11
+L02229,M03,10/12/2025,Morning,480,57,Machine breakdown,272,10
+L02314,M05,16/12/2025, Evening ,480,88,Machine breakdown,178,11
+L01335,M04,2025-10-06,Morning,480,120,Operator not available,257,10
+L00590,M07,2025-08-12,Evening,480,35,Material shortage,581,10
+L00238,M07,17/07/2025,Evening,480,22,Tool change,593,7
+L01905,M01,17/11/2025,Morning,480,49,Operator not available,415,9
+L01261,M07,2025-09-30,MORNING,480,51,Machine breakdown,580,11
+L01451,M06,2025-10-14,Morning,480,86,Tool change,182,9
+L01165,M07,23/09/2025,Morning,480,33,Machine breakdown,547,2
+L01174,M03,2025-09-24,Evening,480,79,Machine breakdown,241,9
+L01606,M03,2025-10-25,Evening,480,73,Operator not available,278,5
+L00606,M07,2025-08-13,Evening,480,34,Tool change,657,8
+L02502,M03,2025-12-30,Evening,480,87,Operator not available,262,4
+L00176,M08,2025-07-12,Evening,480,53,Machine breakdown,612,6
+L01738,M05,2025-11-04,Evening,480,48,Power cut,197,10
+L01035,M06,2025-09-13,Morning,480,79,Power cut,178,6
+L01214,M07,2025-09-26,Evening,480,67,Power cut,599,6
+L01784,M04,07/11/2025,Evening,480,176,Power cut,212,4
+L01481,M05,2025-10-16,Morning,480,90,Material shortage,184,14
+L02017,M01,2025-11-25,Morning,480,0,,435,11
+L01435,M06,2025-10-13,Morning,480,28,Power cut,207,9
+L02025,M05,2025-11-25,Morning,480,68,Power cut,178,18
+L01391,M08,2025-10-09,Morning,480,38,Machine breakdown,616,5
+L01342,M07,2025-10-06, Evening ,480,26,Tool change,614,6
+L01518,M07,2025-10-18,Evening,480,24,Power cut,585,4
+L02126,M07,02/12/2025,Evening,480,35,Material shortage,585,8
+L01696,M08,2025-10-31,EVENING,480,16,Power cut,645,8
+L02145,M01,2025-12-04, Morning ,480,51,Material shortage,390,10
+L00153,M05,2025-07-11,Morning,480,15,Tool change,205,16
+L01583,M08,2025-10-23,Morning,480,7,Power cut,683,7
+L01598,M07,2025-10-24,Evening,480,63,Tool change,518,7
+L00212,M02,16/07/2025, Evening ,480,87,Machine breakdown,355,7
+L02091,M06,2025-11-29,Morning,480,97,Machine breakdown,169,7
+L02119,M04,2025-12-02,Morning,480,109,Machine breakdown,235,6
+L00860,M06,2025-09-01,Evening,480,50,Operator not available,184,9
+L02479,M08,2025-12-27,Morning,480,84,Operator not available,538,7
+L00349,M07,2025-07-25,Morning,480,12,Material shortage,629,4
+L01777,M01,2025-11-07,MORNING,480,40,Power cut,392,8
+L02219,M06,2025-12-09,Morning,480,41,Material shortage,193,10
+L01984,M08,21/11/2025,Evening,480,62,Material shortage,526,9
+L00884,M02,2025-09-03,Evening,480,43,Material shortage,407,6
+L02469,M03,2025-12-27, Morning ,480,48,Machine breakdown,292,11
+L02508,M06,2025-12-30,Evening,480,107,Power cut,163,3
+L02434,M01,25/12/2025,Evening,480,43,Tool change,380,8
+L00265,M05,2025-07-19,MORNING,480,70,Operator not available,187,13
+L00292,M02,22/07/2025,Evening,480,65,Power cut,374,11
+L00254,M07,2025-07-18,Evening,480,17,Machine breakdown,648,5
+L01909,M03,2025-11-17,Morning,480,74,Tool change,278,12
+L01624,M04,2025-10-27,EVENING,480,123,Machine breakdown,250,19
+L02242,M01,2025-12-11,Evening,480,52,Material shortage,383,8
+L01179,M06,2025-09-24,Morning,480,5,Machine breakdown,206,10
+L00792,M04,2025-08-27,Evening,480,150,Machine breakdown,214,8
+L00023,M04,2025-07-02,Morning,480,148,Power cut,216,6
+L01563,M06,2025-10-22,Morning,480,77,Machine breakdown,182,5
+L02481,M01,29/12/2025,Morning,480,20,Machine breakdown,416,6
+L00701,M07,2025-08-20,Morning,480,65,Machine breakdown,563,4
+L00882,M01,03/09/2025,Evening,480,51,Tool change,391,6
+L00339,M02,25/07/2025,Morning,480,51,Machine breakdown,389,15
+L02178,M01,2025-12-06,Evening,480,22,Power cut,417,8
+L01431,M04,2025-10-13,Morning,480,137,Material shortage,229,11
+L02009,M05,2025-11-24,Morning,480,66,Machine breakdown,198,15
+L01283,M02,2025-10-02,Morning,480,48,Machine breakdown,372,15
+L00228,M02,2025-07-17,Evening,480,67,Machine breakdown,357,13
+L00007,M04,2025-07-01,Morning,480,115,Tool change,244,8
+L01488,M08,16/10/2025,Evening,480,66,Machine breakdown,537,5
+L00108,M06,2025-07-08,Evening,480,87,Tool change,154,5
+L01389,M07,2025-10-09,Morning,480,6,Machine breakdown,684,8
+L01405,M07,2025-10-10,Morning,480,81,Machine breakdown,545,5
+L01452,M06,14/10/2025,Evening,480,54,Material shortage,190,6
+L02404,M02,23/12/2025,Evening,480,11,Machine breakdown,388,11
+L00956,M06,2025-09-08, Evening ,480,41,Machine breakdown,197,7
+L01681,M01,2025-10-31,Morning,480,54,Material shortage,393,7
+L01190,M03,2025-09-25,Evening,480,125,Machine breakdown,236,2
+L00858,M05,2025-09-01,Evening,480,92,Power cut,166,19
+L00593,M01,2025-08-13,MORNING,480,0,,436,13
+L01635,M02,2025-10-28,Morning,480,57,Machine breakdown,382,5
+X8,M01,2025-08-01,Morning,480,10,Power cut,100,150
+L01549,M07,2025-10-21,Morning,480,57,Material shortage,559,4
+L00031,M08,2025-07-02,Morning,480,62,Machine breakdown,589,5
+L00011,M06,01/07/2025,Morning,480,0,,229,14
+L01629,M07,2025-10-27,Morning,480,38,Material shortage,605,8
+L00439,M04,2025-08-01,Morning,480,156,Machine breakdown,219,12
+L01367,M04,2025-10-08,Morning,480,133,Machine breakdown,229,11
+L00972,M06,2025-09-09,Evening,480,68,Tool change,185,5
+L00711,M04,2025-08-21,Morning,480,102,Material shortage,248,8
+L00413,M07,2025-07-30,Morning,480,0,,652,5
+L01483,M06,2025-10-16,Morning,480,39,Power cut,206,9
+L02055,M04,27/11/2025,Morning,480,124,Machine breakdown,243,18
+L00670,M07,2025-08-18,EVENING,480,35,Tool change,609,6
+L00867,M02,2025-09-02,Morning,480,51,Material shortage,368,10
+L01193,M05,2025-09-25,Morning,480,96,Tool change,166,21
+L00846,M07,30/08/2025,Evening,480,30,Material shortage,631,6
+L00126,M07,2025-07-09,Evening,480,47,Material shortage,545,5
+L00258,M01,2025-07-19,Evening,480,36,Material shortage,374,6
+L02312,M04,2025-12-16,Evening,480,178,Operator not available,211,9
+L01494,M03,2025-10-17,Evening,480,71,Machine breakdown,270,6
+L01968,M08,2025-11-20,Evening,480,63,Tool change,572,5
+L01927,M04,2025-11-18, Morning ,480,157,Material shortage,236,9
+L01338,M05,2025-10-06,Evening,480,91,Tool change,181,15
+L02073,M05,28/11/2025,Morning,480,40,Machine breakdown,204,18
+L01161,M05,2025-09-23,Morning,480,38,Operator not available,199,15
+L02012,M06,2025-11-24,Evening,480,37,Tool change,189,4
+L01029,M03,2025-09-13,Morning,480,49,Power cut,288,6
+L01060,M02,2025-09-16,Evening,480,35,Machine breakdown,374,6
+L00199,M04,2025-07-15, Morning ,480,120,Machine breakdown,249,18
+L00629,M03,2025-08-15,Morning,480,44,Machine breakdown,320,4
+L00410,M05,2025-07-30,Evening,480,97,Material shortage,163,14
+L02378,M05,2025-12-20,Evening,480,90,Tool change,169,9
+L01741,M07,04/11/2025,Morning,480,44,Material shortage,572,9
+L02116,M02,2025-12-02,Evening,480,61,Machine breakdown,377,11
+L01199,M08,2025-09-25,Morning,480,52,Machine breakdown,589,5
+L01202,M01,2025-09-26,Evening,480,25,Material shortage,415,6
+L01300,M02,2025-10-03,Evening,480,85,Tool change,385,11
+L02398,M07,2025-12-22,Evening,480,0,,655,10
+L00014,M07,2025-07-01,Evening,480,23,Power cut,640,9
+L02208,M08,08/12/2025,Evening,480,62,Machine breakdown,574,7
+L02268,M06,2025-12-12, Evening ,480,39,Tool change,206,9
+L00657,M01,18/08/2025,Morning,480,83,Machine breakdown,337,4
+L00537,M05,2025-08-08,Morning,480,96,Machine breakdown,176,11
+L00968,M04,09/09/2025,Evening,480,140,Machine breakdown,236,9
+L02452,M02,2025-12-26,Evening,480,67,Material shortage,352,7
+L01666,M01,2025-10-30,Evening,480,45,Machine breakdown,396,5
+L01663,M08,2025-10-29,Morning,480,70,Machine breakdown,570,6
+L02079,M08,2025-11-28,Morning,480,36,Machine breakdown,611,6
+L01136,M08,20/09/2025,Evening,480,66,Machine breakdown,534,6
+L01594,M05,2025-10-24,EVENING,480,70,Tool change,194,16
+L01459,M02,2025-10-15,Morning,480,33,Machine breakdown,390,13
+L00483,M02,2025-08-05, Morning ,480,27,Machine breakdown,357,10
+L01245,M07,2025-09-29,Morning,480,37,Tool change,599,6
+L02117,M03,2025-12-02,Morning,480,107,Machine breakdown,251,12
+L00694,M03,2025-08-20,Evening,480,90,Material shortage,259,3
+L02254,M07,2025-12-11,Evening,480,17,Tool change,643,6
+L02115,M02,2025-12-02,Morning,480,61,Machine breakdown,364,12
+L01540,M02,2025-10-21,Evening,480,66,Machine breakdown,376,9
+L01579,M06,2025-10-23,Morning,480,16,Material shortage,218,13
+L02061,M07,2025-11-27,Morning,480,44,Material shortage,599,3
+L01472,M08,2025-10-15,Evening,480,114,Material shortage,503,6
+L02361,M05,2025-12-19,Morning,480,78,Machine breakdown,182,13
+L02425,M05,2025-12-24,Morning,480,78,Material shortage,178,15
+L01601,M01,2025-10-25,Morning,480,30,Material shortage,398,9
+L01534,M07,2025-10-20,Evening,480,70,Machine breakdown,572,7
+L01907,M02,2025-11-17,Morning,480,46,Machine breakdown,410,17
+L00812,M06,2025-08-28,Evening,480,74,Machine breakdown,173,4
+L01371,M06,2025-10-08,Morning,480,43,Power cut,191,12
+L00154,M05,2025-07-11,Evening,480,31,Tool change,203,13
+L01329,M01,2025-10-06,Morning,480,12,Machine breakdown,407,5
+L00043,M06,2025-07-03, Morning ,480,31,Machine breakdown,204,7
+L01241,M05,2025-09-29,Morning,480,53,Material shortage,169,14
+L01419,M06,11/10/2025,Morning,480,61,Machine breakdown,183,4
+L00879,M08,2025-09-02,Morning,480,40,Machine breakdown,577,5
+L01950,M07,2025-11-19,Evening,480,44,Power cut,567,8
+L02220,M06,2025-12-09,Evening,480,56,Power cut,183,7
+L01484,M06,2025-10-16,Evening,480,10,Material shortage,221,12
+L00360,M04,2025-07-26,Evening,480,139,Material shortage,223,7
+L00056,M04,2025-07-04,Evening,480,171,Material shortage,214,6
+L00880,M08,2025-09-02,EVENING,480,35,Machine breakdown,587,3
+L01319,M04,2025-10-04,Morning,480,109,Tool change,249,8
+L00027,M06,2025-07-02,MORNING,480,64,Tool change,183,7
+L00681,M05,2025-08-19,Morning,480,80,Material shortage,192,18
+L01239,M04,2025-09-29,Morning,480,175,Power cut,219,8
+L01514,M05,2025-10-18,Evening,480,100,Machine breakdown,163,10
+L00136,M04,10/07/2025,Evening,480,161,Machine breakdown,199,10
+L01535,M08,2025-10-20,Morning,480,48,Material shortage,593,5
+L01378,M01,2025-10-09,Evening,480,38,Power cut,401,7
+L02457,M05,2025-12-26,Morning,480,93,Power cut,182,9
+L02104,M04,2025-12-01,Evening,480,129,Material shortage,236,8
+L01001,M05,2025-09-11,Morning,480,86,Machine breakdown,184,22
+L01863,M04,2025-11-13,Morning,480,124,Operator not available,234,13
+L01065,M05,2025-09-16,Morning,480,93,Machine breakdown,167,12
+L00397,M07,2025-07-29,Morning,480,6,Machine breakdown,701,9
+L02527,M08,2025-12-31,Morning,480,24,Tool change,553,3
+L00054,M03,2025-07-04,Evening,480,96,Operator not available,277,11
+L00179,M02,2025-07-14,Morning,480,84,Material shortage,372,11
+L00508,M06,2025-08-06, Evening ,480,37,Machine breakdown,200,9
+L00301,M07,2025-07-22,Morning,480,12,Operator not available,617,5
+L01553,M01,2025-10-22,Morning,480,45,Operator not available,393,7
+L01664,M08,2025-10-29,Evening,480,72,Machine breakdown,561,8
+L02281,M05,2025-12-13,Morning,480,34,Tool change,204,16
+L01002,M05,2025-09-11,Evening,480,83,Material shortage,184,17
+L00079,M08,2025-07-05,Morning,480,31,Machine breakdown,598,4
+L00996,M02,11/09/2025,Evening,480,95,Machine breakdown,330,12
+L00727,M04,2025-08-22,Morning,480,127,Tool change,246,14
+L00229,M03,2025-07-17,Morning,480,77,Operator not available,267,5
+L00819,M02,29/08/2025,Morning,480,31,Machine breakdown,420,10
+L01398,M03,2025-10-10,Evening,480,71,Tool change,303,10
+L00989,M07,2025-09-10,Morning,480,11,Material shortage,636,5
+L00030,M07,2025-07-02,Evening,480,44,Machine breakdown,610,2
+L01658,M05,2025-10-29,Evening,480,31,Operator not available,199,11
+L00562,M01,2025-08-11,Evening,480,43,Machine breakdown,382,13
+L00226,M01,2025-07-17,Evening,480,76,Tool change,375,11
+L00006,M03,2025-07-01,Evening,480,56,Power cut,284,12
+L01228,M06,2025-09-27,Evening,480,56,Machine breakdown,182,5
+L00445,M07,01/08/2025, Morning ,480,66,Tool change,529,6
+L00033,M01,2025-07-03,Morning,480,35,Machine breakdown,410,10
+L00966,M03,09/09/2025,Evening,480,39,Power cut,313,7
+L01682,M01,2025-10-31,Evening,480,51,Machine breakdown,379,7
+L00894,M07,2025-09-03,Evening,480,38,Machine breakdown,558,6
+L00669,M07,2025-08-18,Morning,480,18,Material shortage,666,7
+L01359,M08,07/10/2025,Morning,480,46,Machine breakdown,533,6
+L01407,M08,2025-10-10, Morning ,480,34,Machine breakdown,600,6
+L02217,M05,2025-12-09,Morning,480,71,Machine breakdown,163,11
+L01397,M03,2025-10-10,Morning,480,5,Machine breakdown,315,9
+L00152,M04,11/07/2025,Evening,480,96,Tool change,250,12
+L02311,M04,2025-12-16, Morning ,480,130,Machine breakdown,227,13
+L00223,M08,16/07/2025, Morning ,480,14,Machine breakdown,642,7
+L02160,M08,04/12/2025,Evening,480,61,Tool change,560,3
+L00703,M08,2025-08-20,Morning,480,100,Material shortage,539,10
+L01667,M02,30/10/2025,Morning,480,51,Machine breakdown,362,14
+L01445,M03,2025-10-14,Morning,480,77,Machine breakdown,267,8
+L00855,M04,01/09/2025,Morning,480,144,Machine breakdown,227,20
+L01833,M05,2025-11-11,Morning,480,60,Tool change,181,14
+L01587,M02,2025-10-24, Morning ,480,72,Tool change,374,9
+L01526,M03,2025-10-20,Evening,480,70,Power cut,261,5
+L00114,M01,2025-07-09,Evening,480,33,Machine breakdown,385,6
+L02097,M01,2025-12-01,Morning,480,48,Tool change,398,13
+L01101,M07,2025-09-18, Morning ,480,55,Machine breakdown,574,6
+L00207,M08,15/07/2025,Morning,480,85,Power cut,537,9
+L02201,M05,2025-12-08,Morning,480,83,Machine breakdown,181,18
+L01148,M06,2025-09-22,Evening,480,94,Power cut,166,6
+L01822,M07,2025-11-10,Evening,480,54,Tool change,629,6
+L01411,M02,2025-10-11,Morning,480,80,Tool change,374,6
+L00890,M05,2025-09-03,Evening,480,67,Tool change,180,10
+L00283,M06,2025-07-21,Morning,480,70,Machine breakdown,196,6
+L00900,M02,2025-09-04,Evening,480,46,Material shortage,397,15
+L00833,M01,2025-08-30,Morning,480,75,Machine breakdown,372,5
+L01246,M07,2025-09-29,Evening,480,64,Machine breakdown,560,5
+L02478,M07,2025-12-27,Evening,480,29,Tool change,551,5
+L01242,M05,2025-09-29,Evening,480,92,Power cut,167,17
+L01983,M08,2025-11-21,Morning,480,36,Tool change,599,6
+L00870,M03,2025-09-02,Evening,480,70,Machine breakdown,283,11
+L01660,M06,2025-10-29,Evening,480,87,Machine breakdown,172,12
+L00674,M01,2025-08-19,Evening,480,16,Material shortage,423,8
+L01375,M08,08/10/2025,Morning,480,66,Material shortage,550,8
+L01677,M07,2025-10-30,Morning,480,43,Machine breakdown,587,7
+L02253,M07,2025-12-11,Morning,480,16,Material shortage,641,8
+L00140,M06,2025-07-10,Evening,480,87,Machine breakdown,179,6
+L00490,M05,2025-08-05,Evening,480,136,Material shortage,162,14
+L00914,M01,2025-09-05, Evening ,480,63,Power cut,350,6
+L01616,M08,2025-10-25,Evening,480,64,Machine breakdown,545,6
+L01672,M04,2025-10-30,Evening,480,120,Machine breakdown,246,10
+L01899,M06,2025-11-15,Morning,480,37,Operator not available,188,6
+L02222,M07,2025-12-09,EVENING,480,80,Machine breakdown,510,1
+L00813,M07,2025-08-28,Morning,480,30,Machine breakdown,615,9
+L00215,M04,2025-07-16,Morning,480,151,Tool change,218,9
+L01944,M04,2025-11-19,Evening,480,132,Machine breakdown,222,18
+L02180,M02,2025-12-06,Evening,480,75,Tool change,353,12
+L00315,M06,2025-07-23,MORNING,480,55,Material shortage,193,8
+L00417,M01,2025-07-31,Morning,480,68,Machine breakdown,379,5
+L01030,M03,2025-09-13, Evening ,480,116,Tool change,228,4
+L02087,M04,29/11/2025,Morning,480,99,Power cut,251,10
+L02102,M03,2025-12-01,Evening,480,113,Tool change,252,7
+L00137,M05,2025-07-10,Morning,480,85,Tool change,170,14
+L00747,M06,2025-08-23,Morning,480,86,Tool change,173,5
+L01475,M02,2025-10-16,Morning,480,0,,424,12
+L01123,M02,2025-09-20,Morning,480,55,Tool change,404,14
+L00794,M05,2025-08-27,Evening,480,20,Material shortage,197,15
+L00036,M02,2025-07-03,Evening,480,40,Tool change,410,12
+L00026,M05,2025-07-02,Evening,480,89,Power cut,177,13
+L00658,M01,2025-08-18,Evening,480,51,Tool change,389,6
+L01403,M06,2025-10-10,Morning,480,86,Material shortage,171,8
+L00450,M01,2025-08-02,Evening,480,79,Tool change,358,7
+L01402,M05,2025-10-10,Evening,480,95,Machine breakdown,181,10
+L01259,M06,2025-09-30,Morning,480,59,Machine breakdown,181,5
+L00752,M08,23/08/2025,Evening,480,72,Machine breakdown,572,4
+L01271,M04,2025-10-01,Morning,480,96,Machine breakdown,259,14
+L02411,M06,2025-12-23,Morning,480,68,Machine breakdown,183,1
+L01450,M05,2025-10-14,Evening,480,73,Material shortage,173,16
+L01053,M07,2025-09-15,Morning,480,20,Material shortage,611,6
+L00245,M03,2025-07-18,Morning,480,59,Operator not available,294,8
+L02152,M04,2025-12-04,Evening,480,128,Machine breakdown,240,13
+L00277,M03,2025-07-21,Morning,480,72,Machine breakdown,286,13
+L02159,M08,2025-12-04,Morning,480,28,Power cut,628,6
+L00589,M07,2025-08-12,MORNING,480,56,Material shortage,576,4
+L02208,M08,08/12/2025,Evening,480,62,Machine breakdown,574,7
+L00971,M06,2025-09-09,Morning,480,43,Tool change,195,9
+L01948,M06,2025-11-19,Evening,480,63,Machine breakdown,199,9
+L02230,M03,2025-12-10,Evening,480,111,Operator not available,225,5
+L02272,M08,2025-12-12,Evening,480,47,Tool change,569,6
+L01760,M08,2025-11-05,Evening,480,69,Machine breakdown,559,4
+L02182,M03,2025-12-06,Evening,480,85,Material shortage,292,11
+L01324,M06,2025-10-04,Evening,480,45,Operator not available,183,4
+L00168,M04,2025-07-12,EVENING,480,166,Material shortage,211,7
+L00928,M08,2025-09-05,Evening,480,65,Machine breakdown,552,4
+L00025,M05,2025-07-02,Morning,480,78,Machine breakdown,195,10
+L00807,M04,2025-08-28,Morning,480,141,Machine breakdown,228,9
+L00444,M06,2025-08-01, Evening ,480,73,Machine breakdown,177,6
+L01780,M02,2025-11-07,Evening,480,74,Machine breakdown,398,12
+L00151,M04,2025-07-11,Morning,480,142,Operator not available,232,9
+L02422,M03,24/12/2025,Evening,480,36,Tool change,307,4
+L02143,M08,2025-12-03,MORNING,480,29,Machine breakdown,636,9
+L00755,M02,2025-08-25,Morning,480,0,,439,21
+L01048,M04,2025-09-15,Evening,480,117,Power cut,242,14
+L00781,M07,2025-08-26,Morning,480,60,Material shortage,561,8
+L00901,M03,2025-09-04,Morning,480,63,Operator not available,274,11
+L00865,M01,2025-09-02,Morning,480,9,Operator not available,450,9
+L01953,M01,2025-11-20,Morning,480,50,Tool change,410,12
+L01198,M07,2025-09-25,Evening,480,54,Machine breakdown,572,4
+L00101,M03,2025-07-08,MORNING,480,128,Power cut,248,8
+L01050,M05,2025-09-15,Evening,480,98,Operator not available,171,9
+L01628,M06,2025-10-27,EVENING,480,73,Machine breakdown,173,10
+L01272,M04,2025-10-01,Evening,480,139,Machine breakdown,249,10
+L01759,M08,2025-11-05,Morning,480,46,Material shortage,605,4
+L02323,M02,2025-12-17,Morning,480,33,Machine breakdown,399,11
+L01379,M02,2025-10-09,Morning,480,45,Machine breakdown,375,8
+L00767,M08,2025-08-25,Morning,480,28,Machine breakdown,619,12
+L00751,M08,2025-08-23,Morning,480,0,,660,5
+L00963,M02,2025-09-09,Morning,480,5,Machine breakdown,437,17
+L02353,M01,2025-12-19,Morning,480,10,Machine breakdown,424,10
+L00169,M05,2025-07-12,Morning,480,77,Machine breakdown,176,11
+L00074,M05,2025-07-05,Evening,480,100,Machine breakdown,179,14
+X0,M01,2025-08-01,Morning,480,10,Power cut,100,150
+L01884,M06,2025-11-14,Evening,480,47,Power cut,201,3
+L02167,M04,2025-12-05,Morning,480,126,Machine breakdown,229,13
+L01139,M02,2025-09-22,MORNING,480,17,Material shortage,407,14
+L00993,M01,2025-09-11,MORNING,480,68,Power cut,379,8
+L02054,M03,2025-11-27,Evening,480,70,Operator not available,279,6
+L01500,M06,2025-10-17,Evening,480,78,Tool change,172,9
+L01906,M01,2025-11-17,Evening,480,79,Machine breakdown,333,5
+L01094,M03,2025-09-18,Evening,480,81,Machine breakdown,271,8
+L01385,M05,2025-10-09,Morning,480,76,Material shortage,197,19
+L01739,M06,2025-11-04,Morning,480,56,Tool change,186,6
+L02293,M03,2025-12-15,Morning,480,31,Tool change,268,6
+L01504,M08,2025-10-17,EVENING,480,37,Machine breakdown,566,5
+L01632,M08,27/10/2025,Evening,480,79,Material shortage,556,14
+L02103,M04,2025-12-01,Morning,480,182,Machine breakdown,186,13
+L00267,M06,2025-07-19,Morning,480,31,Machine breakdown,211,6
+L01034,M05,2025-09-13,EVENING,480,70,Machine breakdown,179,16
+L01830,M03,2025-11-11,Evening,480,54,Machine breakdown,295,10
+L01845,M03,2025-11-12,MORNING,480,62,Tool change,281,7
+L02108,M06,2025-12-01,Evening,480,65,Machine breakdown,201,7
+L02286,M07,2025-12-13,Evening,480,66,Power cut,570,4
+L02215,M04,2025-12-09,Morning,480,160,Tool change,219,8
+L00145,M01,2025-07-11,Morning,480,43,Operator not available,416,7
+L00332,M06,2025-07-24,Evening,480,61,Tool change,198,5
+L01974,M03,2025-11-21,Evening,480,41,Machine breakdown,307,10
+L00248,M04,2025-07-18,Evening,480,145,Operator not available,222,9
+L00374,M03,28/07/2025,Evening,480,87,Machine breakdown,265,9
+L00381,M07,2025-07-28,MORNING,480,36,Material shortage,595,6
+L00321,M01,2025-07-24,Morning,480,34,Machine breakdown,421,15
+L02240,M08,2025-12-10,Evening,480,48,Power cut,586,5
+L00637,M07,2025-08-15, Morning ,480,63,Machine breakdown,499,5
+L01588,M02,2025-10-24,Evening,480,45,Machine breakdown,395,8
+L01332,M02,06/10/2025,Evening,480,33,Machine breakdown,417,11
+L02468,M02,2025-12-27,Evening,480,56,Tool change,385,9
+L02283,M06,2025-12-13,MORNING,480,59,Machine breakdown,181,7
+L01215,M08,2025-09-26,Morning,480,34,Material shortage,634,9
+L00431,M08,2025-07-31,Morning,480,58,Material shortage,560,4
+L01011,M02,2025-09-12,Morning,480,67,Machine breakdown,373,10
+L00192,M08,2025-07-14,Evening,480,84,Machine breakdown,522,6
+L02300,M06,2025-12-15,Evening,480,27,Machine breakdown,220,9
+L01176,M04,2025-09-24, Evening ,480,152,Operator not available,213,6
+L00436,M02,2025-08-01,Evening,480,61,Material shortage,373,14
+L02372,M02,2025-12-20,Evening,480,53,Power cut,370,5
+L01691,M06,2025-10-31,Morning,480,72,Material shortage,177,8
+L01943,M04,2025-11-19,Morning,480,123,Material shortage,259,14
+L01281,M01,2025-10-02,Morning,480,66,Operator not available,378,7
+L01900,M06,2025-11-15,Evening,480,44,Machine breakdown,212,6
+L01187,M02,2025-09-25,Morning,480,44,Material shortage,416,8
+L01017,M05,2025-09-12,Morning,480,133,Operator not available,159,11
+L02233,M05,2025-12-10,Morning,480,130,Material shortage,145,8
+L00688,M08,2025-08-19,Evening,480,61,Operator not available,583,3
+L01566,M07,2025-10-22,EVENING,480,39,Tool change,615,10
+L00639,M08,2025-08-15,Morning,480,43,Tool change,599,6
+L00570,M05,2025-08-11,Evening,480,49,Material shortage,196,19
+L00934,M03,2025-09-06,Evening,480,54,Machine breakdown,285,4
+L01408,M08,2025-10-10,Evening,480,53,Machine breakdown,551,6
+L01170,M01,2025-09-24,Evening,480,51,Tool change,369,4
+L01361,M01,2025-10-08,Morning,480,61,Material shortage,401,9
+L00534,M03,2025-08-08,Evening,480,83,Material shortage,249,9
+L01823,M08,2025-11-10,Morning,480,53,Machine breakdown,587,6
+L00197,M03,15/07/2025,Morning,480,57,Operator not available,285,9
+L01803,M06,2025-11-08,MORNING,480,53,Power cut,185,8
+L00496,M08,2025-08-05,Evening,480,64,Material shortage,538,9
+L00937,M05,2025-09-06,Morning,480,104,Machine breakdown,171,12
+L00980,M02,2025-09-10,Evening,480,59,Material shortage,355,11
+L02076,M06,2025-11-28, Evening ,480,96,Machine breakdown,171,5
+L01302,M03,2025-10-03,Evening,480,99,Material shortage,265,6
+L01814,M03,2025-11-10,Evening,480,79,Machine breakdown,257,9
+L01656,M04,2025-10-29,Evening,480,174,Material shortage,219,12
+L00396,M06,2025-07-29,Evening,480,48,Tool change,185,8
+L01706,M05,2025-11-01,Evening,480,80,Material shortage,181,17
+L00148,M02,11/07/2025,Evening,480,83,Machine breakdown,365,6
+L00798,M07,2025-08-27,Evening,480,48,Material shortage,575,4
+L01751,M04,2025-11-05,Morning,480,128,Machine breakdown,227,13
+L00624,M08,14/08/2025,EVENING,480,80,Tool change,446,2
+L02287,M08,2025-12-13,Morning,480,23,Machine breakdown,651,3
+L02029,M07,2025-11-25,Morning,480,61,Machine breakdown,587,4
+L01010,M01,2025-09-12,Evening,480,30,Power cut,388,2
+L01519,M08,2025-10-18,Morning,480,75,Tool change,589,9
+L00911,M08,2025-09-04,Morning,480,41,Tool change,602,7
+L01623,M04,2025-10-27,MORNING,480,117,Machine breakdown,237,16
+L00896,M08,03/09/2025,Evening,480,54,Machine breakdown,585,7
+L01474,M01,2025-10-16,Evening,480,40,Tool change,418,9
+L02449,M01,2025-12-26,Morning,480,5,Machine breakdown,399,7
+L01362,M01,2025-10-08,Evening,480,75,Material shortage,364,16
+L00107,M06,08/07/2025,Morning,480,75,Machine breakdown,175,9
+L00351,M08,2025-07-25,Morning,480,54,Material shortage,548,6
+L01548,M06,2025-10-21,Evening,480,50,Machine breakdown,198,7
+L00651,M06,2025-08-16,Morning,480,47,Machine breakdown,186,3
+L00390,M03,2025-07-29,Evening,480,71,Machine breakdown,282,9
+L01473,M01,2025-10-16,Morning,480,57,Power cut,380,4
+L01118,M07,2025-09-19,Evening,480,38,Machine breakdown,595,3
+L00555,M06,2025-08-09,MORNING,480,52,Material shortage,207,10
+L00300,M06,2025-07-22,Evening,480,100,Machine breakdown,165,6
+L00171,M06,2025-07-12,Morning,480,4,Tool change,217,14
+L01277,M07,2025-10-01,Morning,480,0,,664,6
+L00416,M08,2025-07-30, Evening ,480,37,Machine breakdown,587,7
+L00765,M07,2025-08-25,Morning,480,35,Material shortage,561,9
+L00429,M07,31/07/2025,Morning,480,35,Material shortage,581,6
+L00187,M06,2025-07-14,Morning,480,79,Tool change,185,6
+L01840,M08,2025-11-11,EVENING,480,80,Machine breakdown,539,7
+L01915,M06,2025-11-17,Morning,480,65,Material shortage,186,3
+L02318,M07,2025-12-16,Evening,480,8,Material shortage,641,8
+L01890,M01,15/11/2025,EVENING,480,36,Power cut,423,6
+L00631,M04,2025-08-15,Morning,480,85,Machine breakdown,257,13
+L00951,M04,2025-09-08,Morning,480,112,Tool change,251,9
+L00163,M02,2025-07-12,Morning,480,45,Tool change,383,17
+L00414,M07,2025-07-30,Evening,480,89,Material shortage,494,7
+L01074,M01,17/09/2025,Evening,480,27,Machine breakdown,413,4
+L02144,M08,2025-12-03,Evening,480,68,Power cut,513,3
+L02147,M02,2025-12-04,Morning,480,53,Tool change,383,11
+L02018,M01,2025-11-25, Evening ,480,66,Machine breakdown,372,6
+L01031,M04,2025-09-13,Morning,480,158,Machine breakdown,212,13
+L00877,M07,2025-09-02, Morning ,480,64,Machine breakdown,564,8
+L00818,M01,2025-08-29,Evening,480,28,Machine breakdown,413,6
+L00823,M04,2025-08-29,Morning,480,119,Material shortage,248,15
+L02256,M08,2025-12-11,Evening,480,66,Machine breakdown,572,3
+L00873,M05,2025-09-02,Morning,480,48,Tool change,201,12
+L00246,M03,18/07/2025, Evening ,480,46,Machine breakdown,298,10
+L00230,M03,2025-07-17,Evening,480,112,Tool change,254,7
+L00907,M06,04/09/2025,Morning,480,97,Machine breakdown,159,5
+L02057,M05,2025-11-27,Morning,480,72,Material shortage,189,17
+L00897,M01,2025-09-04,Morning,480,0,,428,8
+L02236,M06,2025-12-10,Evening,480,22,Machine breakdown,191,7
+L00515,M02,2025-08-07,Morning,480,24,Material shortage,442,22
+L01754,M05,2025-11-05,Evening,480,83,Machine breakdown,184,15
+L00686,M07,2025-08-19,Evening,480,54,Tool change,538,5
+L02154,M05,2025-12-04,EVENING,480,93,Material shortage,176,14
+L00792,M04,2025-08-27,Evening,480,150,Machine breakdown,214,8
+L02238,M07,2025-12-10,Evening,480,56,Machine breakdown,562,8
+L01911,M04,2025-11-17,Morning,480,122,Machine breakdown,236,8
+L01328,M08,2025-10-04,Evening,480,81,Tool change,525,5
+L02309,M03,2025-12-16, Morning ,480,63,Tool change,274,9
+L02193,M01,08/12/2025,Morning,480,59,Tool change,364,6
+L01652,M02,29/10/2025,Evening,480,93,Tool change,364,16
+L00699,M06,2025-08-20,Morning,480,41,Machine breakdown,201,9
+L00891,M06,2025-09-03,Morning,480,36,Operator not available,209,10
+L01718,M03,2025-11-03,Evening,480,64,Operator not available,290,3
+L00895,M08,2025-09-03,Morning,480,26,Machine breakdown,593,9
+L01152,M08,22/09/2025,Evening,480,71,Tool change,493,4
+L01447,M04,2025-10-14,Morning,480,144,Machine breakdown,226,18
+L00058,M05,2025-07-04,Evening,480,70,Operator not available,194,20
+L01980,M06,2025-11-21,Evening,480,56,Tool change,193,6
+L01923,M02,18/11/2025,Morning,480,49,Operator not available,359,12
+L01058,M01,2025-09-16,Evening,480,48,Machine breakdown,363,9
+L02331,M06,2025-12-17,Morning,480,86,Machine breakdown,179,9
+L02292,M02,2025-12-15,Evening,480,49,Material shortage,395,8
+L00093,M07,2025-07-07,Morning,480,27,Machine breakdown,604,12
+L01235,M02,2025-09-29,Morning,480,72,Material shortage,356,9
+L02386,M01,22/12/2025,Evening,480,40,Material shortage,386,7
+L01014,M03,2025-09-12, Evening ,480,115,Material shortage,246,9
+L01701,M03,2025-11-01, Morning ,480,46,Power cut,276,8
+L00948,M02,2025-09-08,Evening,480,94,Machine breakdown,342,10
+L01794,M01,2025-11-08,Evening,480,55,Power cut,377,4
+L01110,M03,19/09/2025,Evening,480,85,Machine breakdown,271,9
+L00191,M08,2025-07-14,Morning,480,75,Material shortage,515,8
+L02088,M04,29/11/2025,Evening,480,106,Material shortage,262,14
+L01532,M06,2025-10-20,Evening,480,78,Tool change,182,8
+L01997,M07,2025-11-22, Morning ,480,41,Material shortage,589,2
+L01955,M02,2025-11-20,MORNING,480,33,Material shortage,398,8
+L00724,M02,2025-08-22,Evening,480,73,Machine breakdown,352,13
+L02112,M08,2025-12-01,Evening,480,47,Machine breakdown,512,2
+L02282,M05,13/12/2025,Evening,480,0,,210,18
+L00677,M03,2025-08-19,Morning,480,45,Tool change,300,11
+L00106,M05,2025-07-08,Evening,480,63,Machine breakdown,185,15
+L02008,M04,2025-11-24,Evening,480,113,Material shortage,232,14
+L01964,M06,2025-11-20,EVENING,480,83,Power cut,185,8
+L00903,M04,04/09/2025,Morning,480,138,Power cut,216,4
+L02302,M07,2025-12-15,Evening,480,80,Power cut,526,3
+L01433,M05,2025-10-13,Morning,480,78,Machine breakdown,174,15
+L00775,M04,2025-08-26,Morning,480,162,Operator not available,230,9
+L01233,M01,29/09/2025,Morning,480,7,Tool change,394,5
+L00859,M06,2025-09-01,Morning,480,53,Tool change,188,7
+L01429,M03,2025-10-13,Morning,480,98,Machine breakdown,239,4
+L02030,M07,2025-11-25,Evening,480,26,Material shortage,591,5
+L02128,M08,02/12/2025,Evening,480,29,Material shortage,624,14
+L00990,M07,2025-09-10, Evening ,480,64,Machine breakdown,604,6
+L00498,M01,2025-08-06,Evening,480,31,Machine breakdown,394,9
+L01857,M01,2025-11-13,Morning,480,63,Material shortage,394,8
+L01608,M04,2025-10-25,Evening,480,101,Machine breakdown,261,8
+L02136,M04,2025-12-03,Evening,480,177,Tool change,224,15
+L01990,M03,2025-11-22,Evening,480,60,Tool change,281,6
+L00065,M01,2025-07-05,Morning,480,34,Material shortage,396,5
+L01815,M04,2025-11-10,Morning,480,158,Machine breakdown,229,17
+L00275,M02,2025-07-21,Morning,480,69,Machine breakdown,354,5
+L00726,M03,2025-08-22,Evening,480,55,Machine breakdown,299,7
+L01680,M08,2025-10-30, Evening ,480,62,Material shortage,594,4
+L01150,M07,2025-09-22,Evening,480,45,Machine breakdown,566,8
+L02202,M05,2025-12-08,Evening,480,120,Tool change,163,12
+L01364,M02,2025-10-08,Evening,480,82,Tool change,344,8
+L00411,M06,2025-07-30,Morning,480,79,Material shortage,185,11
+L00831,M08,2025-08-29,Morning,480,43,Tool change,602,5
+L00913,M01,05/09/2025,MORNING,480,27,Machine breakdown,399,4
+L02093,M07,2025-11-29,Morning,480,48,Machine breakdown,560,11
+L00391,M04,29/07/2025,Morning,480,131,Material shortage,252,11
+L02269,M07,2025-12-12,Morning,480,61,Machine breakdown,584,3
+L02189,M07,2025-12-06,Morning,480,42,Tool change,592,3
+L01374,M07,2025-10-08,Evening,480,83,Machine breakdown,543,3
+L02406,M03,2025-12-23,Evening,480,109,Operator not available,253,7
+L00723,M02,22/08/2025, Morning ,480,34,Tool change,376,10
+L00262,M03,2025-07-19,Evening,480,59,Machine breakdown,273,10
+L00899,M02,2025-09-04,MORNING,480,86,Power cut,361,10
+L02244,M02,2025-12-11,Evening,480,51,Material shortage,370,15
+L02164,M02,2025-12-05,Evening,480,71,Machine breakdown,370,9
+L00719,M08,2025-08-21,Morning,480,0,,689,6
+L02441,M05,2025-12-25,Morning,480,61,Machine breakdown,189,14
+L02068,M02,2025-11-28,Evening,480,83,Machine breakdown,352,13
+L02407,M04,2025-12-23,Morning,480,92,Machine breakdown,240,11
+L02496,M08,2025-12-29,Evening,480,28,Tool change,583,8
+L00936,M04,2025-09-06,Evening,480,114,Machine breakdown,243,11
+L00421,M03,2025-07-31,Morning,480,69,Machine breakdown,285,14
+L02198,M03,2025-12-08,Evening,480,78,Tool change,277,7
+L00010,M05,2025-07-01,Evening,480,70,Machine breakdown,187,10
+L01938,M01,19/11/2025,Evening,480,63,Machine breakdown,366,11
+L01120,M08,2025-09-19,Evening,480,60,Machine breakdown,554,8
+L00871,M04,2025-09-02,Morning,480,113,Machine breakdown,249,19
+L00535,M04,2025-08-08,Morning,480,113,Material shortage,256,8
+L00549,M03,2025-08-09,MORNING,480,65,Machine breakdown,283,12
+L01585,M01,2025-10-24,Morning,480,35,Machine breakdown,413,14
+L00299,M06,2025-07-22, Morning ,480,47,Machine breakdown,185,7
+L02171,M06,2025-12-05,Morning,480,37,Tool change,195,8
+L01386,M05,2025-10-09,EVENING,480,77,Material shortage,184,19
+L02486,M03,2025-12-29,Evening,480,63,Machine breakdown,290,8
+L01676,M06,2025-10-30,Evening,480,53,Material shortage,202,5
+L01392,M08,09/10/2025,Evening,480,60,Material shortage,543,4
+L00089,M05,2025-07-07,MORNING,480,53,Material shortage,192,10
+L01644,M06,2025-10-28,Evening,480,39,Machine breakdown,204,5
+L00098,M01,2025-07-08, Evening ,480,54,Material shortage,372,8
+L02100,M02,2025-12-01,EVENING,480,40,Machine breakdown,386,11
+L02397,M07,2025-12-22, Morning ,480,0,,616,7
+L00510,M07,2025-08-06,Evening,480,10,Machine breakdown,663,5
+L02260,M02,2025-12-12,Evening,480,99,Operator not available,336,15
+L00704,M08,2025-08-20,EVENING,480,101,Power cut,525,3
+L01970,M01,2025-11-21,Evening,480,55,Machine breakdown,379,8
+L01046,M03,15/09/2025,Evening,480,130,Tool change,227,6
+L01507,M02,2025-10-18, Morning ,480,50,Machine breakdown,385,11
+L00940,M06,2025-09-06,Evening,480,80,Tool change,174,13
+L01430,M03,2025-10-13,Evening,480,46,Material shortage,268,9
+L01809,M01,2025-11-10,Morning,480,54,Material shortage,362,10
+L01912,M04,2025-11-17, Evening ,480,156,Machine breakdown,216,11
+L01729,M01,2025-11-04,Morning,480,65,Machine breakdown,370,10
+L00608,M08,2025-08-13,Evening,480,45,Material shortage,626,7
+L01071,M08,2025-09-16,Morning,480,37,Machine breakdown,613,7
+L02413,M07,2025-12-23,Morning,480,24,Machine breakdown,628,10
+L00297,M05,2025-07-22,Morning,480,72,Machine breakdown,181,14
+L00050,M01,2025-07-04,EVENING,480,52,Machine breakdown,377,10
+L01512,M04,18/10/2025,EVENING,480,180,Machine breakdown,193,7
+L00225,M01,2025-07-17,Morning,480,47,Machine breakdown,400,7
+L01775,M08,2025-11-06,Morning,480,31,Material shortage,631,8
+L01244,M06,29/09/2025,Evening,480,75,Machine breakdown,182,4
+L01922,M01,2025-11-18,Evening,480,79,Tool change,331,5
+L00851,M02,2025-09-01, Morning ,480,67,Tool change,389,12
+L01786,M05,2025-11-07,Evening,480,53,Material shortage,180,13
+L01226,M05,2025-09-27,Evening,480,102,Machine breakdown,178,16
+L00563,M02,2025-08-11,Morning,480,39,Machine breakdown,400,11
+L00605,M07,2025-08-13,Morning,480,27,Machine breakdown,653,4
+L00443,M06,2025-08-01,Morning,480,58,Machine breakdown,182,9
+L02473,M05,2025-12-27,Morning,480,69,Machine breakdown,187,14
+L01599,M08,2025-10-24,Morning,480,0,,626,11
+L01025,M01,2025-09-13, Morning ,480,51,Machine breakdown,389,12
+L00188,M06,2025-07-14, Evening ,480,57,Power cut,196,4
+L00407,M04,2025-07-30,Morning,480,152,Machine breakdown,217,16
+L01173,M03,24/09/2025,Morning,480,58,Material shortage,284,4
+L00404,M02,2025-07-30,Evening,480,44,Machine breakdown,391,10
+L00462,M07,02/08/2025,EVENING,480,73,Machine breakdown,536,5
+L00671,M08,2025-08-18,Morning,480,1,Operator not available,628,12
+L01958,M03,2025-11-20,Evening,480,93,Machine breakdown,268,8
+L00715,M06,2025-08-21,Morning,480,62,Machine breakdown,185,6
+L01351,M04,07/10/2025,Morning,480,112,Machine breakdown,256,15
+L00425,M05,2025-07-31, Morning ,480,56,Machine breakdown,189,17
+L02092,M06,2025-11-29,Evening,480,50,Operator not available,191,11
+L00636,M06,2025-08-15,Evening,480,49,Tool change,192,6
+L00529,M01,2025-08-08,Morning,480,0,,406,4
+L02267,M06,2025-12-12,Morning,480,25,Operator not available,200,10
+L01766,M03,06/11/2025,Evening,480,63,Machine breakdown,273,7
+X16,M01,2025-08-01,Morning,480,10,Power cut,100,150
+L00005,M03,2025-07-01,Morning,480,64,Machine breakdown,261,7
+L01499,M06,2025-10-17,Morning,480,81,Machine breakdown,181,8
+L00610,M01,2025-08-14,Evening,480,110,Machine breakdown,356,2
+L00486,M03,2025-08-05,Evening,480,54,Tool change,287,8
+L01479,M04,2025-10-16,Morning,480,93,Machine breakdown,255,18
+L01086,M07,2025-09-17,Evening,480,7,Machine breakdown,708,5
+L02130,M01,2025-12-03,Evening,480,40,Machine breakdown,398,8
+L01705,M05,2025-11-01,Morning,480,49,Machine breakdown,198,24
+L00325,M03,2025-07-24,Morning,480,20,Material shortage,314,8
+L00020,M02,2025-07-02, Evening ,480,81,Material shortage,350,8
+L02503,M04,2025-12-30,Morning,480,100,Machine breakdown,253,7
+L00839,M04,2025-08-30,Morning,480,121,Material shortage,267,9
+L02022,M03,25/11/2025,Evening,480,68,Tool change,269,7
+L01674,M05,2025-10-30,Evening,480,75,Machine breakdown,171,22
+L01341,M07,2025-10-06,Morning,480,35,Tool change,611,4
+L02083,M02,2025-11-29,Morning,480,23,Machine breakdown,406,12
+L01791,M08,2025-11-07,Morning,480,38,Machine breakdown,599,4
+L01613,M07,25/10/2025,Morning,480,23,Machine breakdown,606,6
+L01523,M02,2025-10-20,Morning,480,30,Material shortage,414,9
+L00801,M01,28/08/2025,Morning,480,69,Material shortage,381,11
+L01580,M06,2025-10-23,EVENING,480,17,Material shortage,210,10
+L00097,M01,2025-07-08,Morning,480,20,Power cut,403,7
+L02495,M08,2025-12-29,Morning,480,55,Operator not available,586,3
+L00475,M06,2025-08-04,Morning,480,16,Material shortage,226,11
+L01789,M07,2025-11-07,Morning,480,22,Machine breakdown,600,6
+L00367,M08,2025-07-26,Morning,480,25,Material shortage,611,5
+L01898,M05,2025-11-15,Evening,480,109,Machine breakdown,176,15
+L01722,M05,2025-11-03,Evening,480,58,Machine breakdown,197,20
+L01910,M03,2025-11-17,Evening,480,58,Machine breakdown,285,9
+L00761,M05,25/08/2025,MORNING,480,78,Material shortage,172,12
+L00919,M04,2025-09-05,Morning,480,157,Tool change,198,10
+L01426,M01,2025-10-13,Evening,480,53,Machine breakdown,396,8
+L00393,M05,2025-07-29,Morning,480,56,Material shortage,186,15
+L01770,M05,06/11/2025,Evening,480,94,Machine breakdown,172,16
+L00507,M06,2025-08-06,MORNING,480,54,Power cut,194,9
+L00435,M02,2025-08-01,MORNING,480,54,Tool change,350,9
+L02048,M08,2025-11-26,Evening,480,101,Machine breakdown,529,9
+L01832,M04,2025-11-11,Evening,480,182,Operator not available,222,9
+L01586,M01,2025-10-24,Evening,480,18,Machine breakdown,438,10
+L00133,M03,10/07/2025,Morning,480,75,Machine breakdown,284,6
+L01589,M03,2025-10-24,Morning,480,92,Tool change,254,5
+L02499,M02,2025-12-30,Morning,480,13,Machine breakdown,411,15
+L00032,M08,02/07/2025,Evening,480,87,Tool change,548,7
+L02170,M05,2025-12-05,Evening,480,87,Operator not available,186,10
+L01376,M08,2025-10-08, Evening ,480,35,Material shortage,605,5
+L01327,M08,2025-10-04,Morning,480,34,Machine breakdown,580,5
+L01113,M05,2025-09-19,Morning,480,44,Machine breakdown,199,18
+L01350,M03,2025-10-07,Evening,480,89,Power cut,250,8
+L00256,M08,2025-07-18,Evening,480,81,Tool change,548,5
+L00893,M07,2025-09-03,Morning,480,33,Tool change,612,4
+L02408,M04,2025-12-23,EVENING,480,158,Operator not available,212,11
+L00052,M02,2025-07-04,Evening,480,19,Power cut,401,16
+L00876,M06,2025-09-02,Evening,480,56,Tool change,189,8
+L00939,M06,2025-09-06,Morning,480,60,Tool change,202,12
+L01127,M04,2025-09-20,Morning,480,129,Tool change,236,11
+L01220,M02,2025-09-27,Evening,480,69,Machine breakdown,373,13
+L00125,M07,2025-07-09,Morning,480,0,,666,7
+L02453,M03,2025-12-26,Morning,480,32,Material shortage,296,4
+L01072,M08,2025-09-16,Evening,480,55,Machine breakdown,538,2
+L00434,M01,2025-08-01,Evening,480,61,Machine breakdown,400,8
+L00675,M02,2025-08-19,Morning,480,41,Material shortage,397,12
+L02409,M05,2025-12-23,Morning,480,95,Material shortage,161,7
+L01100,M06,18/09/2025,Evening,480,42,Machine breakdown,196,8
+L02515,M02,2025-12-31,MORNING,480,52,Machine breakdown,386,13
+L02348,M06,18/12/2025,Evening,480,6,Machine breakdown,199,14
+L01609,M05,25/10/2025,Morning,480,84,Machine breakdown,189,10
+L01358,M07,2025-10-07,Evening,480,60,Material shortage,573,4
+X2,M01,2025-08-01,Morning,480,10,Power cut,100,150

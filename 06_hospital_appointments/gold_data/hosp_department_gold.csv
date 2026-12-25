@@ -1,0 +1,7 @@
+department,appointments,no_show_pct,average_wait_minutes,wait_over_30_pct
+Cardiology,1016,10.8,29.3,44.0
+Children,998,12.0,23.6,29.6
+Eye,469,10.4,25.0,29.2
+General,1513,10.7,33.3,57.4
+Orthopedic,977,10.0,40.6,81.6
+Skin,1027,12.1,21.1,22.8

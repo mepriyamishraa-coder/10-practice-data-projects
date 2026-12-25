@@ -1,0 +1,2565 @@
+mark_id,student_id,subject,marks
+K00729,S0146, Computer Basics ,50
+K00112,S0023,ENGLISH,75
+K02221,S0445,Mathematics,28
+K01407,S0282,ENGLISH,65
+K02252,S0451,English,62
+K00141,S0029,Mathematics,16
+K01333,S0267,Statistics,36
+K01961,S0393,Mathematics,52
+K02057,S0412,ENGLISH,14
+K02014,S0403,Computer Basics,45
+K01857,S0372,English,55
+K00355,S0071,ENVIRONMENT STUDIES,56
+K02110,S0422,Environment Studies,31
+K01349,S0270,Computer Basics,80
+K00274,S0055,Computer Basics,61
+K02293,S0459, Statistics ,51
+K01976,S0396,Mathematics,61
+K01603,S0321,Statistics,43
+K02039,S0408,Computer Basics,55
+K01151,S0231,Mathematics,59
+K02139,S0428,Computer Basics,60
+K02218,S0444,Statistics,45
+K01454,S0291,Computer Basics,55
+K00103,S0021,Statistics,70
+K01487,S0298,English,68
+K01088,S0218,Statistics,46
+K02020,S0404,Environment Studies,67
+K00019,S0004,Computer Basics,61
+K00843,S0169,Statistics,47
+K00237,S0048,English,59
+K01697,S0340,English,61
+K01491,S0299,Mathematics,42
+K00586,S0118,Mathematics,54
+K01807,S0362,English,60
+K01655,S0331,Environment Studies,85
+K00364,S0073,Computer Basics,74
+K01383,S0277,Statistics,57
+K00588,S0118,Statistics,72
+K01358,S0272,Statistics,43
+K00063,S0013,STATISTICS,21
+K00342,S0069,English,47
+K01947,S0390,English,47
+K01456,S0292,Mathematics,43
+K00172,S0035,ENGLISH,61
+K00457,S0092,English,75
+K02070,S0414,Environment Studies,66
+K00684,S0137,Computer Basics,59
+K00080,S0016,Environment Studies,36
+K02347,S0470,English,50
+K02024,S0405,Computer Basics,49
+K01622,S0325,English,55
+K02056,S0412, Mathematics ,34
+K01224,S0245,Computer Basics,72
+K01819,S0364,Computer Basics,60
+K02005,S0401,Environment Studies,43
+K00672,S0135,English,72
+K01248,S0250,Statistics,38
+K01340,S0268,Environment Studies,40
+K00061,S0013,Mathematics,21
+K00771,S0155,Mathematics,44
+K00427,S0086,English,76
+K00241,S0049,MATHEMATICS,31
+K00073,S0015,Statistics,44
+K01290,S0258,Environment Studies,77
+K01143,S0229,Statistics,56
+K01312,S0263,English,73
+K01399,S0280,Computer Basics,64
+K00926,S0186,Mathematics,57
+K00504,S0101,COMPUTER BASICS,65
+K00287,S0058,English,82
+K00132,S0027,English,68
+K01645,S0329,Environment Studies,62
+K01501,S0301, Mathematics ,84
+K02031,S0407,Mathematics,63
+K01570,S0314,Environment Studies,52
+K00959,S0192,COMPUTER BASICS,58
+K00113,S0023,Statistics,82
+K00898,S0180,Statistics,67
+K01687,S0338,English,49
+K01872,S0375,English,71
+K00365,S0073,Environment Studies,69
+K00266,S0054,Mathematics,50
+K01940,S0388,ENVIRONMENT STUDIES,48
+K02444,S0489,Computer Basics,51
+K02446,S0490,Mathematics,90
+K00607,S0122,English,58
+K00982,S0197,English,66
+K01322,S0265,English,78
+K01723,S0345,Statistics,64
+K02396,S0480,Mathematics,32
+K01425,S0285,Environment Studies,60
+K02299,S0460,Computer Basics,53
+K00647,S0130,English,61
+K00750,S0150,Environment Studies,62
+K02317,S0464,English,63
+K00205,S0041,Environment Studies,32
+K00264,S0053,Computer Basics,85
+K01004,S0201,Computer Basics,50
+K00808,S0162,STATISTICS,72
+K01887,S0378,English,52
+K01988,S0398,Statistics,47
+K02178,S0436,Statistics,66
+K02259,S0452,Computer Basics,62
+K00313,S0063,Statistics,54
+K01935,S0387,Environment Studies,69
+K01525,S0305,Environment Studies,48
+K01888,S0378,Statistics,56
+K01099,S0220,Computer Basics,74
+K02043,S0409,Statistics,47
+K02242,S0449,English,74
+K02316,S0464,Mathematics,55
+K01762,S0353,English,65
+K01936,S0388,Mathematics,46
+K01902,S0381, English ,56
+K01849,S0370,Computer Basics,28
+K02224,S0445,Computer Basics,43
+K00281,S0057,Mathematics,70
+K01853,S0371,Statistics,53
+K02312,S0463,English,71
+K01694,S0339,Computer Basics,69
+K00049,S0010,Computer Basics,38
+K00356,S0072,Mathematics,71
+K01798,S0360,Statistics,51
+K01135,S0227, Environment Studies ,55
+K02279,S0456,Computer Basics,64
+K00754,S0151,Computer Basics,61
+K01420,S0284,Environment Studies,44
+K01748,S0350,Statistics,60
+K00875,S0175,Environment Studies,51
+K01316,S0264,Mathematics,69
+K01297,S0260,English,66
+K02071,S0415,Mathematics,33
+K01973,S0395,Statistics,54
+K00222,S0045,ENGLISH,87
+K01993,S0399,Statistics,48
+K02180,S0436,Environment Studies,66
+K00138,S0028,Statistics,43
+K01597,S0320,English,56
+K01584,S0317,Computer Basics,46
+K01080,S0216,Environment Studies,46
+K00612,S0123,English,79
+K00600,S0120,Environment Studies,44
+K00015,S0003,Environment Studies,68
+K01564,S0313,Computer Basics,84
+K00369,S0074,Computer Basics,77
+K01831,S0367,MATHEMATICS,67
+K02439,S0488,Computer Basics,68
+K00185,S0037,Environment Studies,71
+K00143,S0029,STATISTICS,21
+K01573,S0315,Statistics,61
+K00085,S0017,Environment Studies,90
+K01461,S0293,Mathematics,26
+K01298,S0260,Statistics,43
+K01638,S0328,Statistics,61
+K01249,S0250,COMPUTER BASICS,52
+K01528,S0306, Statistics ,60
+K01659,S0332,Computer Basics,64
+K00847,S0170,English,54
+K01140,S0228,Environment Studies,70
+K01945,S0389,Environment Studies,69
+K01455,S0291,Environment Studies,39
+K01131,S0227,Mathematics,45
+K01743,S0349,Statistics,60
+K01727,S0346,ENGLISH,78
+K01824,S0365,Computer Basics,66
+K01051,S0211,Mathematics,33
+K01962,S0393,English,54
+K00799,S0160,Computer Basics,62
+K02045,S0409,Environment Studies,57
+K00664,S0133, Computer Basics ,77
+K00623,S0125,Statistics,49
+K01354,S0271,Computer Basics,79
+K01889,S0378,Computer Basics,65
+K00708,S0142,Statistics,83
+K02358,S0472,Statistics,78
+K00005,S0001,Environment Studies,68
+K02186,S0438,Mathematics,56
+K00602,S0121,English,80
+K00099,S0020,Computer Basics,65
+K00419,S0084, Computer Basics ,59
+K00094,S0019,Computer Basics,70
+K00231,S0047,Mathematics,23
+K02498,S0500,Statistics,63
+K00038,S0008,Statistics,64
+K02280,S0456, Environment Studies ,63
+K01869,S0374,Computer Basics,73
+K02125,S0425,Environment Studies,85
+K00601,S0121,Mathematics,48
+K01163,S0233,Statistics,66
+K00069,S0014,Computer Basics,61
+K00666,S0134,Mathematics,55
+K00363,S0073,Statistics,73
+K01761,S0353,MATHEMATICS,74
+K00361,S0073,Mathematics,53
+K02310,S0462,Environment Studies,78
+K00210,S0042,Environment Studies,63
+K01496,S0300,Mathematics,41
+K02151,S0431,Mathematics,39
+K02393,S0479,Statistics,44
+K01438,S0288,Statistics,44
+K00070,S0014,Environment Studies,84
+K01348,S0270,Statistics,72
+K01893,S0379,Statistics,42
+K01975,S0395,Environment Studies,66
+K01835,S0367, Environment Studies ,81
+K00279,S0056,COMPUTER BASICS,49
+K00620,S0124,Environment Studies,66
+K01714,S0343,COMPUTER BASICS,83
+K00432,S0087,English,60
+K01763,S0353,Statistics,53
+K02461,S0493,Mathematics,71
+K00558,S0112,Statistics,56
+K02040,S0408,Environment Studies,78
+K01679,S0336,Computer Basics,53
+K02343,S0469,Statistics,57
+K00348,S0070,Statistics,49
+K01942,S0389,English,50
+K02085,S0417,Environment Studies,67
+K01643,S0329,Statistics,51
+K01210,S0242,Environment Studies,85
+K01443,S0289,Statistics,60
+K00521,S0105,Mathematics,47
+K00643,S0129,Statistics,58
+K00615,S0123,ENVIRONMENT STUDIES,69
+K00527,S0106,English,50
+K00195,S0039,Environment Studies,60
+K01731,S0347,Mathematics,60
+K00477,S0096, English ,55
+K01149,S0230,COMPUTER BASICS,53
+K00102,S0021,English,74
+K00857,S0172,English,82
+K01562,S0313, English ,86
+K01817,S0364,English,67
+K02009,S0402,Computer Basics,65
+K01022,S0205,English,42
+K02042,S0409,English,60
+K01323,S0265,Statistics,74
+K02472,S0495,English,55
+K00096,S0020,Mathematics,48
+K00653,S0131,Statistics,32
+K02063,S0413,Statistics,51
+K01590,S0318,Environment Studies,74
+K01219,S0244,Computer Basics,50
+K00768,S0154,Statistics,39
+K02320,S0464,Environment Studies,74
+K01254,S0251,Computer Basics,49
+K01904,S0381,Computer Basics,83
+K00786,S0158,Mathematics,58
+K00505,S0101,Environment Studies,56
+K02037,S0408,English,67
+K02341,S0469,Mathematics,61
+K00810,S0162,Environment Studies,88
+K00233,S0047,Statistics,18
+K01538,S0308,Statistics,74
+K00473,S0095,Statistics,57
+K01326,S0266,Mathematics,54
+K02386,S0478,Mathematics,47
+K00511,S0103,Mathematics,67
+K02411,S0483, Mathematics ,53
+K01954,S0391,Computer Basics,93
+K01726,S0346,Mathematics,61
+K01707,S0342,English,71
+K00827,S0166,English,53
+K02044,S0409,Computer Basics,62
+K00628,S0126,Statistics,61
+K01610,S0322,Environment Studies,61
+K01508,S0302,Statistics,49
+K00660,S0132,Environment Studies,79
+K00200,S0040,ENVIRONMENT STUDIES,63
+K01515,S0303,Environment Studies,73
+K01717,S0344,English,66
+K02466,S0494,Mathematics,57
+K02350,S0470,Environment Studies,59
+K01289,S0258,COMPUTER BASICS,83
+K01236,S0248,MATHEMATICS,36
+K00941,S0189,Mathematics,48
+K01028,S0206,Statistics,62
+K01871,S0375,Mathematics,20
+K00077,S0016,English,52
+K02027,S0406,ENGLISH,35
+K01026,S0206, Mathematics ,61
+K00565,S0113,Environment Studies,64
+K01453,S0291,Statistics,50
+K02149,S0430,Computer Basics,63
+K01733,S0347,Statistics,51
+K01427,S0286,English,57
+K01774,S0355,Computer Basics,65
+K00530,S0106,Environment Studies,61
+K00104,S0021,Computer Basics,55
+K01497,S0300,English,40
+K01689,S0338,Computer Basics,52
+K02410,S0482,Environment Studies,57
+K00512,S0103,English,69
+K02366,S0474,Mathematics,48
+K01077,S0216,English,45
+K01924,S0385,Computer Basics,54
+K00965,S0193,Environment Studies,77
+K01188,S0238,Statistics,44
+K00111,S0023,Mathematics,72
+K00682,S0137,ENGLISH,59
+K01229,S0246,Computer Basics,44
+K00841,S0169,Mathematics,47
+K00649,S0130,Computer Basics,52
+K01102,S0221,English,56
+K01177,S0236,English,44
+K02291,S0459,Mathematics,53
+K02174,S0435, Computer Basics ,49
+K01162,S0233,ENGLISH,78
+K00064,S0013,Computer Basics,32
+K02158,S0432,Statistics,54
+K01750,S0350,Environment Studies,63
+K00083,S0017,Statistics,66
+K02209,S0442,COMPUTER BASICS,66
+K01288,S0258,Statistics,56
+K00800,S0160,Environment Studies,63
+K01489,S0298,Computer Basics,66
+K02035,S0407,Environment Studies,67
+K02153,S0431,STATISTICS,58
+K01560,S0312,Environment Studies,61
+K01542,S0309,English,46
+K00973,S0195,Statistics,65
+K01208,S0242,Statistics,57
+K01299,S0260,Computer Basics,62
+K00516,S0104,Mathematics,37
+K01144,S0229,COMPUTER BASICS,58
+K00552,S0111,English,71
+K00055,S0011,Environment Studies,80
+K02123,S0425,Statistics,84
+K00837,S0168,English,41
+K01493,S0299,Statistics,43
+K01994,S0399,Computer Basics,56
+K02258,S0452,Statistics,32
+K01216,S0244,Mathematics,45
+K01381,S0277,Mathematics,50
+K02208,S0442, Statistics ,55
+K01919,S0384,Computer Basics,50
+K01771,S0355,Mathematics,44
+K00130,S0026,Environment Studies,58
+K00538,S0108,Statistics,64
+K01783,S0357,Statistics,55
+K00217,S0044,English,74
+K02231,S0447,Mathematics,57
+K01820,S0364,Environment Studies,63
+K01267,S0254,English,55
+K00599,S0120,Computer Basics,41
+K01651,S0331,Mathematics,41
+K02443,S0489,Statistics,34
+K01090,S0218,Environment Studies,78
+K01209,S0242, Computer Basics ,54
+K01695,S0339, Environment Studies ,88
+K02082,S0417,English,54
+K00324,S0065,Computer Basics,53
+K00737,S0148,English,65
+K01881,S0377,Mathematics,71
+K00242,S0049,English,55
+K00924,S0185,Computer Basics,31
+K00961,S0193,Mathematics,41
+K01442,S0289,English,56
+K02322,S0465,English,63
+K01460,S0292,Environment Studies,45
+K01255,S0251,Environment Studies,77
+K00678,S0136,Statistics,61
+K00357,S0072,English,81
+K00502,S0101, English ,64
+K02163,S0433,Statistics,21
+K02075,S0415,Environment Studies,51
+K02433,S0487,Statistics,64
+K02383,S0477, Statistics ,59
+K00158,S0032,Statistics,38
+K00298,S0060,Statistics,53
+K02430,S0486,Environment Studies,75
+K00958,S0192,Statistics,56
+K01724,S0345,Computer Basics,67
+K02385,S0477,Environment Studies,65
+K00788,S0158,Statistics,64
+K00181,S0037,Mathematics,36
+K00350,S0070,Environment Studies,65
+K01867,S0374,English,66
+K01949,S0390, Computer Basics ,58
+K01355,S0271,Environment Studies,94
+K02490,S0498,Environment Studies,47
+K00478,S0096,Statistics,29
+K00953,S0191,Statistics,53
+K00330,S0066,Environment Studies,58
+K00991,S0199,Mathematics,52
+K00345,S0069,Environment Studies,58
+K00260,S0052,Environment Studies,84
+K00849,S0170,Computer Basics,46
+K00219,S0044,COMPUTER BASICS,67
+K00495,S0099,Environment Studies,80
+K01471,S0295,Mathematics,69
+K01986,S0398,Mathematics,27
+K01291,S0259,Mathematics,61
+K00464,S0093,Computer Basics,42
+K00373,S0075,Statistics,71
+K00295,S0059,Environment Studies,57
+K01561,S0313,Mathematics,72
+K02476,S0496,Mathematics,48
+K01650,S0330,Environment Studies,62
+K00967,S0194,English,65
+K00733,S0147, Statistics ,53
+K02074,S0415,Computer Basics,35
+K02392,S0479,English,55
+K02447,S0490,ENGLISH,80
+K00317,S0064, English ,57
+K00970,S0194,Environment Studies,69
+K00271,S0055,Mathematics,44
+K00962,S0193, English ,81
+K01336,S0268,Mathematics,50
+K01264,S0253,Computer Basics,61
+K01480,S0296,Environment Studies,70
+K02334,S0467,Computer Basics,55
+K02207,S0442,English,70
+K02161,S0433,Mathematics,59
+K01868,S0374, Statistics ,63
+K00489,S0098,Computer Basics,73
+K00736,S0148,MATHEMATICS,77
+K02445,S0489,Environment Studies,34
+K02004,S0401,Computer Basics,31
+K00186,S0038,Mathematics,49
+K01436,S0288,MATHEMATICS,55
+K01478,S0296,Statistics,49
+K02283,S0457,Statistics,32
+K02264,S0453,Computer Basics,58
+K01115,S0223,Environment Studies,61
+K02464,S0493,Computer Basics,77
+K02381,S0477,Mathematics,47
+K01212,S0243,English,50
+K01067,S0214,English,65
+K01240,S0248,ENVIRONMENT STUDIES,50
+K01934,S0387,Computer Basics,60
+K01554,S0311,Computer Basics,60
+K00826,S0166,Mathematics,33
+K02113,S0423,Statistics,92
+K00945,S0189,Environment Studies,60
+K02460,S0492,Environment Studies,55
+K01792,S0359,English,89
+K01284,S0257, Computer Basics ,58
+K00954,S0191, Computer Basics ,55
+K01441,S0289,MATHEMATICS,50
+K01592,S0319,English,59
+K02148,S0430, Statistics ,50
+K00978,S0196,Statistics,47
+K02237,S0448,English,59
+K02339,S0468,Computer Basics,67
+K00770,S0154,Environment Studies,52
+K01776,S0356,Mathematics,46
+K02051,S0411, Mathematics ,54
+K01112,S0223,English,59
+K00650,S0130,Environment Studies,72
+K00869,S0174,Computer Basics,84
+K00542,S0109,English,90
+K00791,S0159,Mathematics,65
+K01625,S0325,Environment Studies,58
+K01126,S0226,Mathematics,41
+K01012,S0203,English,59
+K00311,S0063,Mathematics,40
+K01186,S0238,Mathematics,25
+K01838,S0368,Statistics,52
+K00288,S0058,Statistics,57
+K01995,S0399,Environment Studies,46
+K01894,S0379,Computer Basics,45
+K01552,S0311,English,70
+K01901,S0381,Mathematics,64
+K01918,S0384, Statistics ,68
+K01486,S0298,Mathematics,57
+K01476,S0296,Mathematics,67
+K01966,S0394,MATHEMATICS,47
+K02169,S0434,Computer Basics,80
+K01258,S0252,Statistics,34
+K00316,S0064,Mathematics,37
+K02484,S0497,Computer Basics,48
+K00072,S0015,English,52
+K00309,S0062,Computer Basics,44
+K00469,S0094,Computer Basics,85
+K02315,S0463,Environment Studies,54
+K00585,S0117,Environment Studies,69
+K02196,S0440,Mathematics,65
+K00557,S0112,English,63
+K01578,S0316,Statistics,70
+K01744,S0349,Computer Basics,62
+K01692,S0339,English,65
+K01266,S0254,Mathematics,59
+K01423,S0285,Statistics,42
+K00712,S0143,English,65
+K00943,S0189,Statistics,62
+K00646,S0130,Mathematics,52
+K02311,S0463,Mathematics,64
+K00759,S0152,Computer Basics,57
+K00335,S0067,Environment Studies,85
+K00124,S0025,Computer Basics,87
+K00995,S0199,Environment Studies,70
+K00921,S0185,Mathematics,70
+K00201,S0041,Mathematics,37
+K00616,S0124,Mathematics,46
+K01684,S0337,Computer Basics,70
+K02305,S0461,Environment Studies,87
+K00777,S0156,English,62
+K01521,S0305,Mathematics,49
+K01042,S0209, English ,78
+K01147,S0230,English,41
+K02135,S0427,ENVIRONMENT STUDIES,73
+K02421,S0485,Mathematics,69
+K02294,S0459,Computer Basics,51
+K02115,S0423,Environment Studies,80
+K00998,S0200,Statistics,41
+K01380,S0276,Environment Studies,87
+K01221,S0245,Mathematics,45
+K02225,S0445,ENVIRONMENT STUDIES,65
+K01158,S0232,Statistics,69
+K01810,S0362,Environment Studies,46
+K01108,S0222,Statistics,57
+K01505,S0301,Environment Studies,88
+K01703,S0341,STATISTICS,61
+K00037,S0008,English,55
+K01265,S0253, Environment Studies ,78
+K02271,S0455,Mathematics,32
+K00852,S0171,English,65
+K01230,S0246,Environment Studies,49
+K00915,S0183, Environment Studies ,47
+K02405,S0481,Environment Studies,51
+X15,S0002,English,AB
+K02275,S0455,Environment Studies,47
+K00531,S0107,Mathematics,45
+K01876,S0376,Mathematics,74
+K01957,S0392,English,87
+K00273,S0055,Statistics,54
+K02295,S0459,Environment Studies,58
+K01852,S0371,English,53
+K01903,S0381,Statistics,77
+K00167,S0034,English,60
+K01251,S0251,Mathematics,60
+K02006,S0402,Mathematics,54
+K01175,S0235,Environment Studies,55
+K01543,S0309,Statistics,20
+K02003,S0401,Statistics,47
+K02500,S0500,Environment Studies,84
+K00577,S0116,English,86
+K02289,S0458,Computer Basics,57
+K01009,S0202,Computer Basics,75
+K02008,S0402,Statistics,45
+K02026,S0406,Mathematics,51
+K02333,S0467,Statistics,43
+K00587,S0118,ENGLISH,66
+K01604,S0321,Computer Basics,59
+K01991,S0399,Mathematics,50
+K02206,S0442,Mathematics,64
+K02414,S0483,Computer Basics,51
+K01191,S0239,Mathematics,58
+K00782,S0157,English,52
+K01468,S0294,Statistics,77
+K00216,S0044,Mathematics,43
+K02432,S0487,English,77
+K00834,S0167,COMPUTER BASICS,61
+K01631,S0327,Mathematics,37
+K01237,S0248,English,37
+K01572,S0315,English,64
+K02046,S0410,Mathematics,71
+K00460,S0092,Environment Studies,62
+K02485,S0497,Environment Studies,76
+K01615,S0323,Environment Studies,44
+K00543,S0109,Statistics,76
+K01268,S0254,Statistics,54
+K00270,S0054,Environment Studies,60
+K00257,S0052,English,84
+K00371,S0075,MATHEMATICS,51
+K00081,S0017,Mathematics,70
+K01103,S0221,Statistics,52
+K00497,S0100,English,64
+K02368,S0474,Statistics,35
+K01201,S0241,Mathematics,62
+K00644,S0129,COMPUTER BASICS,58
+K01206,S0242,Mathematics,56
+K00446,S0090,Mathematics,60
+K00540,S0108,Environment Studies,89
+K00123,S0025,Statistics,72
+K02166,S0434,Mathematics,59
+K01799,S0360,COMPUTER BASICS,44
+K00817,S0164,English,70
+K02234,S0447,Computer Basics,54
+K01311,S0263,Mathematics,82
+K01686,S0338,MATHEMATICS,46
+K01490,S0298,Environment Studies,72
+K01107,S0222,ENGLISH,83
+K00917,S0184,English,49
+K00433,S0087,Statistics,52
+K00062,S0013,ENGLISH,23
+K02011,S0403,Mathematics,28
+K01557,S0312,ENGLISH,56
+K01098,S0220,Statistics,88
+K01079,S0216, Computer Basics ,33
+K02098,S0420,Statistics,69
+K00144,S0029,Computer Basics,25
+K02179,S0436,Computer Basics,39
+K01569,S0314,Computer Basics,41
+K01117,S0224,English,56
+K02426,S0486,Mathematics,84
+K02477,S0496,English,46
+K00174,S0035,Computer Basics,56
+K00503,S0101,Statistics,50
+K01856,S0372,Mathematics,41
+K01626,S0326,Mathematics,66
+K00757,S0152,English,62
+K02337,S0468, English ,86
+K00336,S0068,Mathematics,43
+X20,S0002,English,-5
+K02141,S0429,Mathematics,65
+K00541,S0109,Mathematics,69
+K02060,S0412,Environment Studies,37
+K01793,S0359,STATISTICS,66
+K02359,S0472,Computer Basics,76
+K01153,S0231,Statistics,52
+K02012,S0403,English,33
+K01081,S0217,Mathematics,37
+K02079,S0416,Computer Basics,75
+K02389,S0478,Computer Basics,49
+K00007,S0002,ENGLISH,79
+K01280,S0256,Environment Studies,67
+K01967,S0394,English,51
+K00243,S0049,Statistics,31
+K01999,S0400,Computer Basics,55
+K00569,S0114,Computer Basics,68
+K02361,S0473,Mathematics,46
+K01124,S0225,COMPUTER BASICS,46
+K01309,S0262,Computer Basics,81
+K00392,S0079,ENGLISH,73
+K01404,S0281,Computer Basics,47
+K00887,S0178,English,53
+K02493,S0499,Statistics,65
+K00852,S0171,English,65
+K00146,S0030, Mathematics ,64
+K01257,S0252,English,37
+K00766,S0154,Mathematics,48
+K00289,S0058, Computer Basics ,80
+K00034,S0007,Computer Basics,54
+K00692,S0139,English,36
+K02010,S0402, Environment Studies ,75
+K00560,S0112,ENVIRONMENT STUDIES,58
+K01262,S0253,English,62
+K00059,S0012,Computer Basics,49
+K01753,S0351,Statistics,60
+K00221,S0045,Mathematics,57
+K01464,S0293,Computer Basics,37
+K02133,S0427,STATISTICS,76
+K00232,S0047, English ,28
+K01813,S0363,Statistics,33
+X23,S0002,English,-5
+K00147,S0030,English,74
+K01156,S0232,Mathematics,59
+K01544,S0309,Computer Basics,41
+K00811,S0163,MATHEMATICS,67
+K02132,S0427,English,77
+K00084,S0017,COMPUTER BASICS,70
+K01537,S0308,English,61
+K00832,S0167,English,66
+K00244,S0049, Computer Basics ,49
+K00918,S0184,STATISTICS,43
+K01951,S0391,Mathematics,98
+K01933,S0387, Statistics ,53
+K00785,S0157,ENVIRONMENT STUDIES,74
+K00285,S0057,Environment Studies,97
+K00182,S0037,English,50
+K01365,S0273, Environment Studies ,75
+K00009,S0002,Computer Basics,72
+K00576,S0116,Mathematics,63
+K00269,S0054,Computer Basics,58
+K01959,S0392,Computer Basics,61
+K01395,S0279,Environment Studies,82
+K00455,S0091,ENVIRONMENT STUDIES,81
+K01841,S0369,Mathematics,63
+K01870,S0374,Environment Studies,77
+K02203,S0441,Statistics,68
+K02214,S0443,Computer Basics,50
+K00696,S0140,Mathematics,69
+K01318,S0264,Statistics,52
+K01925,S0385,Environment Studies,53
+K00912,S0183, English ,60
+K01880,S0376,Environment Studies,81
+K02210,S0442,Environment Studies,78
+K02459,S0492, Computer Basics ,48
+K01913,S0383,Statistics,40
+K01446,S0290,Mathematics,59
+K01243,S0249,Statistics,48
+K02107,S0422,English,47
+K00892,S0179,English,46
+K01721,S0345, Mathematics ,70
+K00828,S0166,STATISTICS,42
+K00465,S0093,ENVIRONMENT STUDIES,73
+K00935,S0187,Environment Studies,82
+K00261,S0053,Mathematics,63
+K00661,S0133,Mathematics,59
+K00957,S0192,English,74
+K02254,S0451,Computer Basics,68
+K02241,S0449,Mathematics,50
+K02227,S0446,English,64
+K01665,S0333,Environment Studies,59
+K00383,S0077,Statistics,46
+K00461,S0093,Mathematics,60
+K02041,S0409,MATHEMATICS,45
+K01847,S0370,English,36
+K01005,S0201,Environment Studies,70
+K01278,S0256,Statistics,54
+K01449,S0290,Computer Basics,45
+K02090,S0418,Environment Studies,84
+K00500,S0100, Environment Studies ,71
+K00159,S0032,COMPUTER BASICS,62
+K02332,S0467,English,43
+K00405,S0081,Environment Studies,55
+K00430,S0086,Environment Studies,68
+K00453,S0091,Statistics,55
+K01818,S0364,Statistics,38
+K01527,S0306,English,57
+K00904,S0181,Computer Basics,73
+K00157,S0032,English,65
+K00046,S0010,Mathematics,21
+K01301,S0261,Mathematics,48
+K00685,S0137, Environment Studies ,63
+K00740,S0148, Environment Studies ,78
+K01574,S0315,Computer Basics,69
+K01978,S0396,Statistics,66
+K01172,S0235,English,77
+K02349,S0470, Computer Basics ,62
+K01222,S0245,English,58
+K01197,S0240,English,86
+K02175,S0435,Environment Studies,44
+K01758,S0352, Statistics ,59
+K02314,S0463,Computer Basics,58
+K00366,S0074,Mathematics,58
+K00528,S0106,Statistics,31
+K00656,S0132,Mathematics,57
+K01710,S0342,Environment Studies,93
+K02355,S0471,Environment Studies,55
+K00482,S0097,English,60
+K00745,S0149,Environment Studies,68
+K01653,S0331,Statistics,66
+K01533,S0307,Statistics,47
+K00564,S0113,Computer Basics,53
+K01546,S0310,Mathematics,41
+K01007,S0202,English,76
+K00467,S0094,English,66
+K00621,S0125,Mathematics,41
+K00449,S0090,Computer Basics,60
+K01055,S0211,Environment Studies,67
+K00652,S0131,English,44
+K00162,S0033,English,6
+K02488,S0498,Statistics,67
+K00506,S0102,Mathematics,55
+K01315,S0263,Environment Studies,87
+K01745,S0349,Environment Studies,58
+K00730,S0146,Environment Studies,72
+K00177,S0036,English,47
+K00609,S0122,COMPUTER BASICS,66
+K02223,S0445,Statistics,53
+K02281,S0457,MATHEMATICS,41
+K01047,S0210,English,47
+K01146,S0230,Mathematics,37
+K02199,S0440,Computer Basics,70
+K01981,S0397,Mathematics,40
+K01756,S0352,Mathematics,47
+K00040,S0008,Environment Studies,65
+K01972,S0395,English,51
+K02220,S0444,Environment Studies,45
+K01384,S0277,Computer Basics,62
+K00862,S0173,English,63
+K01462,S0293,English,38
+K00732,S0147,English,29
+K02360,S0472,Environment Studies,64
+K00402,S0081,English,70
+K00929,S0186,Computer Basics,78
+K00109,S0022,COMPUTER BASICS,39
+K02033,S0407,Statistics,55
+K01882,S0377,English,52
+K00388,S0078,Statistics,50
+K02273,S0455,Statistics,51
+K02064,S0413,Computer Basics,72
+K01781,S0357,Mathematics,41
+K01732,S0347, English ,57
+K00377,S0076,English,20
+K00796,S0160,Mathematics,37
+K00314,S0063,Computer Basics,46
+K00249,S0050,COMPUTER BASICS,79
+K01269,S0254,Computer Basics,61
+K02456,S0492,Mathematics,42
+K00240,S0048,Environment Studies,57
+K01469,S0294,Computer Basics,71
+K00830,S0166, Environment Studies ,59
+K00731,S0147, Mathematics ,46
+K01232,S0247,English,72
+K00456,S0092,Mathematics,67
+K01618,S0324,Statistics,51
+K00572,S0115,English,57
+K02118,S0424,Statistics,49
+K01066,S0214,Mathematics,54
+K01314,S0263,Computer Basics,81
+K02185,S0437,Environment Studies,66
+K01778,S0356,Statistics,59
+K02325,S0465,Environment Studies,59
+K01529,S0306,Computer Basics,60
+X19,S0002,English,120
+K02245,S0449,Environment Studies,72
+K01858,S0372,Statistics,60
+K00115,S0023,Environment Studies,100
+K02072,S0415,English,36
+K01406,S0282,Mathematics,64
+K01989,S0398,Computer Basics,58
+K02138,S0428,Statistics,75
+K01128,S0226,Statistics,61
+K01859,S0372,Computer Basics,65
+K01178,S0236,Statistics,32
+K02313,S0463,Statistics,68
+K01952,S0391,English,100
+K02249,S0450,Computer Basics,46
+K00170,S0034,Environment Studies,78
+K00749,S0150,Computer Basics,65
+X12,S0002,English,AB
+K02400,S0480,Environment Studies,58
+K01027,S0206, English ,71
+K00523,S0105,Statistics,54
+K00293,S0059, Statistics ,53
+K01247,S0250,English,57
+K00997,S0200,English,40
+K02061,S0413,Mathematics,41
+K00713,S0143,Statistics,64
+K00333,S0067,Statistics,71
+K01865,S0373,ENVIRONMENT STUDIES,70
+K00337,S0068,English,66
+K01984,S0397,Computer Basics,55
+K00571,S0115,Mathematics,45
+K00804,S0161,Computer Basics,46
+K00044,S0009,Computer Basics,84
+K00905,S0181,Environment Studies,67
+K00525,S0105,Environment Studies,71
+K00659,S0132,Computer Basics,57
+K01377,S0276,English,63
+K00016,S0004,Mathematics,54
+K00722,S0145,English,53
+K01032,S0207,English,64
+K01591,S0319,Mathematics,59
+K00746,S0150,Mathematics,68
+K01439,S0288,COMPUTER BASICS,66
+K00471,S0095,MATHEMATICS,65
+K01883,S0377,Statistics,64
+K00338,S0068,Statistics,48
+K00567,S0114,English,55
+K01773,S0355,Statistics,56
+K02364,S0473,Computer Basics,66
+K02190,S0438,Environment Studies,64
+K02419,S0484,Computer Basics,50
+K02270,S0454,Environment Studies,72
+K02402,S0481,English,49
+K00218,S0044,Statistics,42
+K00626,S0126,Mathematics,30
+K00053,S0011,Statistics,55
+K01662,S0333,English,58
+K02494,S0499, Computer Basics ,91
+K00196,S0040,Mathematics,36
+K01982,S0397,English,50
+K01231,S0247,MATHEMATICS,59
+K02303,S0461,Statistics,59
+K00645,S0129,Environment Studies,81
+K00066,S0014,Mathematics,60
+K02354,S0471,Computer Basics,53
+K02268,S0454,Statistics,67
+K02451,S0491,Mathematics,65
+K00424,S0085,Computer Basics,62
+K00399,S0080,Computer Basics,76
+K00784,S0157,COMPUTER BASICS,53
+K02038,S0408,Statistics,60
+K00284,S0057,Computer Basics,73
+K01388,S0278,Statistics,44
+K00955,S0191,Environment Studies,64
+K00590,S0118,Environment Studies,69
+K01698,S0340,Statistics,37
+K00994,S0199,Computer Basics,60
+K01013,S0203,Statistics,52
+K01700,S0340,Environment Studies,67
+K00039,S0008,Computer Basics,64
+K02059,S0412,Computer Basics,27
+K02246,S0450, Mathematics ,59
+K00128,S0026,Statistics,44
+K00307,S0062,English,63
+K01075,S0215,Environment Studies,74
+K01596,S0320,Mathematics,49
+K01119,S0224,Computer Basics,48
+K00739,S0148,Computer Basics,67
+K02181,S0437,Mathematics,34
+K01712,S0343,English,83
+K00910,S0182,ENVIRONMENT STUDIES,60
+K00689,S0138,COMPUTER BASICS,59
+K00118,S0024, Statistics ,52
+K00769,S0154,COMPUTER BASICS,45
+K01769,S0354, Computer Basics ,62
+K01091,S0219,Mathematics,68
+K02222,S0445,ENGLISH,57
+K02465,S0493,Environment Studies,90
+K01424,S0285,Computer Basics,56
+K02067,S0414, English ,48
+K01734,S0347,COMPUTER BASICS,65
+K02145,S0429,Environment Studies,81
+K01541,S0309,Mathematics,35
+K00227,S0046,English,76
+K01182,S0237,English,62
+K00795,S0159,Environment Studies,59
+K01862,S0373,English,49
+K00553,S0111,Statistics,56
+K01253,S0251,Statistics,50
+K00829,S0166,Computer Basics,58
+K01704,S0341,Computer Basics,67
+K00198,S0040,Statistics,46
+K01742,S0349,English,74
+K00304,S0061,Computer Basics,63
+K02261,S0453,Mathematics,36
+K00474,S0095,Computer Basics,63
+K01137,S0228,English,59
+K00492,S0099,English,60
+K00581,S0117,Mathematics,51
+K02306,S0462,Mathematics,56
+K01167,S0234,English,71
+K00120,S0024,Environment Studies,77
+K01627,S0326,English,78
+K00582,S0117, English ,66
+K01646,S0330,Mathematics,56
+K01808,S0362,Statistics,48
+K01057,S0212,English,54
+K00734,S0147,Computer Basics,48
+K01062,S0213,English,42
+K00276,S0056,Mathematics,52
+K02263,S0453,Statistics,48
+K02032,S0407,English,61
+K01669,S0334,Computer Basics,65
+K00387,S0078,English,43
+K00977,S0196,English,80
+K01070,S0214, Environment Studies ,66
+K01357,S0272,English,47
+K01325,S0265,Environment Studies,85
+K00805,S0161,Environment Studies,44
+K00493,S0099,Statistics,57
+X0,S0002,English,AB
+K00697,S0140,English,73
+K01470,S0294,Environment Studies,73
+K02301,S0461,Mathematics,74
+K02431,S0487,Mathematics,58
+K00166,S0034,Mathematics,33
+K00468,S0094,Statistics,53
+K02265,S0453,Environment Studies,47
+K02028,S0406,Statistics,41
+K02323,S0465,STATISTICS,55
+K00485,S0097,Environment Studies,56
+K02160,S0432,Environment Studies,83
+K00247,S0050,English,66
+K01854,S0371,Computer Basics,46
+K01593,S0319,STATISTICS,60
+K00155,S0031, Environment Studies ,85
+K02172,S0435, English ,58
+K00592,S0119,English,58
+K00548,S0110,Statistics,63
+K01969,S0394,Computer Basics,54
+K00930,S0186, Environment Studies ,67
+K01465,S0293,Environment Studies,47
+K01765,S0353,Environment Studies,58
+K00004,S0001,COMPUTER BASICS,66
+K02091,S0419,Mathematics,65
+K02455,S0491,Environment Studies,48
+K00028,S0006,Statistics,44
+K00067,S0014,English,74
+K00119,S0024,Computer Basics,51
+K01556,S0312,Mathematics,35
+K00003,S0001,Statistics,60
+K01612,S0323,English,11
+K01105,S0221,Environment Studies,43
+K01850,S0370,Environment Studies,39
+K02101,S0421,Mathematics,20
+K02415,S0483,Environment Studies,61
+K02362,S0473, English ,54
+K00412,S0083,English,52
+K00550,S0110,ENVIRONMENT STUDIES,78
+K01851,S0371, Mathematics ,26
+X6,S0002,English,AB
+K00835,S0167,Environment Studies,68
+K00518,S0104,Statistics,37
+K01821,S0365,Mathematics,55
+K00370,S0074,ENVIRONMENT STUDIES,66
+K00838,S0168,Statistics,26
+K00250,S0050,ENVIRONMENT STUDIES,81
+K00386,S0078,Mathematics,34
+K01828,S0366,Statistics,70
+K01096,S0220,Mathematics,95
+K00533,S0107,Statistics,44
+K01649,S0330,Computer Basics,60
+K01125,S0225,Environment Studies,53
+K00272,S0055,English,52
+K00344,S0069,COMPUTER BASICS,52
+K00278,S0056,Statistics,49
+K00466,S0094,Mathematics,72
+K01093,S0219,Statistics,64
+K00306,S0062,Mathematics,38
+K00985,S0197,Environment Studies,54
+K00574,S0115,Computer Basics,58
+K00280,S0056,Environment Studies,64
+K00735,S0147,Environment Studies,57
+K01132,S0227,English,64
+K00368,S0074,Statistics,71
+K01946,S0390,Mathematics,30
+K00760,S0152,Environment Studies,38
+K02321,S0465,Mathematics,20
+K00758,S0152,Statistics,34
+X8,S0002,English,-5
+K00836,S0168,Mathematics,35
+K00787,S0158,English,82
+K00086,S0018,Mathematics,58
+K00845,S0169,Environment Studies,83
+K01382,S0277,English,75
+K01432,S0287,English,67
+K01509,S0302,Computer Basics,52
+K02436,S0488,Mathematics,62
+K01016,S0204,Mathematics,23
+K02452,S0491,English,63
+K00117,S0024,English,69
+K01795,S0359,Environment Studies,84
+K00035,S0007,Environment Studies,54
+K00353,S0071,Statistics,45
+K02049,S0410, Computer Basics ,84
+K01415,S0283,Environment Studies,99
+K01063,S0213,Statistics,27
+K01073,S0215,Statistics,73
+K00008,S0002,Statistics,78
+K01109,S0222,Computer Basics,62
+K01517,S0304, English ,58
+K01412,S0283,English,72
+K02250,S0450,Environment Studies,63
+K02328,S0466,Statistics,47
+K00236,S0048,Mathematics,61
+K01195,S0239, Environment Studies ,68
+K01477,S0296,ENGLISH,75
+K00950,S0190,Environment Studies,45
+K01294,S0259,Computer Basics,62
+K01797,S0360,English,38
+K00539,S0108, Computer Basics ,100
+K01069,S0214,Computer Basics,64
+K01330,S0266,ENVIRONMENT STUDIES,85
+K01767,S0354,English,63
+K02326,S0466,Mathematics,31
+K00764,S0153,Computer Basics,77
+K02304,S0461,Computer Basics,70
+K00872,S0175,English,45
+K01530,S0306,ENVIRONMENT STUDIES,63
+K02211,S0443,Mathematics,50
+K00976,S0196,Mathematics,47
+K00889,S0178,Computer Basics,57
+K01520,S0304,Environment Studies,86
+K02104,S0421,Computer Basics,50
+K02483,S0497,Statistics,52
+K00633,S0127,Statistics,33
+K01800,S0360,Environment Studies,61
+K01238,S0248,Statistics,42
+K00886,S0178,Mathematics,34
+K00142,S0029,English,33
+K00816,S0164,Mathematics,52
+K00082,S0017,English,82
+K00156,S0032,Mathematics,55
+K01041,S0209,Mathematics,67
+K02080,S0416,Environment Studies,84
+K01598,S0320, Statistics ,43
+K02204,S0441,Computer Basics,55
+K01657,S0332,English,56
+K01166,S0234,Mathematics,75
+K00184,S0037,Computer Basics,60
+K00611,S0123,Mathematics,50
+K00618,S0124,Statistics,54
+K00881,S0177,Mathematics,20
+K02081,S0417,Mathematics,64
+K00319,S0064, Computer Basics ,52
+K02127,S0426,English,51
+K00161,S0033,Mathematics,14
+K00362,S0073,English,60
+K01076,S0216,Mathematics,27
+K01524,S0305,Computer Basics,35
+K00095,S0019,Environment Studies,58
+K02296,S0460,Mathematics,57
+K02500,S0500,Environment Studies,84
+K00334,S0067, Computer Basics ,85
+K02213,S0443,Statistics,39
+K00459,S0092,Computer Basics,94
+K01678,S0336,Statistics,43
+K02146,S0430,Mathematics,62
+K01416,S0284,Mathematics,44
+K00509,S0102,Computer Basics,75
+K02497,S0500,English,73
+K00448,S0090,STATISTICS,57
+K00447,S0090,English,66
+K00975,S0195,Environment Studies,88
+K00779,S0156,Computer Basics,59
+K01045,S0209,Environment Studies,87
+K02184,S0437,Computer Basics,60
+K01634,S0327,Computer Basics,55
+K00347,S0070,English,41
+K01565,S0313,Environment Studies,98
+K01558,S0312,Statistics,45
+K00340,S0068,Environment Studies,55
+K01463,S0293,Statistics,42
+K01089,S0218,Computer Basics,76
+K01019,S0204,Computer Basics,64
+K00974,S0195,Computer Basics,80
+K01039,S0208,Computer Basics,60
+K00551,S0111,MATHEMATICS,59
+K01513,S0303,Statistics,54
+K02457,S0492,English,41
+K01353,S0271,Statistics,55
+K02017,S0404,English,69
+K00888,S0178,Statistics,51
+K00401,S0081,Mathematics,43
+K01825,S0365,Environment Studies,79
+K01495,S0299,Environment Studies,56
+K01293,S0259,Statistics,43
+K00992,S0199,English,59
+K00821,S0165,Mathematics,76
+K01740,S0348,ENVIRONMENT STUDIES,66
+K00944,S0189,Computer Basics,50
+K00451,S0091, Mathematics ,76
+K01885,S0377,Environment Studies,83
+K02095,S0419,Environment Studies,65
+K01728,S0346,Statistics,40
+K00394,S0079,Computer Basics,91
+K02479,S0496,Computer Basics,52
+K01343,S0269,Statistics,49
+K00676,S0136, Mathematics ,57
+K00824,S0165,Computer Basics,71
+X9,S0002,English,AB
+K02394,S0479,Computer Basics,42
+K00302,S0061,English,39
+K01931,S0387,Mathematics,47
+K00480,S0096,Environment Studies,60
+K01168,S0234,Statistics,56
+K00561,S0113,Mathematics,32
+K01812,S0363,ENGLISH,41
+K01764,S0353,Computer Basics,60
+K01846,S0370,Mathematics,28
+K00773,S0155,Statistics,56
+K01360,S0272,Environment Studies,51
+K01506,S0302,Mathematics,49
+K00842,S0169,English,79
+K02298,S0460,Statistics,43
+K02342,S0469,English,64
+K02140,S0428,Environment Studies,79
+K01855,S0371,Environment Studies,66
+K00041,S0009,Mathematics,56
+K02448,S0490,Statistics,90
+K00899,S0180,Computer Basics,63
+K02150,S0430,Environment Studies,85
+K00663,S0133,Statistics,79
+K01015,S0203,Environment Studies,55
+K00584,S0117, Computer Basics ,52
+K02066,S0414,Mathematics,32
+K01806,S0362,Mathematics,28
+K01730,S0346,Environment Studies,62
+K00359,S0072,Computer Basics,75
+K00853,S0171, Statistics ,68
+K00105,S0021,Environment Studies,76
+K00235,S0047,Environment Studies,50
+K00695,S0139,Environment Studies,31
+K00194,S0039,Computer Basics,24
+K00617,S0124,English,75
+K01588,S0318,Statistics,65
+K01049,S0210, Computer Basics ,45
+K01056,S0212,Mathematics,47
+K01960,S0392,Environment Studies,87
+K01157,S0232,ENGLISH,83
+K01873,S0375,Statistics,62
+K00634,S0127,Computer Basics,45
+K00385,S0077,Environment Studies,64
+K00850,S0170,Environment Studies,52
+K00704,S0141,Computer Basics,54
+K00714,S0143,Computer Basics,51
+K02329,S0466,Computer Basics,77
+K00090,S0018,Environment Studies,89
+K01331,S0267,MATHEMATICS,49
+K00308,S0062,Statistics,52
+K01305,S0261,Environment Studies,50
+K01171,S0235,Mathematics,56
+K00743,S0149,Statistics,42
+K00922,S0185,English,55
+K00211,S0043,Mathematics,56
+K00384,S0077,Computer Basics,53
+K00691,S0139, Mathematics ,26
+K00709,S0142,Computer Basics,83
+K00403,S0081,STATISTICS,48
+K01673,S0335, Statistics ,40
+K01895,S0379,Environment Studies,52
+K00999,S0200,Computer Basics,71
+K01550,S0310,Environment Studies,70
+K01642,S0329,English,68
+K00404,S0081,COMPUTER BASICS,78
+K02284,S0457,Computer Basics,47
+K01083,S0217,Statistics,43
+K01886,S0378,Mathematics,36
+K00442,S0089, English ,67
+K01725,S0345,Environment Studies,86
+K02134,S0427,Computer Basics,80
+K00559,S0112,Computer Basics,51
+K00861,S0173,Mathematics,50
+K01134,S0227,Computer Basics,66
+K02424,S0485,Computer Basics,64
+K01410,S0282, Environment Studies ,87
+K00087,S0018, English ,78
+K01641,S0329,Mathematics,47
+K02390,S0478,Environment Studies,50
+K00463,S0093,Statistics,70
+K00815,S0163,Environment Studies,62
+K00854,S0171, Computer Basics ,67
+K01006,S0202,Mathematics,68
+K01600,S0320,Environment Studies,73
+K02370,S0474,Environment Studies,54
+K00189,S0038,Computer Basics,60
+K02129,S0426,Computer Basics,45
+K00614,S0123,Computer Basics,68
+K00437,S0088,English,62
+K02036,S0408,Mathematics,59
+K01292,S0259,English,68
+K01200,S0240,Environment Studies,82
+K00820,S0164, Environment Studies ,66
+K00515,S0103,Environment Studies,64
+K00776,S0156,Mathematics,73
+K01482,S0297,English,52
+K01614,S0323,Computer Basics,18
+K00487,S0098,English,78
+K02248,S0450,Statistics,52
+K00793,S0159,Statistics,61
+K02351,S0471,Mathematics,41
+K00583,S0117,Statistics,58
+K00578,S0116,Statistics,68
+K00748,S0150,Statistics,100
+K01339,S0268,Computer Basics,49
+K01746,S0350,Mathematics,61
+K01702,S0341,ENGLISH,70
+K00566,S0114,Mathematics,50
+K01295,S0259,Environment Studies,60
+K02257,S0452,ENGLISH,57
+K01306,S0262,Mathematics,37
+K00580,S0116,Environment Studies,62
+K02487,S0498,English,50
+K00803,S0161,Statistics,66
+K00259,S0052,Computer Basics,72
+K00458,S0092,Statistics,64
+K00725,S0145,Environment Studies,63
+K00116,S0024,Mathematics,55
+K01394,S0279,Computer Basics,54
+K01104,S0221,Computer Basics,64
+K02378,S0476,Statistics,48
+X18,S0002,English,AB
+K00547,S0110,English,80
+K01273,S0255,Statistics,55
+K01785,S0357,Environment Studies,70
+K00418,S0084,Statistics,39
+K00047,S0010,English,50
+K00310,S0062,Environment Studies,63
+K00878,S0176,Statistics,29
+K01611,S0323,Mathematics,18
+K02131,S0427,Mathematics,80
+K01685,S0337,Environment Studies,60
+X2,S0002,English,-5
+K01805,S0361,Environment Studies,73
+K01213,S0243,Statistics,29
+K00408,S0082,Statistics,61
+K02077,S0416,English,69
+K00806,S0162,Mathematics,56
+K01985,S0397,Environment Studies,64
+K00625,S0125,Environment Studies,54
+K02463,S0493,Statistics,84
+K02412,S0483,English,53
+K01636,S0328,MATHEMATICS,45
+K00193,S0039,Statistics,50
+K02391,S0479,Mathematics,39
+K00122,S0025,English,88
+K00312,S0063,English,44
+K01082,S0217,English,64
+K01043,S0209,Statistics,74
+K00741,S0149,MATHEMATICS,53
+K00883,S0177, Statistics ,44
+K02050,S0410,Environment Studies,80
+K02266,S0454,Mathematics,67
+K01345,S0269,Environment Studies,37
+K01437,S0288,ENGLISH,78
+K00018,S0004,Statistics,69
+K00354,S0071,Computer Basics,50
+K01987,S0398,English,46
+K01263,S0253,STATISTICS,64
+K00863,S0173,Statistics,62
+K02117,S0424,English,78
+K00060,S0012,Environment Studies,75
+K01467,S0294,English,71
+K01861,S0373,Mathematics,50
+K01095,S0219,Environment Studies,75
+K01757,S0352,English,59
+K00422,S0085, English ,65
+K01928,S0386, Statistics ,33
+K00013,S0003,Statistics,46
+K01926,S0386,Mathematics,42
+K00372,S0075,English,74
+K00389,S0078,Computer Basics,37
+K02119,S0424,Computer Basics,49
+K00420,S0084,ENVIRONMENT STUDIES,56
+K01303,S0261,Statistics,36
+K00938,S0188,Statistics,56
+K00494,S0099,Computer Basics,65
+K02065,S0413,Environment Studies,57
+K02437,S0488,English,69
+K01713,S0343,Statistics,62
+K00428,S0086,Statistics,51
+K01891,S0379,Mathematics,55
+K01308,S0262,Statistics,58
+K00305,S0061,Environment Studies,57
+K01811,S0363,Mathematics,25
+K01668,S0334,Statistics,35
+K00716,S0144,Mathematics,69
+K00981,S0197, Mathematics ,48
+K00920,S0184,Environment Studies,68
+K01307,S0262,ENGLISH,70
+K00088,S0018,Statistics,52
+K02176,S0436,Mathematics,50
+K00513,S0103, Statistics ,71
+K00110,S0022,Environment Studies,57
+K00680,S0136,ENVIRONMENT STUDIES,48
+K02420,S0484,ENVIRONMENT STUDIES,61
+K01690,S0338,Environment Studies,51
+K01274,S0255,Computer Basics,60
+K00614,S0123,Computer Basics,68
+K02212,S0443, English ,63
+K02116,S0424,Mathematics,53
+K00662,S0133,English,91
+K01877,S0376,English,75
+K01522,S0305,English,53
+K01630,S0326,Environment Studies,83
+K00738,S0148,Statistics,82
+K01829,S0366,Computer Basics,80
+K02434,S0487,COMPUTER BASICS,72
+K01822,S0365,English,72
+K02111,S0423,Mathematics,77
+K01396,S0280,Mathematics,51
+K00679,S0136,Computer Basics,53
+K00822,S0165,English,66
+K01344,S0269,COMPUTER BASICS,20
+K00042,S0009,English,74
+K02418,S0484,Statistics,47
+K00213,S0043,STATISTICS,50
+K00772,S0155,English,82
+K00323,S0065,Statistics,61
+K02002,S0401,English,62
+K02300,S0460,Environment Studies,71
+K00931,S0187,Mathematics,56
+K00979,S0196,Computer Basics,64
+K00303,S0061,Statistics,41
+K01921,S0385,Mathematics,39
+K01260,S0252, Environment Studies ,52
+K00092,S0019,English,55
+K01044,S0209,COMPUTER BASICS,88
+K01207,S0242,English,75
+K00022,S0005, English ,38
+K02478,S0496,Statistics,48
+K00949,S0190,Computer Basics,51
+K01106,S0222, Mathematics ,65
+K01605,S0321, Environment Studies ,63
+K00423,S0085,Statistics,68
+K01607,S0322,English,71
+K02353,S0471,Statistics,41
+K01287,S0258,English,65
+K00208,S0042,Statistics,67
+K00499,S0100,Computer Basics,73
+K00071,S0015,MATHEMATICS,46
+K01802,S0361,English,78
+K02449,S0490, Computer Basics ,72
+K02387,S0478,English,58
+K00021,S0005,Mathematics,50
+K00925,S0185,Environment Studies,53
+K01038,S0208,STATISTICS,45
+K00613,S0123,Statistics,59
+K01310,S0262,Environment Studies,56
+K01356,S0272,Mathematics,56
+K00045,S0009,Environment Studies,68
+K02482,S0497,English,66
+K01916,S0384,MATHEMATICS,38
+K02053,S0411,Statistics,37
+K01428,S0286,STATISTICS,37
+K00129,S0026,Computer Basics,36
+K01581,S0317,Mathematics,36
+K00239,S0048,Computer Basics,61
+K01390,S0278,Environment Studies,61
+K01097,S0220,English,82
+K00665,S0133,Environment Studies,85
+K00454,S0091, Computer Basics ,73
+K02324,S0465,Computer Basics,61
+K02428,S0486, Statistics ,96
+K00687,S0138,English,60
+K01020,S0204,Environment Studies,60
+K01003,S0201,Statistics,31
+K00520,S0104,ENVIRONMENT STUDIES,44
+K00178,S0036,Statistics,33
+K01860,S0372,Environment Studies,66
+K00204,S0041,Computer Basics,31
+K01874,S0375,Computer Basics,65
+K01366,S0274,Mathematics,55
+X11,S0002,English,-5
+K01130,S0226,Environment Studies,71
+K00290,S0058,Environment Studies,97
+K00048,S0010,Statistics,42
+K00160,S0032,Environment Studies,67
+K02344,S0469,Computer Basics,73
+K01502,S0301,English,91
+K01196,S0240, Mathematics ,77
+K01595,S0319,Environment Studies,49
+K00068,S0014,Statistics,56
+K02001,S0401,Mathematics,57
+K01720,S0344,Environment Studies,70
+K02019,S0404,Computer Basics,74
+K01998,S0400,STATISTICS,58
+K02462,S0493,English,98
+K02114,S0423,Computer Basics,84
+K00406,S0082,Mathematics,44
+K01304,S0261,COMPUTER BASICS,41
+K00286,S0058,Mathematics,64
+K01787,S0358,English,41
+K00946,S0190,Mathematics,37
+K02491,S0499,Mathematics,52
+K02230,S0446,Environment Studies,63
+K01184,S0237,Computer Basics,70
+X22,S0002,English,120
+K01154,S0231,Computer Basics,79
+K02073,S0415,Statistics,54
+K01834,S0367,Computer Basics,77
+K01992,S0399,English,59
+K00667,S0134,English,53
+K00252,S0051,English,50
+K02034,S0407,Computer Basics,75
+K02357,S0472,English,68
+K02165,S0433,ENVIRONMENT STUDIES,52
+K00604,S0121,COMPUTER BASICS,78
+K00986,S0198,Mathematics,79
+K02363,S0473,Statistics,65
+K00906,S0182,Mathematics,64
+K00526,S0106, Mathematics ,34
+K01194,S0239,Computer Basics,38
+K01796,S0360,Mathematics,48
+K00545,S0109,Environment Studies,73
+K00440,S0088,Environment Studies,77
+K02417,S0484,English,31
+K01864,S0373,COMPUTER BASICS,43
+K02262,S0453,ENGLISH,42
+K02365,S0473,Environment Studies,48
+K01843,S0369,Statistics,68
+K01225,S0245,ENVIRONMENT STUDIES,69
+K00673,S0135,Statistics,33
+K00762,S0153,English,74
+K00378,S0076,Statistics,30
+K02399,S0480,Computer Basics,56
+K01567,S0314,English,62
+K00744,S0149, Computer Basics ,62
+K01068,S0214,Statistics,70
+K01848,S0370,Statistics,37
+K00654,S0131,Computer Basics,46
+K02411,S0483, Mathematics ,53
+K01879,S0376,Computer Basics,78
+K00868,S0174,Statistics,61
+K02058,S0412, Statistics ,43
+K00848,S0170,Statistics,47
+K01092,S0219,English,69
+X3,S0002,English,AB
+K02473,S0495,Statistics,69
+K01444,S0289,Computer Basics,60
+K00139,S0028,Computer Basics,51
+K00326,S0066,Mathematics,34
+K00341,S0069,Mathematics,34
+K00554,S0111,Computer Basics,72
+K01040,S0208,Environment Studies,58
+K01183,S0237,Statistics,75
+K01920,S0384,Environment Studies,67
+K02401,S0481,Mathematics,64
+K02157,S0432,English,65
+K01716,S0344, Mathematics ,69
+K02442,S0489,English,44
+K01279,S0256,Computer Basics,86
+K01084,S0217,Computer Basics,56
+K02232,S0447, English ,61
+K01639,S0328,Computer Basics,50
+K02201,S0441, Mathematics ,62
+K00328,S0066,STATISTICS,53
+K01434,S0287,Computer Basics,74
+K00100,S0020,Environment Studies,68
+K00329,S0066,Computer Basics,45
+K01816,S0364, Mathematics ,43
+K01203,S0241,Statistics,59
+K00596,S0120,Mathematics,44
+K00591,S0119,Mathematics,46
+K01000,S0200,Environment Studies,39
+K00825,S0165,Environment Studies,73
+K01418,S0284,Statistics,50
+K02162,S0433,English,59
+K01164,S0233,Computer Basics,59
+K00809,S0162,COMPUTER BASICS,71
+K00728,S0146,Statistics,44
+K01285,S0257,Environment Studies,74
+K01531,S0307,Mathematics,70
+K02404,S0481,Computer Basics,66
+K01568,S0314, Statistics ,60
+K02183,S0437,Statistics,34
+K01078,S0216,STATISTICS,41
+K01194,S0239,Computer Basics,38
+K00183,S0037,Statistics,51
+K00375,S0075,Environment Studies,63
+K00856,S0172,Mathematics,63
+K02330,S0466,Environment Studies,73
+K01516,S0304,Mathematics,62
+K00579,S0116,COMPUTER BASICS,69
+K02010,S0402, Environment Studies ,75
+K01052,S0211,English,60
+K00790,S0158,Environment Studies,87
+K01670,S0334,Environment Studies,71
+K00942,S0189,English,56
+K00173,S0035,Statistics,45
+K01654,S0331,Computer Basics,72
+K00331,S0067,Mathematics,66
+K00952,S0191,English,98
+K00488,S0098,Statistics,79
+K00797,S0160,English,69
+K02099,S0420,Computer Basics,77
+K01370,S0274,Environment Studies,61
+K02369,S0474,Computer Basics,45
+K00594,S0119,COMPUTER BASICS,71
+K00470,S0094,Environment Studies,63
+X7,S0002,English,120
+K01551,S0311,Mathematics,55
+K02438,S0488,Statistics,69
+K01400,S0280,Environment Studies,72
+K00322,S0065,English,48
+K02086,S0418,Mathematics,85
+K01930,S0386,Environment Studies,33
+K01421,S0285,Mathematics,45
+K02106,S0422,Mathematics,37
+K00908,S0182,Statistics,91
+K01637,S0328,English,51
+K00783,S0157,Statistics,65
+K00165,S0033,Environment Studies,23
+K01485,S0297,Environment Studies,65
+K00251,S0051,Mathematics,36
+K01440,S0288,Environment Studies,56
+K01085,S0217,Environment Studies,62
+K00202,S0041,English,39
+K00778,S0156,STATISTICS,52
+K02276,S0456,MATHEMATICS,50
+K00780,S0156,Environment Studies,65
+K00400,S0080,Environment Studies,77
+K00802,S0161,English,64
+K02000,S0400,Environment Studies,70
+K00814,S0163, Computer Basics ,69
+K02191,S0439,Mathematics,52
+K00029,S0006,COMPUTER BASICS,83
+K00642,S0129,English,66
+K00753,S0151,Statistics,53
+K02124,S0425,Computer Basics,75
+K00927,S0186,English,54
+K01582,S0317,English,39
+K01061,S0213, Mathematics ,31
+K02367,S0474,English,53
+K00452,S0091,English,75
+K01782,S0357,English,72
+K02489,S0498,Computer Basics,76
+K00127,S0026,ENGLISH,56
+K02089,S0418,Computer Basics,63
+K01372,S0275,English,71
+K00933,S0187,Statistics,54
+K01719,S0344,Computer Basics,78
+K01024,S0205,Computer Basics,60
+K00706,S0142,Mathematics,70
+K01141,S0229,Mathematics,48
+K01129,S0226,Computer Basics,67
+K01282,S0257,English,75
+K00380,S0076,ENVIRONMENT STUDIES,41
+K00536,S0108,Mathematics,83
+K01575,S0315,Environment Studies,58
+K00352,S0071,English,55
+K00294,S0059,Computer Basics,43
+K02384,S0477,Computer Basics,51
+K02173,S0435,Statistics,37
+K01417,S0284,English,47
+K01169,S0234,Computer Basics,62
+K00885,S0177,Environment Studies,51
+K01116,S0224,Mathematics,70
+K01977,S0396,English,80
+K01023,S0205,Statistics,50
+K00024,S0005,Computer Basics,70
+K01897,S0380,English,70
+K02425,S0485,Environment Studies,66
+K00756,S0152,Mathematics,39
+K00091,S0019,Mathematics,48
+K00960,S0192,Environment Studies,60
+K01159,S0232, Computer Basics ,84
+K01018,S0204,Statistics,53
+K00524,S0105,Computer Basics,54
+K00001,S0001,Mathematics,60
+K02194,S0439,Computer Basics,52
+K00683,S0137,Statistics,49
+K02047,S0410,English,61
+K00382,S0077,English,66
+K02379,S0476,Computer Basics,53
+K01492,S0299,English,66
+K02374,S0475, Computer Basics ,36
+K01252,S0251,ENGLISH,69
+K00439,S0088,Computer Basics,71
+K00916,S0184,Mathematics,43
+K00705,S0141,Environment Studies,69
+K01929,S0386,Computer Basics,46
+K01688,S0338,STATISTICS,27
+K01737,S0348,English,66
+K00598,S0120,Statistics,48
+K01908,S0382, Statistics ,48
+K01422,S0285,English,56
+K01752,S0351,English,66
+K00224,S0045,Computer Basics,72
+K00134,S0027,Computer Basics,70
+K02373,S0475,Statistics,33
+K00214,S0043,Computer Basics,49
+K01941,S0389,Mathematics,68
+K00573,S0115,Statistics,45
+K02388,S0478,Statistics,53
+K01545,S0309,Environment Studies,30
+K00203,S0041,Statistics,45
+K00078,S0016,Statistics,49
+K01772,S0355,English,43
+K02481,S0497,Mathematics,67
+K01413,S0283,Statistics,85
+K01683,S0337,Statistics,45
+K00440,S0088,Environment Studies,77
+K01768,S0354,Statistics,55
+K00175,S0035,ENVIRONMENT STUDIES,62
+K02255,S0451,Environment Studies,76
+K01458,S0292, Statistics ,45
+K00343,S0069,Statistics,28
+K01033,S0207,Statistics,54
+K01577,S0316,English,79
+K01576,S0316,MATHEMATICS,77
+K00253,S0051,STATISTICS,47
+K00298,S0060,Statistics,53
+K00546,S0110,Mathematics,73
+K00544,S0109,Computer Basics,66
+K02290,S0458,Environment Studies,73
+K02469,S0494,Computer Basics,56
+K01347,S0270,English,73
+K00595,S0119,Environment Studies,67
+K00909,S0182, Computer Basics ,73
+K01932,S0387,English,62
+K00491,S0099,Mathematics,61
+K02121,S0425,MATHEMATICS,72
+K01633,S0327,Statistics,37
+K01956,S0392,Mathematics,62
+K02253,S0451, Statistics ,52
+K02251,S0451,Mathematics,66
+K02278,S0456,Statistics,60
+K00395,S0079,Environment Studies,84
+K01755,S0351,Environment Studies,66
+K00686,S0138,Mathematics,43
+K01321,S0265, Mathematics ,62
+K00789,S0158,Computer Basics,73
+K02338,S0468,Statistics,70
+K00255,S0051,Environment Studies,64
+K01878,S0376,Statistics,68
+K01747,S0350,English,59
+K01270,S0254,Environment Studies,73
+X16,S0002,English,120
+K02142,S0429,English,61
+K00409,S0082,Computer Basics,41
+K01905,S0381, Environment Studies ,74
+K00358,S0072,Statistics,84
+K01223,S0245,Statistics,72
+K00630,S0126,Environment Studies,63
+K00702,S0141,ENGLISH,55
+K00296,S0060,Mathematics,65
+K00710,S0142,Environment Studies,90
+K02307,S0462,English,82
+K00012,S0003,English,59
+K00641,S0129,Mathematics,77
+K02336,S0468,Mathematics,50
+K01334,S0267,Computer Basics,51
+K02200,S0440,Environment Studies,58
+K01448,S0290,Statistics,57
+K00282,S0057,English,98
+K01037,S0208,ENGLISH,75
+K00947,S0190,English,46
+K00517,S0104,English,57
+K00923,S0185,Statistics,52
+K00619,S0124, Computer Basics ,79
+K00149,S0030,Computer Basics,73
+K00398,S0080,Statistics,57
+K01839,S0368,Computer Basics,46
+K01736,S0348,Mathematics,39
+K01352,S0271,English,94
+K00720,S0144,Environment Studies,94
+K01511,S0303, Mathematics ,57
+K01602,S0321,English,43
+K01801,S0361,Mathematics,57
+K01965,S0393,Environment Studies,47
+K01547,S0310,English,72
+K02078,S0416,Statistics,46
+K01735,S0347,Environment Studies,52
+K01296,S0260,Mathematics,55
+K01749,S0350,Computer Basics,71
+K00656,S0132,Mathematics,57
+K00627,S0126,English,56
+K00556,S0112,Mathematics,54
+K02084,S0417,Computer Basics,62
+K01111,S0223,Mathematics,49
+K01189,S0238,Computer Basics,68
+K02156,S0432, Mathematics ,60
+K01121,S0225,Mathematics,49
+K01145,S0229,Environment Studies,71
+K00638,S0128,Statistics,43
+K00536,S0108,Mathematics,83
+K01837,S0368, English ,60
+K01218,S0244,Statistics,51
+K01827,S0366,English,86
+K00327,S0066,English,72
+K01368,S0274,Statistics,58
+K01133,S0227,Statistics,68
+K01180,S0236,Environment Studies,57
+K01708,S0342,Statistics,76
+K01555,S0311,Environment Studies,70
+K02356,S0472,Mathematics,69
+K00668,S0134,Statistics,48
+K00874,S0175,Computer Basics,64
+K00376,S0076,Mathematics,31
+K02226,S0446, Mathematics ,48
+K01647,S0330,English,61
+K01054,S0211,Computer Basics,58
+K00481,S0097,Mathematics,59
+K00987,S0198,English,77
+K00597,S0120, English ,33
+K01503,S0301,Statistics,99
+K01373,S0275,Statistics,41
+K02454,S0491,Computer Basics,68
+K00721,S0145,MATHEMATICS,62
+K01510,S0302,ENVIRONMENT STUDIES,65
+K02308,S0462,Statistics,69
+K00472,S0095,English,79
+K01387,S0278, English ,68
+K00017,S0004,English,79
+K01914,S0383,Computer Basics,25
+K01826,S0366,Mathematics,34
+K00076,S0016,Mathematics,42
+K00135,S0027,Environment Studies,80
+K00002,S0001,English,72
+K00763,S0153,Statistics,62
+K00438,S0088,Statistics,39
+K02398,S0480,Statistics,36
+K02427,S0486,English,80
+K00320,S0064, Environment Studies ,48
+K01711,S0343,Mathematics,46
+K02109,S0422,Computer Basics,24
+K00932,S0187,English,58
+K02062,S0413,English,65
+K00519,S0104,Computer Basics,68
+K00690,S0138,Environment Studies,37
+K02496,S0500,Mathematics,76
+K00700,S0140,Environment Studies,74
+K01346,S0270,Mathematics,71
+K00568,S0114,Statistics,57
+K00209,S0042,Computer Basics,55
+K01276,S0256,Mathematics,61
+K00379,S0076,Computer Basics,45
+K01192,S0239,English,52
+K01559,S0312,Computer Basics,41
+K01087,S0218,English,64
+K01892,S0379,ENGLISH,47
+K00983,S0197,Statistics,37
+K01114,S0223,Computer Basics,81
+K01937,S0388,English,30
+K01917,S0384,English,44
+K01181,S0237,MATHEMATICS,78
+K01466,S0294, Mathematics ,67
+K01619,S0324,Computer Basics,69
+K01875,S0375,Environment Studies,59
+K00415,S0083,Environment Studies,52
+K02021,S0405,Mathematics,53
+K01699,S0340,Computer Basics,57
+K02272,S0455,English,55
+K01577,S0316,English,79
+K01536,S0308,Mathematics,57
+K00749,S0150,Computer Basics,65
+K01008,S0202,Statistics,62
+K00648,S0130,Statistics,53
+K00707,S0142,English,79
+K01788,S0358,Statistics,32
+K00522,S0105,English,69
+K00718,S0144,Statistics,58
+K01715,S0343,Environment Studies,72
+K01155,S0231, Environment Studies ,79
+X10,S0002,English,120
+K02471,S0495,Mathematics,73
+K01842,S0369,English,65
+K00871,S0175,Mathematics,40
+K01498,S0300,Statistics,46
+K01138,S0228,Statistics,66
+K00866,S0174,Mathematics,71
+K00768,S0154,Statistics,39
+K00190,S0038,Environment Studies,39
+K00635,S0127,ENVIRONMENT STUDIES,44
+K01205,S0241,Environment Studies,83
+K00180,S0036,Environment Studies,38
+K00150,S0030,Environment Studies,78
+K01122,S0225,English,70
+K01779,S0356,Computer Basics,71
+K02126,S0426, Mathematics ,42
+K02376,S0476,Mathematics,49
+K02364,S0473,Computer Basics,66
+K01729,S0346,Computer Basics,60
+K00864,S0173,COMPUTER BASICS,67
+K02375,S0475,Environment Studies,42
+X17,S0002,English,-5
+K01617,S0324,English,79
+K00346,S0070,Mathematics,68
+K02403,S0481, Statistics ,48
+K01275,S0255,Environment Studies,72
+K01320,S0264,Environment Studies,83
+K01661,S0333,Mathematics,58
+K00051,S0011,Mathematics,76
+K02013,S0403,Statistics,18
+K01836,S0368,Mathematics,32
+K00969,S0194,Computer Basics,66
+K00263,S0053, Statistics ,67
+K00121,S0025, Mathematics ,67
+K00988,S0198,Statistics,74
+K01317,S0264,English,78
+K01844,S0369,COMPUTER BASICS,64
+K00220,S0044,Environment Studies,68
+K00268,S0054,Statistics,32
+K01393,S0279,STATISTICS,72
+K01217,S0244,English,73
+K00844,S0169,Computer Basics,78
+K00291,S0059,Mathematics,45
+K00693,S0139,Statistics,49
+K00698,S0140,Statistics,88
+K01286,S0258,Mathematics,47
+K00479,S0096,Computer Basics,69
+K01414,S0283,Computer Basics,90
+K00717,S0144,English,79
+K02277,S0456,English,47
+K01571,S0315,Mathematics,52
+K00075,S0015,Environment Studies,50
+K01211,S0243,Mathematics,31
+K00575,S0115,Environment Studies,42
+K02319,S0464,Computer Basics,45
+K01457,S0292,English,50
+K01539,S0308,COMPUTER BASICS,84
+K01804,S0361,Computer Basics,96
+K01621,S0325,Mathematics,46
+K00774,S0155,Computer Basics,64
+K02486,S0498,MATHEMATICS,64
+K01036,S0208,Mathematics,52
+K01790,S0358,Environment Studies,53
+K00318,S0064,Statistics,56
+K00964,S0193,Computer Basics,67
+K00655,S0131,Environment Studies,44
+K01021,S0205,Mathematics,57
+K01250,S0250,Environment Studies,43
+K02216,S0444,Mathematics,37
+K01896,S0380,Mathematics,52
+K01693,S0339,Statistics,53
+K01234,S0247,Computer Basics,70
+K01939,S0388,Computer Basics,45
+K01866,S0374,Mathematics,54
+K00956,S0192,Mathematics,57
+K02382,S0477,English,61
+K02423,S0485,Statistics,79
+K01204,S0241,Computer Basics,71
+K00902,S0181,English,56
+K01671,S0335,Mathematics,47
+K00514,S0103,Computer Basics,65
+K01337,S0268,English,47
+K00441,S0089,Mathematics,66
+K00622,S0125,English,68
+K01185,S0237,Environment Studies,73
+K00984,S0197,Computer Basics,50
+K02025,S0405,Environment Studies,57
+K01401,S0281,Mathematics,55
+K00206,S0042,Mathematics,52
+K02168,S0434,Statistics,61
+K01313,S0263,Statistics,91
+K00057,S0012,English,58
+K01709,S0342,Computer Basics,88
+K01409,S0282,Computer Basics,72
+K00501,S0101,Mathematics,44
+K01160,S0232,Environment Studies,69
+K02016,S0404,Mathematics,72
+K01256,S0252,Mathematics,30
+K00532,S0107,English,51
+K00426,S0086,Mathematics,49
+K01675,S0335,Environment Studies,67
+K00742,S0149, English ,49
+K02120,S0424,Environment Studies,61
+K02288,S0458,Statistics,55
+K01335,S0267,Environment Studies,60
+K00590,S0118,Environment Studies,69
+K00238,S0048,Statistics,40
+K01261,S0253,Mathematics,51
+K01451,S0291,Mathematics,56
+K01165,S0233,Environment Studies,93
+K01174,S0235,Computer Basics,49
+K01606,S0322,Mathematics,51
+K00606,S0122, Mathematics ,46
+K02474,S0495,Computer Basics,83
+K00176,S0036,Mathematics,35
+K01738,S0348,Statistics,84
+K01035,S0207,Environment Studies,64
+K01214,S0243,Computer Basics,45
+K01784,S0357,Computer Basics,60
+K01481,S0297,Mathematics,45
+K01971,S0395,Mathematics,67
+K01435,S0287, Environment Studies ,59
+K01979,S0396,COMPUTER BASICS,63
+K01391,S0279,Mathematics,58
+K01342,S0269,English,45
+K01518,S0304,Statistics,66
+K02239,S0448, Computer Basics ,76
+K01696,S0340,Mathematics,70
+K02122,S0425,English,94
+K00153,S0031,Statistics,69
+K01583,S0317,Statistics,22
+K01495,S0299,Environment Studies,56
+K00212,S0043, English ,74
+K02069,S0414,Computer Basics,61
+K02096,S0420,Mathematics,57
+K00860,S0172,Environment Studies,82
+K02371,S0475,Mathematics,9
+K00349,S0070,Computer Basics,48
+K01777,S0356,English,56
+K02187,S0438,English,49
+K02435,S0487,Environment Studies,68
+K00884,S0177,Computer Basics,45
+K02441,S0489,Mathematics,32
+K02480,S0496,Environment Studies,69
+K02429,S0486,Computer Basics,94
+K00265,S0053,ENVIRONMENT STUDIES,81
+K00292,S0059,English,45
+K00254,S0051,Computer Basics,56
+K01909,S0382,Computer Basics,45
+K01624,S0325,Computer Basics,53
+K02217,S0444,English,46
+K01179,S0236,Computer Basics,48
+K02467,S0494,English,62
+K00023,S0005,Statistics,41
+K02023,S0405,Statistics,44
+K02235,S0447,Environment Studies,52
+K00701,S0141,Mathematics,45
+K00882,S0177,English,41
+K00339,S0068,Computer Basics,51
+K02155,S0431,Environment Studies,55
+K01431,S0287,Mathematics,41
+K01963,S0393, Statistics ,55
+K01283,S0257,Statistics,66
+K00228,S0046,STATISTICS,49
+K00469,S0094,Computer Basics,85
+K01488,S0298,Statistics,44
+K00108,S0022,STATISTICS,29
+K01389,S0278,Computer Basics,57
+K01405,S0281,Environment Studies,65
+K01452,S0291,English,50
+K02377,S0476,English,51
+K00443,S0089, Statistics ,61
+K01681,S0337,Mathematics,74
+K01190,S0238,Environment Studies,49
+K00858,S0172, Statistics ,77
+K00593,S0119,Statistics,53
+K01635,S0327,Environment Studies,65
+X13,S0002,English,120
+K01549,S0310,Computer Basics,67
+K00031,S0007, Mathematics ,50
+K00011,S0003,Mathematics,55
+K01629,S0326,Computer Basics,90
+K00439,S0088,Computer Basics,71
+K01367,S0274,English,77
+K00972,S0195,English,57
+K00711,S0143,Mathematics,54
+K02015,S0403,ENVIRONMENT STUDIES,36
+K01483,S0297,Statistics,49
+K02055,S0411,Environment Studies,34
+K00670,S0134,Environment Studies,70
+K00867,S0174,English,76
+K01193,S0239,Statistics,44
+K00846,S0170,Mathematics,37
+K00126,S0026,Mathematics,44
+K00258,S0052,Statistics,61
+K02286,S0458,Mathematics,50
+K02007,S0402,English,71
+K01968,S0394,Statistics,50
+K01927,S0386,English,56
+K01338,S0268,Statistics,27
+K02052,S0411,English,52
+K01161,S0233,Mathematics,57
+K01029,S0206,Computer Basics,53
+K01060,S0212,Environment Studies,90
+K00199,S0040,Computer Basics,63
+K00629,S0126,COMPUTER BASICS,48
+K00410,S0082,Environment Studies,80
+K02352,S0471,English,74
+K01741,S0349,Mathematics,63
+K02416,S0484,Mathematics,58
+K01199,S0240,Computer Basics,87
+K00283,S0057,Statistics,82
+K02188,S0438,Statistics,57
+K00840,S0168, Environment Studies ,34
+K01494,S0299,Computer Basics,40
+K01227,S0246,English,55
+K00640,S0128,Environment Studies,69
+K01620,S0324, Environment Studies ,82
+K00632,S0127,English,52
+K01202,S0241,ENGLISH,59
+K01300,S0260,Environment Studies,69
+K02372,S0475,English,41
+K00413,S0083,Statistics,57
+K00014,S0003,Computer Basics,73
+K00484,S0097,Computer Basics,73
+K01282,S0257,English,75
+K01059,S0212, Computer Basics ,58
+K01996,S0400,Mathematics,45
+K00476,S0096,Mathematics,47
+K02243,S0449,Statistics,62
+K01563,S0313,Statistics,64
+K01640,S0328,Environment Studies,66
+K00657,S0132,English,62
+K01142,S0229,English,54
+K00537,S0108,English,83
+K00968,S0194,Statistics,52
+K02219,S0444,Computer Basics,52
+K02470,S0494,Environment Studies,74
+K01666,S0334,MATHEMATICS,38
+K00603,S0121,STATISTICS,49
+K01648,S0330, Statistics ,39
+K01663,S0333,Statistics,63
+K02345,S0469,Environment Studies,58
+K00164,S0033,Computer Basics,21
+K01136,S0228, Mathematics ,52
+K01369,S0274,Computer Basics,71
+K01594,S0319,Computer Basics,62
+K01459,S0292,Computer Basics,46
+K00483,S0097,Statistics,67
+K01245,S0249,Environment Studies,61
+K02094,S0419,Computer Basics,58
+K00131,S0027, Mathematics ,69
+K00608,S0122,Statistics,61
+K01064,S0213,Computer Basics,32
+K00234,S0047,Computer Basics,30
+K01363,S0273, Statistics ,53
+K00694,S0139,Computer Basics,36
+K02229,S0446,Computer Basics,57
+K02492,S0499,English,93
+K01540,S0308,Environment Studies,67
+K01579,S0316, Computer Basics ,80
+K01472,S0295,ENGLISH,71
+K02335,S0467,Environment Studies,54
+K02105,S0421,ENVIRONMENT STUDIES,53
+K01601,S0321,Mathematics,50
+K01534,S0307,Computer Basics,74
+K01907,S0382,English,53
+K00812,S0163,English,68
+K01371,S0275,Mathematics,46
+K00154,S0031,Computer Basics,69
+K01329,S0266,Computer Basics,66
+K00043,S0009,Statistics,44
+K01241,S0249,Mathematics,39
+K01419,S0284,Computer Basics,25
+K00879,S0176,Computer Basics,52
+K01950,S0390,Environment Studies,47
+K02195,S0439,Environment Studies,65
+K01484,S0297,COMPUTER BASICS,59
+K00360,S0072,ENVIRONMENT STUDIES,89
+K00056,S0012,Mathematics,49
+K00880,S0176,Environment Studies,84
+K01319,S0264,Computer Basics,65
+K00027,S0006,English,81
+K00681,S0137,Mathematics,51
+K01239,S0248,Computer Basics,52
+K01514,S0303,Computer Basics,86
+K00136,S0028,Mathematics,36
+K01535,S0307,Environment Studies,71
+K01378,S0276,Statistics,67
+K02380,S0476,Environment Studies,70
+K01001,S0201,Mathematics,32
+K01863,S0373,Statistics,46
+K01065,S0213,Environment Studies,30
+K00397,S0080, English ,78
+K00822,S0165,English,66
+K00054,S0011,COMPUTER BASICS,77
+K00179,S0036,Computer Basics,41
+K00508,S0102,STATISTICS,69
+K00301,S0061,Mathematics,53
+K01553,S0311,Statistics,56
+K01664,S0333, Computer Basics ,53
+K02340,S0468,Environment Studies,79
+K01002,S0201,ENGLISH,55
+K00079,S0016,Computer Basics,34
+K00996,S0200, Mathematics ,49
+K00727,S0146,ENGLISH,67
+K00229,S0046,Computer Basics,75
+K00819,S0164,Computer Basics,54
+K01398,S0280,Statistics,55
+K00989,S0198,Computer Basics,75
+K00030,S0006, Environment Studies ,71
+K01658,S0332,Statistics,59
+K00562,S0113,English,52
+K00226,S0046,Mathematics,42
+K00006,S0002,MATHEMATICS,60
+K01228,S0246,Statistics,29
+K00445,S0089,ENVIRONMENT STUDIES,68
+K00033,S0007,Statistics,58
+K00966,S0194,Mathematics,69
+K01682,S0337,English,74
+K00894,S0179,COMPUTER BASICS,46
+K00669,S0134,Computer Basics,66
+K01359,S0272,Computer Basics,36
+K01407,S0282,ENGLISH,65
+K02192,S0439,English,72
+K01397,S0280,English,64
+K00152,S0031,English,68
+K02285,S0457,ENVIRONMENT STUDIES,64
+K00223,S0045,Statistics,67
+K02137,S0428,English,75
+K00703,S0141,Statistics,50
+K01667,S0334,English,27
+K01445,S0289,Environment Studies,55
+K00855,S0171,Environment Studies,76
+K01833,S0367,STATISTICS,66
+K01587,S0318,English,53
+K01526,S0306,Mathematics,51
+K00114,S0023,Computer Basics,86
+K02097,S0420,English,63
+K01101,S0221, Mathematics ,42
+K00207,S0042,English,73
+K02177,S0436,English,56
+K01148,S0230,Statistics,43
+K01822,S0365,English,72
+K01411,S0283,Mathematics,88
+K00890,S0178, Environment Studies ,50
+X4,S0002,English,120
+K00900,S0180,Environment Studies,68
+K00833,S0167, Statistics ,78
+K01246,S0250,Mathematics,31
+K02450,S0490,Environment Studies,92
+K01242,S0249,English,43
+K01983,S0397, Statistics ,56
+K00870,S0174,Environment Studies,87
+K01660,S0332,Environment Studies,70
+K00674,S0135,Computer Basics,30
+K01375,S0275,Environment Studies,63
+K01677,S0336,English,71
+K02228,S0446,Statistics,38
+K00140,S0028,Environment Studies,54
+K00490,S0098,ENVIRONMENT STUDIES,78
+K00914,S0183,Computer Basics,54
+K01616,S0324,Mathematics,50
+K01672,S0335,English,77
+K01899,S0380,Computer Basics,43
+K02197,S0440,English,63
+K00813,S0163,Statistics,61
+K00215,S0043,Environment Studies,75
+K01944,S0389,Computer Basics,78
+K00315,S0063,Environment Studies,50
+K00417,S0084,English,48
+K01030,S0206,Environment Studies,65
+K02087,S0418,English,76
+K02102,S0421,English,50
+K00137,S0028,English,36
+K00747,S0150,English,85
+K01475,S0295,Environment Studies,87
+K01123,S0225,Statistics,57
+K00794,S0159, Computer Basics ,64
+K00036,S0008,Mathematics,46
+K00026,S0006,Mathematics,65
+K00658,S0132,Statistics,57
+K01403,S0281,Statistics,50
+K00450,S0090,Environment Studies,72
+K01402,S0281,ENGLISH,54
+K01259,S0252,Computer Basics,34
+K00752,S0151,English,46
+K01271,S0255,Mathematics,68
+K01562,S0313, English ,86
+K01450,S0290, Environment Studies ,55
+K01053,S0211,Statistics,51
+K00245,S0049,Environment Studies,56
+K02152,S0431,English,66
+K00277,S0056, English ,49
+K02159,S0432,Computer Basics,68
+K00589,S0118,Computer Basics,68
+K00971,S0195,Mathematics,54
+K01948,S0390,Statistics,58
+K02205,S0441,Environment Studies,66
+K02247,S0450,English,61
+K01760,S0352, Environment Studies ,87
+K02182,S0437,English,51
+K01324,S0265,Computer Basics,87
+K00168,S0034,Statistics,40
+K00928,S0186,Statistics,45
+K00025,S0005,ENVIRONMENT STUDIES,58
+K00807,S0162,ENGLISH,61
+K00444,S0089,Computer Basics,66
+K01780,S0356,Environment Studies,68
+K00151,S0031, Mathematics ,59
+K02395,S0479,Environment Studies,76
+K02143,S0429,Statistics,67
+K00755,S0151,Environment Studies,60
+K01048,S0210,Statistics,17
+K00781,S0157,MATHEMATICS,51
+K00901,S0181,Mathematics,67
+K00865,S0173,Environment Studies,67
+K01953,S0391,Statistics,65
+K01198,S0240,Statistics,76
+K00101,S0021,Mathematics,54
+K01050,S0210,Environment Studies,41
+K01628,S0326,Statistics,81
+K01272,S0255,English,66
+K01759,S0352,Computer Basics,70
+K02297,S0460,English,71
+K01379,S0276,Computer Basics,87
+K00767,S0154,English,49
+K00751,S0151,Mathematics,57
+K00963,S0193,STATISTICS,58
+K02327,S0466,English,47
+K00169,S0034,Computer Basics,41
+K00074,S0015,Computer Basics,59
+X5,S0002,English,-5
+K01884,S0377,Computer Basics,60
+K02167,S0434, English ,68
+K01139,S0228,Computer Basics,55
+K00993,S0199,STATISTICS,58
+K02054,S0411,Computer Basics,63
+K01500,S0300,ENVIRONMENT STUDIES,55
+K01906,S0382, Mathematics ,39
+K01094,S0219,Computer Basics,65
+K01385,S0277,Environment Studies,80
+K01739,S0348,Computer Basics,67
+K01266,S0254,Mathematics,59
+K01504,S0301,COMPUTER BASICS,88
+K01632,S0327, English ,46
+K02103,S0421,Statistics,53
+K00267,S0054, English ,42
+K01034,S0207,Computer Basics,69
+K01830,S0366,Environment Studies,61
+K01845,S0369,Environment Studies,89
+K02108,S0422,Statistics,37
+X14,S0002,English,-5
+K02215,S0443,Environment Studies,77
+K00145,S0029,Environment Studies,31
+K00332,S0067,English,66
+K01974,S0395,Computer Basics,58
+K00248,S0050,Statistics,86
+K00374,S0075,Computer Basics,64
+K00381,S0077,Mathematics,29
+K00321,S0065,Mathematics,42
+K02240,S0448,ENVIRONMENT STUDIES,70
+K00637,S0128,English,44
+K01588,S0318,Statistics,65
+K01332,S0267,English,49
+K02440,S0488,Environment Studies,66
+K01215,S0243,Environment Studies,48
+K00431,S0087,Mathematics,58
+K01011,S0203,Mathematics,69
+K00192,S0039,English,48
+K02274,S0455,Computer Basics,48
+K01176,S0236, Mathematics ,45
+K00436,S0088,Mathematics,65
+K02346,S0470,Mathematics,36
+K01691,S0339,MATHEMATICS,58
+K01943,S0389,Statistics,58
+K01281,S0257,Mathematics,49
+K01900,S0380,Environment Studies,64
+K01187,S0238,English,52
+K01017,S0204,ENGLISH,68
+K02233,S0447,Statistics,56
+K00688,S0138,Statistics,55
+K01566,S0314,MATHEMATICS,52
+K00639,S0128,Computer Basics,58
+K00570,S0114,Environment Studies,56
+K00934,S0187,COMPUTER BASICS,77
+K01408,S0282,Statistics,54
+K01170,S0234,Environment Studies,76
+K01361,S0273,Mathematics,56
+K00534,S0107,Computer Basics,50
+K01823,S0365,Statistics,63
+K00197,S0040,English,71
+K01803,S0361,Statistics,68
+K00496,S0100,Mathematics,78
+K00937,S0188,English,48
+K00980,S0196,Environment Studies,76
+K02076,S0416,Mathematics,52
+K01302,S0261,English,43
+K01814,S0363,Computer Basics,38
+K01656,S0332,Mathematics,46
+K00396,S0080,Mathematics,49
+K01706,S0342,Mathematics,66
+K00148,S0030,Statistics,60
+K00798,S0160,Statistics,54
+K01751,S0351,Mathematics,45
+K00624,S0125,Computer Basics,69
+K02287,S0458,English,88
+K02029,S0406,Computer Basics,40
+K01010,S0202,Environment Studies,85
+K01519,S0304,Computer Basics,67
+K00911,S0183,MATHEMATICS,42
+K01623,S0325,Statistics,46
+K00896,S0180,Mathematics,51
+K01474,S0295,Computer Basics,44
+K02422,S0485,English,87
+K01362,S0273, English ,75
+K00107,S0022,English,33
+K00351,S0071,Mathematics,56
+K01548,S0310,Statistics,31
+K00651,S0131,MATHEMATICS,31
+K00390,S0078,Environment Studies,57
+K01473,S0295,Statistics,41
+K01118,S0224, Statistics ,59
+K00555,S0111,Environment Studies,75
+K00300,S0060,Environment Studies,67
+K00171,S0035,MATHEMATICS,60
+K01277,S0256,English,74
+K00416,S0084,Mathematics,36
+K00765,S0153,Environment Studies,73
+K00429,S0086,Computer Basics,57
+K00187,S0038,English,61
+K01840,S0368,Environment Studies,45
+K01915,S0383,Environment Studies,31
+K02318,S0464,Statistics,52
+K01890,S0378,Environment Studies,66
+K00631,S0127,Mathematics,28
+K00951,S0191,Mathematics,61
+K00163,S0033,Statistics,0
+K00414,S0083,Computer Basics,56
+K01074,S0215,Computer Basics,83
+K02144,S0429,Computer Basics,68
+K02147,S0430, English ,63
+K02018,S0404,STATISTICS,64
+K01031,S0207,Mathematics,42
+K00877,S0176,English,65
+K00818,S0164,Statistics,45
+K00823,S0165,Statistics,68
+K02256,S0452,Mathematics,56
+K00873,S0175,Statistics,36
+K00246,S0050,Mathematics,74
+K00230,S0046,Environment Studies,55
+K00907,S0182,English,76
+K02057,S0412,ENGLISH,14
+K00897,S0180,English,66
+K02236,S0448,Mathematics,72
+K02475,S0495,Environment Studies,78
+K01754,S0351,Computer Basics,71
+K02369,S0474,Computer Basics,45
+K02154,S0431,Computer Basics,54
+K00792,S0159,English,81
+K02238,S0448,Statistics,77
+K01911,S0383,Mathematics,16
+K01328,S0266,Statistics,65
+K02309,S0462,Computer Basics,72
+K02193,S0439,Statistics,50
+K01652,S0331,English,71
+K00699,S0140,Computer Basics,59
+K00891,S0179,Mathematics,43
+K01718,S0344,Statistics,59
+K00895,S0179,Environment Studies,45
+K01152,S0231, English ,79
+K01447,S0290,ENGLISH,57
+K00058,S0012,Statistics,61
+K01980,S0396,ENVIRONMENT STUDIES,64
+K01923,S0385,STATISTICS,42
+K01058,S0212, Statistics ,55
+K02331,S0467,Mathematics,37
+K02292,S0459,English,72
+K00093,S0019,Statistics,61
+K01235,S0247, Environment Studies ,52
+K01014,S0203,COMPUTER BASICS,59
+K01701,S0341,Mathematics,54
+K00948,S0190,Statistics,51
+K01794,S0359,Computer Basics,79
+K01110,S0222,Environment Studies,72
+K00191,S0039,Mathematics,44
+K02088,S0418,Statistics,79
+K01532,S0307,English,67
+K01997,S0400,English,63
+K01955,S0391,Environment Studies,100
+K00724,S0145,Computer Basics,55
+K02112,S0423,English,65
+K02282,S0457,English,53
+K00677,S0136,English,62
+K00106,S0022,Mathematics,34
+K02298,S0460,Statistics,43
+K01964,S0393,Computer Basics,48
+K00903,S0181,Statistics,52
+K02302,S0461,English,72
+K01433,S0287,Statistics,63
+K00775,S0155,ENVIRONMENT STUDIES,58
+K01233,S0247,Statistics,42
+K00859,S0172,Computer Basics,57
+K01429,S0286,Computer Basics,50
+K02030,S0406,Environment Studies,35
+K02128,S0426,Statistics,24
+K00990,S0198,Environment Studies,85
+K00498,S0100,Statistics,72
+K01550,S0310,Environment Studies,70
+K01608,S0322, Statistics ,60
+K02136,S0428,MATHEMATICS,43
+K01990,S0398,Environment Studies,39
+K00065,S0013,Environment Studies,47
+K01815,S0363,Environment Studies,44
+K00275,S0055,Environment Studies,55
+K00726,S0146,Mathematics,55
+K01680,S0336,Environment Studies,67
+K01150,S0230,Environment Studies,60
+K02202,S0441,English,62
+K01364,S0273,Computer Basics,70
+K00411,S0083,Mathematics,44
+K00831,S0167,Mathematics,48
+K00913,S0183,Statistics,48
+K02093,S0419,Statistics,65
+K00391,S0079,Mathematics,59
+K02269,S0454,Computer Basics,70
+K02189,S0438, Computer Basics ,69
+K01374,S0275,Computer Basics,69
+K02406,S0482,Mathematics,50
+K00723,S0145, Statistics ,60
+K00262,S0053,English,65
+K00899,S0180,Computer Basics,63
+K02244,S0449,Computer Basics,59
+K02164,S0433,Computer Basics,55
+K00719,S0144,Computer Basics,84
+K02068,S0414,Statistics,60
+K02407,S0482,English,50
+K02468,S0494,Statistics,60
+K00936,S0188,Mathematics,47
+K00421,S0085,Mathematics,63
+K02198,S0440,Statistics,38
+K00010,S0002,Environment Studies,67
+K01938,S0388,Statistics,44
+K01120,S0224,ENVIRONMENT STUDIES,54
+K00643,S0129,Statistics,58
+K00535,S0107,Environment Studies,56
+K00549,S0110,Computer Basics,73
+K01585,S0317,Environment Studies,67
+K00299,S0060,Computer Basics,72
+K02171,S0435,Mathematics,41
+K01386,S0278,Mathematics,58
+K02458,S0492,Statistics,51
+K01676,S0336,Mathematics,54
+K01392,S0279,English,70
+K00089,S0018,Computer Basics,69
+K01644,S0329,Computer Basics,57
+K00098,S0020, Statistics ,58
+K02100,S0420,Environment Studies,77
+K02397,S0480,English,38
+K00510,S0102,Environment Studies,73
+K02260,S0452,Environment Studies,53
+K00704,S0141,Computer Basics,54
+K01970,S0394,Environment Studies,54
+K01046,S0210,Mathematics,37
+K01507,S0302,English,60
+K00940,S0188,Environment Studies,81
+K01430,S0286,Environment Studies,57
+K01809,S0362,Computer Basics,48
+K01912,S0383,English,49
+K00108,S0022,STATISTICS,29
+K00608,S0122,Statistics,61
+K01071,S0215,MATHEMATICS,63
+K02413,S0483, Statistics ,46
+K00297,S0060,ENGLISH,50
+K00050,S0010,Environment Studies,54
+K01512,S0303,ENGLISH,56
+K00225,S0045, Environment Studies ,75
+K01775,S0355,Environment Studies,54
+K01244,S0249,Computer Basics,50
+K01922,S0385,ENGLISH,50
+K00851,S0171,Mathematics,58
+K01786,S0358,Mathematics,50
+K01226,S0246,Mathematics,39
+K00563,S0113, Statistics ,36
+K00605,S0121,Environment Studies,71
+K00443,S0089, Statistics ,61
+K02473,S0495,Statistics,69
+K01599,S0320,Computer Basics,55
+K01025,S0205,Environment Studies,71
+K00188,S0038,Statistics,45
+K00407,S0082, English ,47
+K01173,S0235,Statistics,44
+K02288,S0458,Statistics,55
+K00462,S0093,English,61
+K00671,S0135,Mathematics,35
+K01958,S0392,STATISTICS,54
+K00715,S0143, Environment Studies ,60
+K01351,S0271,Mathematics,73
+K00425,S0085,Environment Studies,64
+K02092,S0419,English,65
+K00636,S0128,Mathematics,45
+K00529,S0106,Computer Basics,60
+K02267,S0454,ENGLISH,81
+K01766,S0354,Mathematics,63
+X21,S0002,English,AB
+K00680,S0136,ENVIRONMENT STUDIES,48
+K01499,S0300, Computer Basics ,68
+K00610,S0122,Environment Studies,66
+K00486,S0098,Mathematics,59
+K01479,S0296,Computer Basics,74
+K01086,S0218,Mathematics,42
+K02130,S0426,Environment Studies,59
+K01705,S0341,Environment Studies,59
+K00325,S0065,ENVIRONMENT STUDIES,67
+K00020,S0004,Environment Studies,74
+K01277,S0256,English,74
+K00839,S0168,Computer Basics,63
+K02022,S0405,English,53
+K01674,S0335,Computer Basics,58
+K01341,S0269,Mathematics,24
+K02083,S0417,Statistics,61
+K01791,S0359,Mathematics,75
+K01613,S0323,STATISTICS,25
+K01523,S0305,Statistics,34
+K00801,S0161,Mathematics,42
+K01580,S0316, Environment Studies ,74
+K00097,S0020,English,70
+K02495,S0499,Environment Studies,76
+K00475,S0095,Environment Studies,84
+K01789,S0358,Computer Basics,49
+K00367,S0074,English,72
+K01898,S0380,Statistics,63
+K01722,S0345,English,78
+K01910,S0382,Environment Studies,47
+K00761,S0153,Mathematics,63
+K00919,S0184,Computer Basics,54
+K01426,S0286,MATHEMATICS,42
+K00393,S0079,Statistics,75
+K01770,S0354,Environment Studies,83
+K00507,S0102,English,84
+K00435,S0087,Environment Studies,62
+K02048,S0410,Statistics,55
+K01832,S0367,English,79
+K01586,S0318,Mathematics,52
+K00133,S0027,Statistics,59
+K01589,S0318,Computer Basics,62
+K02499,S0500, Computer Basics ,61
+K00032,S0007,English,74
+K02170,S0434,Environment Studies,72
+K01376,S0276, Mathematics ,39
+K01327,S0266,English,48
+K01113,S0223,Statistics,67
+K01350,S0270,Environment Studies,76
+K00256,S0052,Mathematics,58
+K00893,S0179,Statistics,47
+K02408,S0482,Statistics,36
+K00052,S0011,English,80
+K00876,S0176,Mathematics,52
+K00939,S0188,Computer Basics,68
+K01127,S0226,English,69
+K01220,S0244,Environment Studies,72
+K00125,S0025,Environment Studies,88
+K02453,S0491, Statistics ,58
+K01072,S0215,English,70
+K00434,S0087,Computer Basics,75
+K00675,S0135,Environment Studies,70
+K02409,S0482,Computer Basics,33
+K01100,S0220,Environment Studies,90
+K02263,S0453,Statistics,48
+K02348,S0470,Statistics,55
+K01609,S0322,Computer Basics,58
+X1,S0002,English,120

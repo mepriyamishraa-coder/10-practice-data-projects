@@ -1,0 +1,501 @@
+student_id,department,year,hosteller,average_marks,failed_subjects,attendance_pct,result,risk_level,department_rank
+S0001,Computer Science,3,Yes,65.2,0,98.1,Pass,Low,35
+S0002,Commerce,2,Yes,71.2,0,79.6,Pass,Low,26
+S0003,Computer Science,3,No,60.2,0,68.9,Pass,Medium,51
+S0004,Mechanical,2,No,67.4,0,88.3,Pass,Low,18
+S0005,Commerce,1,Yes,51.4,1,72.4,Fail,High,87
+S0006,Mechanical,2,No,68.8,0,81.4,Pass,Low,16
+S0007,Commerce,1,Yes,58.0,0,84.2,Pass,Low,66
+S0008,Arts,2,No,58.8,0,94.6,Pass,Low,36
+S0009,Computer Science,1,No,65.2,0,94.5,Pass,Low,35
+S0010,Commerce,3,No,41.0,2,60.9,Fail,High,109
+S0011,Mechanical,1,No,73.6,0,97.3,Pass,Low,7
+S0012,Commerce,2,Yes,58.4,0,88.3,Pass,Low,64
+S0013,Mechanical,1,No,28.8,4,64.9,Fail,High,72
+S0014,Arts,3,No,67.0,0,91.7,Pass,Low,18
+S0015,Commerce,3,No,50.2,0,71.8,Pass,Medium,92
+S0016,Mechanical,2,No,42.6,2,75.9,Fail,Medium,68
+S0017,Commerce,3,Yes,75.6,0,88.3,Pass,Low,14
+S0018,Mechanical,1,Yes,69.2,0,80.4,Pass,Low,15
+S0019,Commerce,2,No,58.4,0,83.8,Pass,Low,64
+S0020,Commerce,3,Yes,61.8,0,78.9,Pass,Low,52
+S0021,Arts,2,Yes,65.8,0,87.4,Pass,Low,20
+S0022,Mechanical,3,No,38.4,4,57.3,Fail,High,69
+S0023,Mechanical,3,Yes,83.0,0,98.1,Pass,Low,2
+S0024,Commerce,3,No,60.8,0,83.8,Pass,Low,55
+S0025,Computer Science,1,Yes,80.4,0,99.1,Pass,Low,4
+S0026,Commerce,1,Yes,47.6,1,79.3,Fail,Medium,98
+S0027,Computer Science,3,No,69.2,0,85.6,Pass,Low,23
+S0028,Mechanical,2,Yes,44.0,2,58.3,Fail,High,66
+S0029,Mechanical,3,No,25.2,5,42.0,Fail,High,73
+S0030,Computer Science,1,Yes,69.8,0,89.3,Pass,Low,20
+S0031,Commerce,2,No,70.0,0,79.3,Pass,Low,30
+S0032,Arts,3,Yes,57.4,1,77.9,Fail,Medium,39
+S0033,Computer Science,1,No,12.8,5,59.5,Fail,High,120
+S0034,Commerce,3,Yes,50.4,1,75.0,Fail,Medium,91
+S0035,Computer Science,1,No,56.8,0,87.9,Pass,Low,64
+S0036,Commerce,1,Yes,38.8,3,71.3,Fail,High,111
+S0037,Commerce,1,Yes,53.6,1,88.3,Fail,Medium,79
+S0038,Commerce,1,Yes,50.8,1,70.0,Fail,High,89
+S0039,Arts,2,Yes,45.2,1,71.3,Fail,High,59
+S0040,Commerce,3,Yes,55.8,1,88.0,Fail,Medium,72
+S0041,Computer Science,1,Yes,36.8,4,69.4,Fail,High,114
+S0042,Mechanical,2,No,62.0,0,77.2,Pass,Low,31
+S0043,Computer Science,1,No,60.8,0,85.0,Pass,Low,49
+S0044,Mechanical,2,Yes,58.8,0,86.9,Pass,Low,36
+S0045,Commerce,2,Yes,71.6,0,81.3,Pass,Low,24
+S0046,Computer Science,1,Yes,59.4,0,83.9,Pass,Low,54
+S0047,Computer Science,1,No,29.8,4,46.0,Fail,High,119
+S0048,Mechanical,1,Yes,55.6,0,77.8,Pass,Low,43
+S0049,Computer Science,1,Yes,44.4,2,78.5,Fail,Medium,102
+S0050,Arts,2,No,77.2,0,92.6,Pass,Low,6
+S0051,Commerce,1,No,50.6,1,81.9,Fail,Medium,90
+S0052,Mechanical,1,Yes,71.8,0,89.4,Pass,Low,9
+S0053,Commerce,3,No,72.2,0,94.5,Pass,Low,21
+S0054,Arts,1,No,48.4,1,78.6,Fail,Medium,53
+S0055,Computer Science,1,No,53.2,0,90.3,Pass,Low,77
+S0056,Commerce,2,Yes,52.6,0,68.4,Pass,Medium,82
+S0057,Arts,3,Yes,84.0,0,99.1,Pass,Low,4
+S0058,Computer Science,1,No,76.0,0,94.5,Pass,Low,9
+S0059,Commerce,2,No,48.6,0,82.0,Pass,Low,96
+S0060,Arts,3,Yes,61.4,0,72.4,Pass,Medium,29
+S0061,Arts,3,No,50.6,1,78.8,Fail,Medium,51
+S0062,Mechanical,2,No,52.0,1,70.4,Fail,High,52
+S0063,Computer Science,3,No,46.8,0,73.9,Pass,Medium,95
+S0064,Commerce,1,No,50.0,1,82.4,Fail,Medium,93
+S0065,Mechanical,3,No,54.2,0,76.1,Pass,Low,46
+S0066,Computer Science,1,Yes,52.4,1,78.6,Fail,Medium,79
+S0067,Mechanical,1,No,74.6,0,90.0,Pass,Low,6
+S0068,Arts,2,Yes,52.6,0,78.7,Pass,Low,46
+S0069,Mechanical,3,No,43.8,2,70.9,Fail,High,67
+S0070,Commerce,2,No,54.2,0,89.6,Pass,Low,77
+S0071,Mechanical,1,No,52.4,0,69.0,Pass,Medium,50
+S0072,Computer Science,3,No,80.0,0,98.1,Pass,Low,5
+S0073,Mechanical,2,Yes,65.8,0,89.0,Pass,Low,24
+S0074,Commerce,3,Yes,68.8,0,89.8,Pass,Low,32
+S0075,Commerce,2,No,64.6,0,98.2,Pass,Low,42
+S0076,Commerce,2,No,33.4,3,50.0,Fail,High,114
+S0077,Commerce,1,No,51.6,1,73.2,Fail,High,86
+S0078,Computer Science,2,No,44.2,2,69.4,Fail,High,103
+S0079,Commerce,1,Yes,76.4,0,89.1,Pass,Low,11
+S0080,Arts,1,No,67.4,0,82.6,Pass,Low,16
+S0081,Commerce,3,No,58.8,0,74.6,Pass,Medium,62
+S0082,Commerce,1,No,54.6,0,86.8,Pass,Low,76
+S0083,Mechanical,1,No,52.2,0,77.5,Pass,Low,51
+S0084,Commerce,1,No,47.6,2,80.7,Fail,Medium,98
+S0085,Arts,2,No,64.4,0,84.4,Pass,Low,23
+S0086,Arts,2,Yes,60.2,0,82.1,Pass,Low,33
+S0087,Arts,3,No,61.4,0,92.8,Pass,Low,29
+S0088,Commerce,1,Yes,62.8,1,85.5,Fail,Medium,49
+S0089,Computer Science,1,No,65.6,0,99.1,Pass,Low,33
+S0090,Commerce,2,Yes,63.0,0,96.2,Pass,Low,48
+S0091,Commerce,1,No,72.0,0,73.0,Pass,Medium,22
+S0092,Computer Science,1,No,72.4,0,94.1,Pass,Low,14
+S0093,Arts,2,Yes,61.2,0,78.7,Pass,Low,30
+S0094,Arts,3,Yes,67.8,0,77.8,Pass,Low,15
+S0095,Mechanical,1,No,69.6,0,74.3,Pass,Medium,14
+S0096,Commerce,1,Yes,52.0,1,77.8,Fail,Medium,84
+S0097,Commerce,3,Yes,63.0,0,93.7,Pass,Low,48
+S0098,Arts,2,No,73.4,0,89.4,Pass,Low,8
+S0099,Commerce,1,No,64.6,0,84.9,Pass,Low,42
+S0100,Computer Science,3,Yes,71.6,0,87.0,Pass,Low,16
+S0101,Arts,2,No,55.8,0,84.3,Pass,Low,42
+S0102,Arts,3,No,71.2,0,84.4,Pass,Low,11
+S0103,Computer Science,2,No,67.2,0,96.2,Pass,Low,27
+S0104,Commerce,3,Yes,48.6,2,73.4,Fail,High,96
+S0105,Commerce,2,No,59.0,0,67.9,Pass,Medium,61
+S0106,Arts,2,Yes,47.2,2,67.3,Fail,High,56
+S0107,Commerce,1,No,49.2,0,84.4,Pass,Low,94
+S0108,Commerce,1,Yes,83.8,0,100.0,Pass,Low,3
+S0109,Commerce,1,No,74.8,0,99.1,Pass,Low,16
+S0110,Arts,2,No,73.4,0,92.9,Pass,Low,8
+S0111,Computer Science,1,No,66.6,0,85.5,Pass,Low,30
+S0112,Mechanical,2,No,56.4,0,80.4,Pass,Low,41
+S0113,Computer Science,2,No,47.4,2,62.9,Fail,High,92
+S0114,Computer Science,2,No,57.2,0,83.2,Pass,Low,63
+S0115,Mechanical,1,No,49.4,0,79.8,Pass,Low,56
+S0116,Mechanical,2,No,69.6,0,90.0,Pass,Low,14
+S0117,Arts,3,Yes,59.2,0,75.9,Pass,Low,34
+S0118,Commerce,1,No,65.8,0,97.4,Pass,Low,39
+S0119,Mechanical,3,No,59.0,0,89.6,Pass,Low,35
+S0120,Commerce,1,No,42.0,1,71.6,Fail,High,107
+S0121,Computer Science,3,Yes,65.2,0,70.5,Pass,Medium,35
+S0122,Commerce,2,No,59.4,0,88.7,Pass,Low,60
+S0123,Computer Science,3,No,65.0,0,81.4,Pass,Low,36
+S0124,Commerce,3,No,64.0,0,70.6,Pass,Medium,45
+S0125,Commerce,3,No,56.2,0,75.7,Pass,Low,70
+S0126,Computer Science,3,No,51.6,1,59.6,Fail,High,81
+S0127,Commerce,1,No,40.4,2,66.1,Fail,High,110
+S0128,Commerce,1,No,51.8,0,79.3,Pass,Low,85
+S0129,Commerce,3,No,68.0,0,78.4,Pass,Low,35
+S0130,Computer Science,3,No,58.0,0,73.1,Pass,Medium,60
+S0131,Arts,1,No,39.4,2,60.9,Fail,High,63
+S0132,Mechanical,2,No,62.4,0,86.6,Pass,Low,30
+S0133,Computer Science,2,No,78.2,0,89.1,Pass,Low,8
+S0134,Commerce,3,No,58.4,0,76.1,Pass,Low,64
+S0135,Commerce,3,Yes,48.0,3,60.6,Fail,High,97
+S0136,Arts,3,Yes,56.2,0,74.5,Pass,Medium,41
+S0137,Mechanical,3,Yes,56.2,0,80.9,Pass,Low,42
+S0138,Mechanical,2,Yes,50.8,1,75.2,Fail,Medium,55
+S0139,Computer Science,3,Yes,35.6,4,69.3,Fail,High,116
+S0140,Computer Science,3,No,72.6,0,97.3,Pass,Low,13
+S0141,Arts,2,Yes,54.6,0,89.5,Pass,Low,44
+S0142,Commerce,2,No,81.0,0,91.0,Pass,Low,4
+S0143,Computer Science,2,No,58.8,0,75.5,Pass,Low,57
+S0144,Commerce,3,No,76.8,0,92.5,Pass,Low,10
+S0145,Commerce,3,No,58.6,0,75.2,Pass,Low,63
+S0146,Computer Science,1,Yes,57.6,0,69.6,Pass,Medium,61
+S0147,Commerce,2,No,46.6,1,76.4,Fail,Medium,100
+S0148,Computer Science,3,No,73.8,0,90.4,Pass,Low,12
+S0149,Commerce,1,No,54.8,0,83.5,Pass,Low,75
+S0150,Arts,3,Yes,76.0,0,99.1,Pass,Low,7
+S0151,Commerce,3,No,55.4,0,70.5,Pass,Medium,73
+S0152,Mechanical,1,Yes,46.0,3,55.0,Fail,High,62
+S0153,Computer Science,1,No,69.8,0,84.4,Pass,Low,20
+S0154,Mechanical,2,No,46.6,1,70.6,Fail,High,60
+S0155,Commerce,3,Yes,60.8,0,82.6,Pass,Low,55
+S0156,Commerce,1,Yes,62.2,0,78.4,Pass,Low,51
+S0157,Commerce,3,No,59.0,0,90.5,Pass,Low,61
+S0158,Commerce,2,Yes,72.8,0,91.0,Pass,Low,20
+S0159,Mechanical,1,No,66.0,0,85.6,Pass,Low,23
+S0160,Mechanical,3,No,57.0,1,84.2,Fail,Medium,40
+S0161,Computer Science,2,No,52.4,0,82.6,Pass,Low,79
+S0162,Commerce,2,Yes,69.6,0,79.8,Pass,Low,31
+S0163,Computer Science,1,No,65.4,0,81.7,Pass,Low,34
+S0164,Computer Science,3,No,57.4,0,82.6,Pass,Low,62
+S0165,Computer Science,2,Yes,70.8,0,95.5,Pass,Low,18
+S0166,Commerce,3,Yes,49.0,1,72.9,Fail,High,95
+S0167,Mechanical,3,Yes,64.2,0,77.5,Pass,Low,28
+S0168,Arts,3,No,39.8,3,67.3,Fail,High,62
+S0169,Commerce,3,No,66.8,0,81.8,Pass,Low,37
+S0170,Computer Science,3,No,47.2,1,61.3,Fail,High,93
+S0171,Mechanical,2,No,66.8,0,89.5,Pass,Low,19
+S0172,Computer Science,1,No,72.2,0,85.7,Pass,Low,15
+S0173,Commerce,1,No,61.8,0,84.8,Pass,Low,52
+S0174,Commerce,1,No,75.8,0,81.0,Pass,Low,13
+S0175,Computer Science,2,No,47.2,1,74.6,Fail,High,93
+S0176,Computer Science,1,Yes,56.4,1,63.9,Fail,High,65
+S0177,Computer Science,3,Yes,40.2,1,67.5,Fail,High,111
+S0178,Computer Science,2,Yes,49.0,1,82.3,Fail,Medium,88
+S0179,Mechanical,3,No,45.4,0,63.7,Pass,Medium,63
+S0180,Commerce,1,No,63.0,0,71.8,Pass,Medium,48
+S0181,Mechanical,1,No,63.0,0,85.2,Pass,Low,29
+S0182,Commerce,2,Yes,72.8,0,92.7,Pass,Low,20
+S0183,Computer Science,1,Yes,50.2,0,68.2,Pass,Medium,85
+S0184,Computer Science,3,Yes,51.4,0,78.5,Pass,Low,82
+S0185,Arts,2,No,52.2,1,63.3,Fail,High,47
+S0186,Commerce,3,No,60.2,0,75.7,Pass,Low,57
+S0187,Computer Science,3,Yes,65.4,0,66.4,Pass,Medium,34
+S0188,Mechanical,2,No,60.0,0,85.2,Pass,Low,33
+S0189,Computer Science,2,Yes,55.2,0,75.4,Pass,Low,71
+S0190,Commerce,1,Yes,46.0,1,62.6,Fail,High,101
+S0191,Computer Science,2,Yes,66.2,0,95.6,Pass,Low,31
+S0192,Computer Science,1,Yes,61.0,0,88.9,Pass,Low,48
+S0193,Commerce,3,No,64.8,0,88.3,Pass,Low,41
+S0194,Commerce,1,No,64.2,0,85.5,Pass,Low,44
+S0195,Commerce,3,No,68.8,0,82.0,Pass,Low,32
+S0196,Arts,1,Yes,62.8,0,83.5,Pass,Low,27
+S0197,Computer Science,2,No,51.0,1,74.8,Fail,High,84
+S0198,Commerce,3,No,78.0,0,97.4,Pass,Low,8
+S0199,Mechanical,2,Yes,59.8,0,90.7,Pass,Low,34
+S0200,Commerce,3,No,48.0,1,77.1,Fail,Medium,97
+S0201,Mechanical,3,Yes,47.6,2,73.9,Fail,High,58
+S0202,Commerce,3,Yes,73.2,0,93.6,Pass,Low,18
+S0203,Commerce,3,No,58.8,0,71.3,Pass,Medium,62
+S0204,Arts,3,No,53.6,1,63.2,Fail,High,45
+S0205,Commerce,2,No,56.0,0,80.7,Pass,Low,71
+S0206,Commerce,1,No,62.4,0,87.8,Pass,Low,50
+S0207,Mechanical,2,No,58.6,0,75.9,Pass,Low,37
+S0208,Commerce,2,Yes,58.0,0,93.2,Pass,Low,66
+S0209,Commerce,1,Yes,78.8,0,98.1,Pass,Low,6
+S0210,Mechanical,1,No,37.4,2,63.6,Fail,High,70
+S0211,Mechanical,1,No,53.8,1,73.1,Fail,High,47
+S0212,Commerce,1,No,60.8,0,83.6,Pass,Low,55
+S0213,Commerce,3,No,32.4,4,58.3,Fail,High,115
+S0214,Computer Science,1,No,63.8,0,87.6,Pass,Low,40
+S0215,Mechanical,2,Yes,72.6,0,92.7,Pass,Low,8
+S0216,Arts,2,No,38.4,2,58.5,Fail,High,64
+S0217,Computer Science,1,Yes,52.4,1,82.2,Fail,Medium,79
+S0218,Computer Science,2,Yes,61.2,0,92.8,Pass,Low,47
+S0219,Arts,2,No,68.2,0,88.6,Pass,Low,13
+S0220,Commerce,3,Yes,85.8,0,100.0,Pass,Low,2
+S0221,Mechanical,3,No,51.4,0,79.8,Pass,Low,53
+S0222,Commerce,1,No,67.8,0,82.7,Pass,Low,36
+S0223,Commerce,3,No,63.4,0,77.9,Pass,Low,46
+S0224,Computer Science,3,No,57.4,0,73.0,Pass,Medium,62
+S0225,Mechanical,3,Yes,55.0,0,81.3,Pass,Low,44
+S0226,Commerce,2,Yes,61.8,0,88.4,Pass,Low,52
+S0227,Commerce,2,Yes,59.6,0,79.3,Pass,Low,59
+S0228,Commerce,3,No,60.4,0,91.7,Pass,Low,56
+S0229,Arts,3,No,57.4,0,65.1,Pass,Medium,39
+S0230,Mechanical,2,Yes,46.8,1,62.0,Fail,High,59
+S0231,Computer Science,3,No,69.6,0,91.2,Pass,Low,21
+S0232,Commerce,1,No,72.8,0,82.1,Pass,Low,20
+S0233,Computer Science,3,No,70.6,0,78.3,Pass,Low,19
+S0234,Arts,2,No,68.0,0,76.4,Pass,Low,14
+S0235,Computer Science,1,No,56.2,0,77.7,Pass,Low,66
+S0236,Mechanical,1,Yes,45.2,1,75.9,Fail,Medium,64
+S0237,Commerce,1,No,71.6,0,89.5,Pass,Low,24
+S0238,Mechanical,1,No,47.6,1,66.7,Fail,High,58
+S0239,Mechanical,1,Yes,52.0,1,73.6,Fail,High,52
+S0240,Computer Science,1,No,81.6,0,99.1,Pass,Low,2
+S0241,Commerce,3,No,66.8,0,80.4,Pass,Low,37
+S0242,Computer Science,2,No,65.4,0,78.6,Pass,Low,34
+S0243,Computer Science,2,Yes,40.6,2,64.2,Fail,High,109
+S0244,Computer Science,3,No,58.2,0,66.7,Pass,Medium,59
+S0245,Arts,3,No,63.2,0,74.5,Pass,Medium,26
+S0246,Computer Science,1,Yes,43.2,2,68.5,Fail,High,107
+S0247,Computer Science,2,Yes,59.0,0,80.7,Pass,Low,56
+S0248,Computer Science,2,Yes,43.4,2,66.4,Fail,High,106
+S0249,Computer Science,2,No,48.2,1,79.2,Fail,Medium,90
+S0250,Computer Science,1,No,44.2,2,56.4,Fail,High,103
+S0251,Mechanical,3,Yes,61.0,0,81.8,Pass,Low,32
+S0252,Mechanical,1,No,37.4,4,66.1,Fail,High,70
+S0253,Commerce,1,Yes,63.2,0,75.5,Pass,Low,47
+S0254,Arts,2,No,60.4,0,90.7,Pass,Low,32
+S0255,Computer Science,3,No,64.2,0,82.3,Pass,Low,39
+S0256,Commerce,3,No,68.4,0,73.4,Pass,Medium,34
+S0257,Commerce,2,No,64.4,0,76.4,Pass,Low,43
+S0258,Mechanical,1,Yes,65.6,0,79.5,Pass,Low,25
+S0259,Computer Science,1,No,58.8,0,65.8,Pass,Medium,57
+S0260,Commerce,1,Yes,59.0,0,81.3,Pass,Low,61
+S0261,Computer Science,2,Yes,43.6,1,73.9,Fail,High,105
+S0262,Commerce,3,Yes,60.4,1,74.8,Fail,High,56
+S0263,Mechanical,2,Yes,82.8,0,93.8,Pass,Low,3
+S0264,Computer Science,2,No,69.4,0,79.5,Pass,Low,22
+S0265,Arts,2,Yes,77.2,0,96.4,Pass,Low,6
+S0266,Arts,1,Yes,63.6,0,91.2,Pass,Low,24
+S0267,Commerce,1,Yes,49.0,1,68.8,Fail,High,95
+S0268,Arts,1,Yes,42.6,1,95.5,Fail,Medium,60
+S0269,Commerce,2,Yes,35.0,3,69.4,Fail,High,113
+S0270,Computer Science,3,Yes,74.4,0,75.7,Pass,Low,10
+S0271,Arts,3,No,79.0,0,94.6,Pass,Low,5
+S0272,Computer Science,3,Yes,46.6,1,63.6,Fail,High,96
+S0273,Computer Science,1,No,65.8,0,79.8,Pass,Low,32
+S0274,Computer Science,3,No,64.4,0,88.2,Pass,Low,38
+S0275,Mechanical,2,No,58.0,0,68.7,Pass,Medium,38
+S0276,Computer Science,1,Yes,68.6,1,79.6,Fail,Medium,24
+S0277,Mechanical,1,Yes,64.8,0,82.0,Pass,Low,27
+S0278,Arts,3,No,57.6,0,81.7,Pass,Low,38
+S0279,Arts,1,No,67.2,0,70.6,Pass,Medium,17
+S0280,Arts,2,No,61.2,0,70.9,Pass,Medium,30
+S0281,Computer Science,3,Yes,54.2,0,73.9,Pass,Medium,74
+S0282,Commerce,1,No,68.4,0,84.7,Pass,Low,34
+S0283,Arts,1,No,86.8,0,96.2,Pass,Low,1
+S0284,Computer Science,1,Yes,42.0,1,73.0,Fail,High,108
+S0285,Arts,2,No,51.8,0,91.2,Pass,Low,48
+S0286,Mechanical,1,No,48.6,1,73.2,Fail,High,57
+S0287,Arts,3,No,60.8,0,86.4,Pass,Low,31
+S0288,Computer Science,1,Yes,59.8,0,82.8,Pass,Low,52
+S0289,Computer Science,2,Yes,56.2,0,92.4,Pass,Low,66
+S0290,Arts,2,Yes,54.6,0,64.8,Pass,Medium,44
+S0291,Computer Science,3,No,50.0,1,79.3,Fail,Medium,86
+S0292,Arts,3,No,45.8,0,71.7,Pass,Medium,58
+S0293,Computer Science,2,No,38.0,3,74.5,Fail,High,113
+S0294,Commerce,3,No,71.8,0,95.5,Pass,Low,23
+S0295,Commerce,1,No,62.4,0,95.3,Pass,Low,50
+S0296,Arts,3,Yes,67.0,0,99.1,Pass,Low,18
+S0297,Commerce,3,Yes,54.0,0,79.8,Pass,Low,78
+S0298,Commerce,3,Yes,61.4,0,92.2,Pass,Low,54
+S0299,Computer Science,2,No,49.4,0,63.3,Pass,Medium,87
+S0300,Computer Science,1,No,50.0,0,73.2,Pass,Medium,86
+S0301,Mechanical,2,No,90.0,0,98.2,Pass,Low,1
+S0302,Mechanical,2,No,55.0,0,91.2,Pass,Low,44
+S0303,Arts,2,Yes,65.2,0,80.8,Pass,Low,21
+S0304,Computer Science,1,No,67.8,0,84.0,Pass,Low,26
+S0305,Computer Science,3,Yes,43.8,2,68.6,Fail,High,104
+S0306,Commerce,2,No,58.2,0,80.9,Pass,Low,65
+S0307,Commerce,1,No,65.8,0,84.7,Pass,Low,39
+S0308,Commerce,1,Yes,68.6,0,86.2,Pass,Low,33
+S0309,Computer Science,3,No,34.4,3,67.6,Fail,High,117
+S0310,Mechanical,2,Yes,56.2,1,80.6,Fail,Medium,42
+S0311,Commerce,1,Yes,62.2,0,84.4,Pass,Low,51
+S0312,Mechanical,1,No,47.6,1,72.1,Fail,High,58
+S0313,Computer Science,1,No,80.8,0,94.8,Pass,Low,3
+S0314,Computer Science,2,Yes,53.4,0,96.3,Pass,Low,76
+S0315,Commerce,1,Yes,60.8,0,87.0,Pass,Low,55
+S0316,Commerce,3,Yes,76.0,0,91.9,Pass,Low,12
+S0317,Commerce,2,Yes,42.0,3,65.1,Fail,High,107
+S0318,Computer Science,1,Yes,61.2,0,74.8,Pass,Medium,47
+S0319,Commerce,2,No,57.8,0,83.3,Pass,Low,67
+S0320,Commerce,3,No,55.2,0,87.7,Pass,Low,74
+S0321,Computer Science,2,Yes,51.6,0,55.7,Pass,Medium,81
+S0322,Computer Science,1,No,60.2,0,75.9,Pass,Low,51
+S0323,Commerce,3,No,23.2,4,51.8,Fail,High,117
+S0324,Computer Science,1,No,66.2,0,96.3,Pass,Low,31
+S0325,Computer Science,1,No,51.6,0,68.5,Pass,Medium,81
+S0326,Commerce,2,No,79.6,0,96.4,Pass,Low,5
+S0327,Computer Science,2,No,48.0,2,75.7,Fail,Medium,91
+S0328,Mechanical,2,No,54.6,0,78.8,Pass,Low,45
+S0329,Commerce,2,No,57.0,0,79.8,Pass,Low,68
+S0330,Computer Science,3,No,55.6,1,87.4,Fail,Medium,69
+S0331,Computer Science,1,No,67.0,0,83.8,Pass,Low,28
+S0332,Computer Science,2,No,59.0,0,91.2,Pass,Low,56
+S0333,Arts,3,Yes,58.2,0,86.8,Pass,Low,37
+S0334,Computer Science,1,No,47.2,3,68.5,Fail,High,93
+S0335,Commerce,3,No,57.8,0,81.3,Pass,Low,67
+S0336,Mechanical,2,Yes,57.6,0,73.7,Pass,Medium,39
+S0337,Computer Science,2,Yes,64.6,0,76.4,Pass,Low,37
+S0338,Computer Science,3,No,45.0,1,72.0,Fail,High,101
+S0339,Mechanical,1,Yes,66.6,0,93.5,Pass,Low,20
+S0340,Commerce,1,No,58.4,1,74.6,Fail,High,64
+S0341,Computer Science,3,No,62.2,0,82.1,Pass,Low,44
+S0342,Computer Science,1,No,78.8,0,90.9,Pass,Low,7
+S0343,Mechanical,1,No,69.2,0,99.1,Pass,Low,15
+S0344,Computer Science,3,No,68.4,0,87.0,Pass,Low,25
+S0345,Commerce,1,No,73.0,0,75.9,Pass,Low,19
+S0346,Computer Science,3,Yes,60.2,0,87.6,Pass,Low,51
+S0347,Commerce,3,Yes,57.0,0,84.1,Pass,Low,68
+S0348,Computer Science,3,Yes,64.4,1,87.9,Fail,Medium,38
+S0349,Computer Science,1,No,63.4,0,80.0,Pass,Low,42
+S0350,Commerce,1,Yes,62.8,0,74.3,Pass,Medium,49
+S0351,Commerce,1,No,61.6,0,80.4,Pass,Low,53
+S0352,Computer Science,3,Yes,64.4,0,90.0,Pass,Low,38
+S0353,Computer Science,1,Yes,62.0,0,86.8,Pass,Low,45
+S0354,Mechanical,1,No,65.2,0,95.5,Pass,Low,26
+S0355,Commerce,2,No,52.4,0,67.0,Pass,Medium,83
+S0356,Commerce,2,No,60.0,0,86.5,Pass,Low,58
+S0357,Computer Science,2,Yes,59.6,0,68.5,Pass,Medium,53
+S0358,Commerce,1,Yes,45.0,1,61.4,Fail,High,104
+S0359,Commerce,2,Yes,78.6,0,100.0,Pass,Low,7
+S0360,Computer Science,2,No,48.4,1,68.1,Fail,High,89
+S0361,Commerce,2,No,74.4,0,88.0,Pass,Low,17
+S0362,Computer Science,3,No,46.0,1,81.7,Fail,Medium,99
+S0363,Computer Science,2,No,36.2,3,61.3,Fail,High,115
+S0364,Commerce,1,Yes,54.2,1,57.3,Fail,High,77
+S0365,Computer Science,1,No,67.0,0,88.9,Pass,Low,28
+S0366,Mechanical,1,No,66.2,1,96.0,Fail,Medium,22
+S0367,Computer Science,3,No,74.0,0,87.0,Pass,Low,11
+S0368,Computer Science,2,No,47.0,1,67.9,Fail,High,94
+S0369,Computer Science,1,No,69.8,0,89.1,Pass,Low,20
+S0370,Mechanical,3,No,33.6,5,68.5,Fail,High,71
+S0371,Arts,3,No,48.8,1,64.6,Fail,High,52
+S0372,Arts,2,No,57.4,0,82.1,Pass,Low,39
+S0373,Arts,3,No,51.6,0,78.4,Pass,Low,49
+S0374,Arts,3,No,66.6,0,90.1,Pass,Low,19
+S0375,Arts,1,No,55.4,1,64.8,Fail,High,43
+S0376,Commerce,3,Yes,75.2,0,82.9,Pass,Low,15
+S0377,Mechanical,3,No,66.0,0,93.3,Pass,Low,23
+S0378,Computer Science,3,No,55.0,1,69.6,Fail,High,72
+S0379,Arts,3,Yes,48.2,0,74.3,Pass,Medium,54
+S0380,Computer Science,2,No,58.4,0,77.5,Pass,Low,58
+S0381,Mechanical,3,No,70.8,0,89.1,Pass,Low,12
+S0382,Computer Science,2,No,46.4,1,67.3,Fail,High,97
+S0383,Commerce,2,No,32.2,3,67.3,Fail,High,116
+S0384,Mechanical,1,No,53.4,1,68.4,Fail,High,48
+S0385,Commerce,2,No,47.6,1,77.4,Fail,Medium,98
+S0386,Arts,1,Yes,42.0,2,65.5,Fail,High,61
+S0387,Computer Science,2,No,58.2,0,90.5,Pass,Low,59
+S0388,Commerce,1,Yes,42.6,1,79.0,Fail,Medium,106
+S0389,Arts,2,Yes,64.6,0,89.9,Pass,Low,22
+S0390,Commerce,2,No,48.0,1,73.1,Fail,High,97
+S0391,Commerce,1,Yes,91.2,0,97.2,Pass,Low,1
+S0392,Commerce,1,No,70.2,0,85.5,Pass,Low,29
+S0393,Mechanical,3,No,51.2,0,81.4,Pass,Low,54
+S0394,Commerce,1,Yes,51.2,0,75.2,Pass,Low,88
+S0395,Computer Science,1,Yes,59.2,0,77.3,Pass,Low,55
+S0396,Computer Science,2,No,66.8,0,84.1,Pass,Low,29
+S0397,Commerce,3,No,53.0,0,83.0,Pass,Low,80
+S0398,Computer Science,3,No,43.4,2,72.8,Fail,High,106
+S0399,Arts,3,No,51.8,0,63.3,Pass,Medium,48
+S0400,Commerce,1,No,58.2,0,65.8,Pass,Medium,65
+S0401,Arts,2,No,48.0,1,77.5,Fail,Medium,55
+S0402,Mechanical,3,Yes,62.0,0,82.9,Pass,Low,31
+S0403,Arts,3,No,32.0,4,65.8,Fail,High,65
+S0404,Computer Science,1,No,69.2,0,89.6,Pass,Low,23
+S0405,Mechanical,2,No,51.2,0,80.9,Pass,Low,54
+S0406,Computer Science,2,Yes,40.4,2,60.9,Fail,High,110
+S0407,Computer Science,1,No,64.2,0,84.1,Pass,Low,39
+S0408,Computer Science,3,Yes,63.8,0,78.1,Pass,Low,40
+S0409,Commerce,3,No,54.2,0,69.6,Pass,Medium,77
+S0410,Mechanical,1,Yes,70.2,0,70.8,Pass,Medium,13
+S0411,Computer Science,1,No,48.0,2,68.6,Fail,High,91
+S0412,Arts,2,No,31.0,4,69.4,Fail,High,66
+S0413,Arts,3,Yes,57.2,0,81.8,Pass,Low,40
+S0414,Mechanical,3,Yes,53.4,1,79.3,Fail,Medium,48
+S0415,Commerce,3,Yes,41.8,3,68.3,Fail,High,108
+S0416,Commerce,2,Yes,65.2,0,76.8,Pass,Low,40
+S0417,Commerce,1,Yes,61.6,0,91.9,Pass,Low,53
+S0418,Commerce,1,No,77.4,0,92.9,Pass,Low,9
+S0419,Computer Science,1,No,63.6,0,73.5,Pass,Medium,41
+S0420,Arts,2,No,68.6,0,75.0,Pass,Low,12
+S0421,Commerce,2,Yes,45.2,1,76.1,Fail,Medium,103
+S0422,Commerce,1,No,35.2,4,60.6,Fail,High,112
+S0423,Computer Science,2,No,79.6,0,100.0,Pass,Low,6
+S0424,Commerce,2,No,58.0,0,80.4,Pass,Low,66
+S0425,Computer Science,2,No,82.0,0,98.2,Pass,Low,1
+S0426,Mechanical,1,No,44.2,1,66.4,Fail,High,65
+S0427,Mechanical,1,No,77.2,0,77.6,Pass,Low,4
+S0428,Mechanical,3,No,66.4,0,78.7,Pass,Low,21
+S0429,Mechanical,3,Yes,68.4,0,88.2,Pass,Low,17
+S0430,Arts,3,Yes,64.6,0,88.5,Pass,Low,22
+S0431,Computer Science,3,No,54.4,1,79.3,Fail,Medium,73
+S0432,Commerce,1,No,66.0,0,77.8,Pass,Low,38
+S0433,Commerce,2,No,49.2,1,82.9,Fail,Medium,94
+S0434,Arts,2,No,68.0,0,73.1,Pass,Medium,14
+S0435,Commerce,2,No,45.8,1,86.9,Fail,Medium,102
+S0436,Computer Science,3,Yes,55.4,1,77.4,Fail,Medium,70
+S0437,Computer Science,3,No,49.0,2,76.6,Fail,Medium,88
+S0438,Arts,2,No,59.0,0,88.9,Pass,Low,35
+S0439,Computer Science,2,Yes,58.2,0,80.7,Pass,Low,59
+S0440,Computer Science,3,No,58.8,1,72.8,Fail,High,57
+S0441,Arts,2,No,62.6,0,97.2,Pass,Low,28
+S0442,Arts,1,No,66.6,0,75.7,Pass,Low,19
+S0443,Commerce,3,No,55.8,1,77.4,Fail,Medium,72
+S0444,Computer Science,1,No,45.0,1,68.3,Fail,High,101
+S0445,Commerce,3,No,49.2,1,81.1,Fail,Medium,94
+S0446,Computer Science,1,No,54.0,1,73.6,Fail,High,75
+S0447,Computer Science,1,No,56.0,0,85.6,Pass,Low,67
+S0448,Commerce,3,No,70.8,0,89.6,Pass,Low,27
+S0449,Arts,1,No,63.4,0,86.9,Pass,Low,25
+S0450,Computer Science,2,Yes,56.2,0,93.6,Pass,Low,66
+S0451,Mechanical,2,No,64.8,0,75.9,Pass,Low,27
+S0452,Computer Science,1,No,52.0,1,59.8,Fail,High,80
+S0453,Computer Science,2,Yes,46.2,1,71.8,Fail,High,98
+S0454,Computer Science,2,No,71.4,0,82.7,Pass,Low,17
+S0455,Computer Science,3,No,46.6,1,71.3,Fail,High,96
+S0456,Computer Science,1,Yes,56.8,0,72.8,Pass,Medium,64
+S0457,Computer Science,2,No,47.4,1,71.4,Fail,High,92
+S0458,Computer Science,3,Yes,64.6,0,90.6,Pass,Low,37
+S0459,Commerce,2,Yes,57.0,0,79.8,Pass,Low,68
+S0460,Computer Science,2,Yes,59.0,0,70.6,Pass,Medium,56
+S0461,Computer Science,2,No,72.4,0,97.3,Pass,Low,14
+S0462,Mechanical,1,No,71.4,0,81.3,Pass,Low,10
+S0463,Mechanical,3,No,63.0,0,84.5,Pass,Low,29
+S0464,Commerce,1,Yes,57.8,0,86.1,Pass,Low,67
+S0465,Arts,3,Yes,51.6,1,73.6,Fail,High,49
+S0466,Computer Science,2,Yes,55.0,1,83.0,Fail,Medium,72
+S0467,Mechanical,1,Yes,46.4,1,62.5,Fail,High,61
+S0468,Commerce,1,No,70.4,0,89.8,Pass,Low,28
+S0469,Computer Science,1,No,62.6,0,76.4,Pass,Low,43
+S0470,Computer Science,3,No,52.4,1,80.0,Fail,Medium,79
+S0471,Computer Science,1,Yes,52.8,0,68.1,Pass,Medium,78
+S0472,Mechanical,3,Yes,71.0,0,85.2,Pass,Low,11
+S0473,Computer Science,1,No,55.8,0,73.9,Pass,Medium,68
+S0474,Arts,2,No,47.0,1,76.1,Fail,Medium,57
+S0475,Computer Science,2,Yes,32.2,3,65.5,Fail,High,118
+S0476,Commerce,3,No,54.2,0,83.3,Pass,Low,77
+S0477,Commerce,2,No,56.6,0,83.9,Pass,Low,69
+S0478,Arts,1,No,51.4,0,72.5,Pass,Medium,50
+S0479,Computer Science,1,No,51.2,1,79.8,Fail,Medium,83
+S0480,Commerce,1,Yes,44.0,3,64.5,Fail,High,105
+S0481,Mechanical,3,No,55.6,0,83.2,Pass,Low,43
+S0482,Computer Science,1,No,45.2,2,74.5,Fail,High,100
+S0483,Commerce,2,No,52.8,0,61.9,Pass,Medium,81
+S0484,Computer Science,2,Yes,49.4,1,78.0,Fail,Medium,87
+S0485,Arts,1,Yes,73.0,0,89.7,Pass,Low,9
+S0486,Arts,1,No,85.8,0,91.5,Pass,Low,2
+S0487,Computer Science,2,Yes,67.8,0,91.2,Pass,Low,26
+S0488,Mechanical,3,No,66.8,0,85.6,Pass,Low,19
+S0489,Computer Science,2,No,39.0,3,78.0,Fail,Medium,112
+S0490,Arts,3,Yes,84.8,0,90.2,Pass,Low,3
+S0491,Computer Science,2,Yes,60.4,0,83.6,Pass,Low,50
+S0492,Commerce,3,No,47.4,0,71.2,Pass,Medium,99
+S0493,Arts,1,No,84.0,0,100.0,Pass,Low,4
+S0494,Computer Science,3,No,61.8,0,77.6,Pass,Low,46
+S0495,Arts,2,No,71.6,0,77.3,Pass,Low,10
+S0496,Mechanical,2,No,52.6,0,79.2,Pass,Low,49
+S0497,Commerce,2,Yes,61.8,0,86.7,Pass,Low,52
+S0498,Computer Science,2,Yes,60.8,0,76.1,Pass,Low,49
+S0499,Mechanical,3,No,75.4,0,89.7,Pass,Low,5
+S0500,Commerce,3,Yes,71.4,0,97.4,Pass,Low,25

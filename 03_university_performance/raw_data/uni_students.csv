@@ -1,0 +1,511 @@
+student_id,department,year,hosteller
+S0355,Commerce,2,No
+S0298,Commerce,3,Yes
+S0301,Mechanical,2,No
+S0426,Mechanical,1,No
+S0322,Computer Science,1,No
+S0166,Commerce,3,Yes
+S0259,Computer Science,1,No
+S0153,Computer Science,1,No
+S0415,Commerce,3,Yes
+S0257,Commerce,2,No
+S0177,Computer Science,3,Yes
+S0270,Computer Science,3,Yes
+S0068,Arts,2,Yes
+S0471,Computer Science,1,Yes
+S0380,Computer Science,2,No
+S0002,Commerce,2,Yes
+S0384,Mechanical,1,No
+S0487,Computer Science,2,Yes
+S0420,Arts,2,No
+S0425,Computer Science,2,No
+S0176,Computer Science,1,Yes
+S0104,Commerce,3,Yes
+S0266,Arts,1,Yes
+S0466,Computer Science,2,Yes
+S0174,Commerce,1,No
+S0019,Commerce,2,No
+S0388, Commerce ,1,Yes
+S0267,Commerce,1,Yes
+S0056,Commerce,2,Yes
+S0147,Commerce,2,No
+S0483,Commerce,2,No
+S0130,Computer Science,3,No
+S0195,Commerce,3,No
+S0066,Computer Science,1,Yes
+S0334, Computer Science ,1,No
+S0338,Computer Science,3,No
+S0283,Arts,1,No
+S0409,Commerce,3,No
+S0419,Computer Science,1,No
+S0078, Computer Science ,2,No
+S0470,Computer Science,3,No
+S0021,Arts,2,Yes
+S0090,COMMERCE,2,Yes
+S0379, Arts ,3,Yes
+S0485,Arts,1,Yes
+S0204,Arts,3,No
+S0194,Commerce,1,No
+S0233,Computer Science,3,No
+S0484, Computer Science ,2,Yes
+S0389,Arts,2,Yes
+S0180,Commerce,1,No
+S0268,ARTS,1,Yes
+S0446,Computer Science,1,No
+S0200,Commerce,3,No
+S0222,Commerce,1,No
+S0029,Mechanical,3,No
+S0161,Computer Science,2,No
+S0184,Computer Science,3,Yes
+S0025,Computer Science,1,Yes
+S0215,Mechanical,2,Yes
+S0155,Commerce,3,Yes
+S0359,Commerce,2,Yes
+S0142,Commerce,2,No
+S0391,Commerce,1,Yes
+S0432,Commerce,1,No
+S0101,ARTS,2,No
+S0447,Computer Science,1,No
+S0226,Commerce,2,Yes
+S0281,Computer Science,3,Yes
+S0287,Arts,3,No
+S0033,Computer Science,1,No
+S0319,Commerce,2,No
+S0311,Commerce,1,Yes
+S0418,COMMERCE,1,No
+S0181,Mechanical,1,No
+S0250,Computer Science,1,No
+S0412,Arts,2,No
+S0277,Mechanical,1,Yes
+S0067,Mechanical,1,No
+S0085,Arts,2,No
+S0041,Computer Science,1,Yes
+S0110,Arts,2,No
+S0210, Mechanical ,1,No
+S0042,Mechanical,2,No
+S0410,Mechanical,1,Yes
+S0260,Commerce,1,Yes
+S0213,Commerce,3,No
+S0252, Mechanical ,1,No
+S0302,Mechanical,2,No
+S0304,Computer Science,1,No
+S0070,Commerce,2,No
+S0015,COMMERCE,3,No
+S0480,Commerce,1,Yes
+S0265,Arts,2,Yes
+S0392,Commerce,1,No
+S0468,Commerce,1,No
+S0232,Commerce,1,No
+S0406,Computer Science,2,Yes
+S0013,Mechanical,1,No
+S0430,Arts,3,Yes
+S0189, Computer Science ,2,Yes
+S0151,Commerce,3,No
+S0323,Commerce,3,No
+S0038,Commerce,1,Yes
+S0493,Arts,1,No
+S0003,Computer Science,3,No
+S0026,Commerce,1,Yes
+S0462,Mechanical,1,No
+S0121,Computer Science,3,Yes
+S0385,Commerce,2,No
+S0396,Computer Science,2,No
+S0440,Computer Science,3,No
+S0479,Computer Science,1,No
+S0404,Computer Science,1,No
+S0228,Commerce,3,No
+S0375,Arts,1,No
+S0201, Mechanical ,3,Yes
+S0489,Computer Science,2,No
+S0054,Arts,1,No
+S0118,COMMERCE,1,No
+S0411,Computer Science,1,No
+S0459, Commerce ,2,Yes
+S0162,Commerce,2,Yes
+S0276,Computer Science,1,Yes
+S0331,Computer Science,1,No
+S0408,Computer Science,3,Yes
+S0452,Computer Science,1,No
+S0008,Arts,2,No
+S0333,ARTS,3,Yes
+S0341,Computer Science,3,No
+S0132,Mechanical,2,No
+S0336,MECHANICAL,2,Yes
+S0353,Computer Science,1,Yes
+S0115,Mechanical,1,No
+S0442,Arts,1,No
+S0069, Mechanical ,3,No
+S0217,Computer Science,1,Yes
+S0476,Commerce,3,No
+S0346,Computer Science,3,Yes
+S0328,Mechanical,2,No
+S0179,Mechanical,3,No
+S0424,Commerce,2,No
+S0450,Computer Science,2,Yes
+S0071,MECHANICAL,1,No
+S0417,Commerce,1,Yes
+S0463,Mechanical,3,No
+S0156,Commerce,1,Yes
+S0135,Commerce,3,Yes
+S0031,Commerce,2,No
+S0193,Commerce,3,No
+S0011,Mechanical,1,No
+S0285,Arts,2,No
+S0018,Mechanical,1,Yes
+S0490,Arts,3,Yes
+S0237,Commerce,1,No
+S0305,Computer Science,3,Yes
+S0354,Mechanical,1,No
+S0120,Commerce,1,No
+S0343,MECHANICAL,1,No
+S0397,Commerce,3,No
+S0172,Computer Science,1,No
+S0290,ARTS,2,Yes
+S0224,Computer Science,3,No
+S0030,Computer Science,1,Yes
+S0269,Commerce,2,Yes
+S0143,Computer Science,2,No
+S0199,MECHANICAL,2,Yes
+S0345,Commerce,1,No
+S0370,Mechanical,3,No
+S0305,Computer Science,3,Yes
+S0107,Commerce,1,No
+S0095,Mechanical,1,No
+S0241,Commerce,3,No
+S0245,Arts,3,No
+S0308,Commerce,1,Yes
+S0292,Arts,3,No
+S0004,Mechanical,2,No
+S0043, Computer Science ,1,No
+S0164,Computer Science,3,No
+S0400,Commerce,1,No
+S0171, Mechanical ,2,No
+S0444,Computer Science,1,No
+S0091,Commerce,1,No
+S0373,Arts,3,No
+S0284,Computer Science,1,Yes
+S0160,Mechanical,3,No
+S0173,Commerce,1,No
+S0236,Mechanical,1,Yes
+S0437,Computer Science,3,No
+S0231,Computer Science,3,No
+S0306,Commerce,2,No
+S0321,Computer Science,2,Yes
+S0014,Arts,3,No
+S0395,Computer Science,1,Yes
+S0223,Commerce,3,No
+S0439,Computer Science,2,Yes
+S0229,Arts,3,No
+S0183,Computer Science,1,Yes
+S0500,Commerce,3,Yes
+S0158,Commerce,2,Yes
+S0206,Commerce,1,No
+S0473,COMPUTER SCIENCE,1,No
+S0227,Commerce,2,Yes
+S0007,Commerce,1,Yes
+S0109,Commerce,1,No
+S0315,Commerce,1,Yes
+S0055,Computer Science,1,No
+S0340, Commerce ,1,No
+S0036,Commerce,1,Yes
+S0175,Computer Science,2,No
+S0474,Arts,2,No
+S0100,Computer Science,3,Yes
+S0216,ARTS,2,No
+S0429, Mechanical ,3,Yes
+S0113,Computer Science,2,No
+S0280,Arts,2,No
+S0129,Commerce,3,No
+S0282,Commerce,1,No
+S0372,Arts,2,No
+S0218, Computer Science ,2,Yes
+S0416, Commerce ,2,Yes
+S0465, Arts ,3,Yes
+S0348,Computer Science,3,Yes
+S0148,Computer Science,3,No
+S0377,Mechanical,3,No
+S0024, Commerce ,3,No
+S0099,Commerce,1,No
+S0190,Commerce,1,Yes
+S0119,Mechanical,3,No
+S0453,Computer Science,2,Yes
+S0495,Arts,2,No
+S0356,Commerce,2,No
+S0145, Commerce ,3,No
+S0061, Arts ,3,No
+S0313,Computer Science,1,No
+S0366,Mechanical,1,No
+S0382,Computer Science,2,No
+S0152,Mechanical,1,Yes
+S0187,Computer Science,3,Yes
+S0170,Computer Science,3,No
+S0012,Commerce,2,Yes
+S0347,Commerce,3,Yes
+S0332,Computer Science,2,No
+S0286,Mechanical,1,No
+S0182,Commerce,2,Yes
+S0318,Computer Science,1,Yes
+S0127,Commerce,1,No
+S0205,Commerce,2,No
+S0295,Commerce,1,No
+S0128, Commerce ,1,No
+S0365,Computer Science,1,No
+S0167,MECHANICAL,3,Yes
+S0058, Computer Science ,1,No
+S0387,Computer Science,2,No
+S0131, Arts ,1,No
+S0478,ARTS,1,No
+S0238,Mechanical,1,No
+S0075,COMMERCE,2,No
+S0244,Computer Science,3,No
+S0092,Computer Science,1,No
+S0378,Computer Science,3,No
+S0307,Commerce,1,No
+S0278, Arts ,3,No
+S0157,Commerce,3,No
+S0342,Computer Science,1,No
+S0086,Arts,2,Yes
+S0191,Computer Science,2,Yes
+S0040,Commerce,3,Yes
+S0112,Mechanical,2,No
+S0383,Commerce,2,No
+S0335,COMMERCE,3,No
+S0438,Arts,2,No
+S0005,Commerce,1,Yes
+S0351,Commerce,1,No
+S0105,Commerce,2,No
+S0369,Computer Science,1,No
+S0449,Arts,1,No
+S0165,Computer Science,2,Yes
+S0106,Arts,2,Yes
+S0242,Computer Science,2,No
+S0441,Arts,2,No
+S0254,Arts,2,No
+S0263,Mechanical,2,Yes
+S0399,Arts,3,No
+S0311,Commerce,1,Yes
+S0083,Mechanical,1,No
+S0436,Computer Science,3,Yes
+S0072,Computer Science,3,No
+S0088, Commerce ,1,Yes
+S0065,Mechanical,3,No
+S0271,Arts,3,No
+S0094,Arts,3,Yes
+S0310,Mechanical,2,Yes
+S0275,MECHANICAL,2,No
+S0496,Mechanical,2,No
+S0394,Commerce,1,Yes
+S0390,Commerce,2,No
+S0414,Mechanical,3,Yes
+S0154,Mechanical,2,No
+S0102, Arts ,3,No
+S0341,Computer Science,3,No
+S0006,Mechanical,2,No
+S0045,Commerce,2,Yes
+S0114, Computer Science ,2,No
+S0221,MECHANICAL,3,No
+S0141,Arts,2,Yes
+S0211,Mechanical,1,No
+S0134,COMMERCE,3,No
+S0262,Commerce,3,Yes
+S0279, Arts ,1,No
+S0080,Arts,1,No
+S0486,Arts,1,No
+S0116,Mechanical,2,No
+S0350,Commerce,1,Yes
+S0482,Computer Science,1,No
+S0207,Mechanical,2,No
+S0185,Arts,2,No
+S0398,Computer Science,3,No
+S0363,Computer Science,2,No
+S0329,COMMERCE,2,No
+S0243,Computer Science,2,Yes
+S0401,Arts,2,No
+S0010,Commerce,3,No
+S0488,Mechanical,3,No
+S0046,Computer Science,1,Yes
+S0358,Commerce,1,Yes
+S0421,Commerce,2,Yes
+S0486,Arts,1,No
+S0037,Commerce,1,Yes
+S0049,Computer Science,1,Yes
+S0299,Computer Science,2,No
+S0291, Computer Science ,3,No
+S0314,COMPUTER SCIENCE,2,Yes
+S0146,COMPUTER SCIENCE,1,Yes
+S0123,Computer Science,3,No
+S0368,Computer Science,2,No
+S0337, Computer Science ,2,Yes
+S0371,Arts,3,No
+S0376,COMMERCE,3,Yes
+S0316,Commerce,3,Yes
+S0198,Commerce,3,No
+S0258,Mechanical,1,Yes
+S0140, Computer Science ,3,No
+S0472,Mechanical,3,Yes
+S0422,Commerce,1,No
+S0108,Commerce,1,Yes
+S0009, Computer Science ,1,No
+S0413,Arts,3,Yes
+S0481,Mechanical,3,No
+S0349,Computer Science,1,No
+S0068,Arts,2,Yes
+S0192, Computer Science ,1,Yes
+S0235,Computer Science,1,No
+S0022,Mechanical,3,No
+S0477, Commerce ,2,No
+S0273,Computer Science,1,No
+S0499,Mechanical,3,No
+S0498,Computer Science,2,Yes
+S0443,Commerce,3,No
+S0079,Commerce,1,Yes
+S0330,Computer Science,3,No
+S0047,Computer Science,1,No
+S0428,Mechanical,3,No
+S0469,COMPUTER SCIENCE,1,No
+S0491,Computer Science,2,Yes
+S0461,Computer Science,2,No
+S0220,Commerce,3,Yes
+S0456,Computer Science,1,Yes
+S0339, Mechanical ,1,Yes
+S0250,Computer Science,1,No
+S0136,Arts,3,Yes
+S0202,Commerce,3,Yes
+S0460,Computer Science,2,Yes
+S0111, Computer Science ,1,No
+S0497,COMMERCE,2,Yes
+S0064,Commerce,1,No
+S0293,Computer Science,2,No
+S0093,Arts,2,Yes
+S0246,Computer Science,1,Yes
+S0063,Computer Science,3,No
+S0001,Computer Science,3,Yes
+S0028,Mechanical,2,Yes
+S0475,Computer Science,2,Yes
+S0251,Mechanical,3,Yes
+S0357,Computer Science,2,Yes
+S0178,Computer Science,2,Yes
+S0188,Mechanical,2,No
+S0149,Commerce,1,No
+S0240,Computer Science,1,No
+S0457,Computer Science,2,No
+S0454,Computer Science,2,No
+S0433,Commerce,2,No
+S0159, Mechanical ,1,No
+S0144,Commerce,3,No
+S0274,Computer Science,3,No
+S0060,Arts,3,Yes
+S0203,Commerce,3,No
+S0423,Computer Science,2,No
+S0209, Commerce ,1,Yes
+S0464,Commerce,1,Yes
+S0150,Arts,3,Yes
+S0124,Commerce,3,No
+S0312,Mechanical,1,No
+S0017,Commerce,3,Yes
+S0225,Mechanical,3,Yes
+S0458,Computer Science,3,Yes
+S0230,Mechanical,2,Yes
+S0309,COMPUTER SCIENCE,3,No
+S0480,Commerce,1,Yes
+S0445,Commerce,3,No
+S0344,Computer Science,3,No
+S0403, Arts ,3,No
+S0098,Arts,2,No
+S0126,Computer Science,3,No
+S0062,Mechanical,2,No
+S0082,Commerce,1,No
+S0091,Commerce,1,No
+S0325,Computer Science,1,No
+S0386, Arts ,1,Yes
+S0057,Arts,3,Yes
+S0020,Commerce,3,Yes
+S0087,Arts,3,No
+S0327,Computer Science,2,No
+S0247, Computer Science ,2,Yes
+S0138,Mechanical,2,Yes
+S0317,Commerce,2,Yes
+S0035,Computer Science,1,No
+S0297,Commerce,3,Yes
+S0139,Computer Science,3,Yes
+S0255,Computer Science,3,No
+S0077,Commerce,1,No
+S0448,Commerce,3,No
+S0027,Computer Science,3,No
+S0289,Computer Science,2,Yes
+S0044,MECHANICAL,2,Yes
+S0097,Commerce,3,Yes
+S0084,Commerce,1,No
+S0253,Commerce,1,Yes
+S0367, Computer Science ,3,No
+S0362,Computer Science,3,No
+S0186,Commerce,3,No
+S0074,Commerce,3,Yes
+S0374,Arts,3,No
+S0249,Computer Science,2,No
+S0407,COMPUTER SCIENCE,1,No
+S0402,Mechanical,3,Yes
+S0248,Computer Science,2,Yes
+S0393,Mechanical,3,No
+S0234,Arts,2,No
+S0272,Computer Science,3,Yes
+S0435, Commerce ,2,No
+S0137,Mechanical,3,Yes
+S0431,Computer Science,3,No
+S0296,Arts,3,Yes
+S0050,Arts,2,No
+S0208,Commerce,2,Yes
+S0032,Arts,3,Yes
+S0492,Commerce,3,No
+S0133,Computer Science,2,No
+S0051, Commerce ,1,No
+S0239,Mechanical,1,Yes
+S0053,Commerce,3,No
+S0081,Commerce,3,No
+S0451,Mechanical,2,No
+S0032,Arts,3,Yes
+S0122,Commerce,2,No
+S0212,Commerce,1,No
+S0352, Computer Science ,3,Yes
+S0455,Computer Science,3,No
+S0303,Arts,2,Yes
+S0197,Computer Science,2,No
+S0089,Computer Science,1,No
+S0326,Commerce,2,No
+S0324,Computer Science,1,No
+S0256,Commerce,3,No
+S0381,Mechanical,3,No
+S0059,Commerce,2,No
+S0034,Commerce,3,Yes
+S0039,Arts,2,Yes
+S0360,Computer Science,2,No
+S0052,Mechanical,1,Yes
+S0364,Commerce,1,Yes
+S0427,Mechanical,1,No
+S0261,Computer Science,2,Yes
+S0103,Computer Science,2,No
+S0196,Arts,1,Yes
+S0168,Arts,3,No
+S0294,Commerce,3,No
+S0117,Arts,3,Yes
+S0125,Commerce,3,No
+S0405,Mechanical,2,No
+S0219, Arts ,2,No
+S0288, Computer Science ,1,Yes
+S0320,COMMERCE,3,No
+S0048,Mechanical,1,Yes
+S0214, Computer Science ,1,No
+S0048,Mechanical,1,Yes
+S0096,Commerce,1,Yes
+S0434, Arts ,2,No
+S0163,Computer Science,1,No
+S0264,Computer Science,2,No
+S0361,Commerce,2,No
+S0076,Commerce,2,No
+S0467,Mechanical,1,Yes
+S0300,Computer Science,1,No
+S0023,Mechanical,3,Yes
+S0073,Mechanical,2,Yes
+S0494,Computer Science,3,No
+S0016,Mechanical,2,No
+S0169,Commerce,3,No

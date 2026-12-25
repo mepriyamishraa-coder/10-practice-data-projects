@@ -1,0 +1,6 @@
+downtime_reason,downtime_minutes,share_pct,running_pct
+Machine breakdown,68543,41.8,41.8
+Material shortage,32826,20.0,61.8
+Operator not available,14652,8.9,100.0
+Power cut,17635,10.7,91.1
+Tool change,30433,18.5,80.3

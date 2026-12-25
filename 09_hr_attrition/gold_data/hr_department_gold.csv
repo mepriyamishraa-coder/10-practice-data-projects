@@ -1,0 +1,6 @@
+department,start_headcount,end_headcount,exits,attrition_pct
+Finance,35,40,2,5.3
+HR,21,23,2,9.1
+IT,79,77,14,17.9
+Operations,101,113,16,15.0
+Sales,116,87,46,45.3

@@ -1,0 +1,257 @@
+client_id,risk_profile,city,advisor_id
+F0054,Medium,Jaipur,A1
+F0206,High,Noida,A3
+F0036,Low,Jaipur,A1
+F0011,High,Jaipur,A3
+F0189, Low ,Noida,A2
+F0031,Low,Delhi,A3
+F0161,Low,Delhi,A2
+F0127,High,Gurugram,A3
+F0241,High,Gurugram,A3
+F0014,Low,Delhi,A2
+F0004,Medium,Jaipur,A3
+F0112, Medium ,Jaipur,A3
+F0185, Low ,Delhi,A2
+F0042,Medium,Jaipur,A1
+F0248,Medium,Noida,A1
+F0086,Medium,Gurugram,A1
+F0067,High,Gurugram,A1
+F0157,Low,Jaipur,A3
+F0065,Medium,Gurugram,A1
+F0142,Medium,Jaipur,A3
+F0075, Medium ,Delhi,A3
+F0230,Low,Noida,A2
+F0235,High,Gurugram,A3
+F0095,Medium,Gurugram,A1
+F0166,MEDIUM,Noida,A1
+F0132,Low,Noida,A2
+F0055,Medium,Delhi,A3
+F0134,Medium,Jaipur,A3
+F0129,Medium,Noida,A3
+F0159,Low,Noida,A2
+F0025,MEDIUM,Jaipur,A1
+F0131, High ,Delhi,A1
+F0066,High,Jaipur,A3
+F0218, High ,Jaipur,A3
+F0123,Medium,Noida,A1
+F0021,Medium,Delhi,A2
+F0029,Low,Delhi,A2
+F0180,Medium,Gurugram,A2
+F0092,Low,Gurugram,A2
+F0140,Medium,Delhi,A1
+F0128,High,Noida,A2
+F0231,Medium,Jaipur,A3
+F0225, Medium ,Gurugram,A1
+F0224,High,Delhi,A2
+F0024, Medium ,Jaipur,A3
+F0170,Low,Noida,A2
+F0167, Medium ,Jaipur,A1
+F0015,High,Gurugram,A2
+F0030, High ,Delhi,A1
+F0192,Medium,Gurugram,A2
+F0019, High ,Gurugram,A2
+F0200, Low ,Noida,A2
+F0216,High,Delhi,A2
+F0100,MEDIUM,Noida,A2
+F0026,High,Noida,A2
+F0085,LOW,Jaipur,A2
+F0094,Low,Delhi,A3
+F0078,Low,Noida,A1
+F0153,MEDIUM,Gurugram,A2
+F0184,High,Delhi,A3
+F0246,High,Delhi,A3
+F0226,Medium,Gurugram,A1
+F0172,MEDIUM,Delhi,A2
+F0072,Low,Noida,A3
+F0045,High,Noida,A1
+F0007,Medium,Jaipur,A2
+F0013,Low,Delhi,A1
+F0173,Medium,Noida,A2
+F0006,Medium,Delhi,A1
+F0090,High,Noida,A1
+F0003, Medium ,Jaipur,A2
+F0221, Medium ,Gurugram,A2
+F0148,Medium,Delhi,A1
+F0115,MEDIUM,Gurugram,A3
+F0119,HIGH,Noida,A1
+F0113,Low,Noida,A2
+F0202,High,Delhi,A2
+F0110,Low,Delhi,A2
+F0135,HIGH,Gurugram,A3
+F0229,Low,Noida,A2
+F0152,Medium,Noida,A2
+F0091,Medium,Gurugram,A1
+F0121,Low,Gurugram,A1
+F0010,Low,Noida,A1
+F0114,High,Delhi,A1
+F0231,Medium,Jaipur,A3
+F0046,HIGH,Jaipur,A3
+F0213,HIGH,Jaipur,A2
+F0176,High,Noida,A1
+F0250,High,Delhi,A1
+F0154,Low,Gurugram,A2
+F0049,Medium,Jaipur,A3
+F0043,LOW,Gurugram,A1
+F0102,High,Jaipur,A1
+F0181,Medium,Delhi,A1
+F0242,Medium,Delhi,A3
+F0058,Medium,Jaipur,A3
+F0234,Low,Gurugram,A2
+F0155,Medium,Jaipur,A2
+F0080,Medium,Gurugram,A1
+F0116,Medium,Delhi,A3
+F0210,Low,Noida,A2
+F0247, High ,Gurugram,A3
+F0250,High,Delhi,A1
+F0156,Medium,Gurugram,A2
+F0220,Low,Gurugram,A3
+F0160,Medium,Jaipur,A2
+F0002,High,Jaipur,A1
+F0012,Medium,Jaipur,A3
+F0162,High,Jaipur,A1
+F0177,Medium,Gurugram,A2
+F0228, Low ,Noida,A2
+F0009,Medium,Noida,A2
+F0233,Low,Gurugram,A1
+F0227,Medium,Delhi,A3
+F0145,Low,Delhi,A1
+F0190,Medium,Noida,A2
+F0143,Medium,Jaipur,A1
+F0183,High,Gurugram,A3
+F0107,Low,Gurugram,A1
+F0222,High,Jaipur,A1
+F0099,Medium,Delhi,A2
+F0223,Medium,Delhi,A3
+F0158,High,Noida,A2
+F0022,High,Delhi,A2
+F0162,High,Jaipur,A1
+F0120,Low,Noida,A2
+F0187,Low,Jaipur,A3
+F0215,HIGH,Noida,A2
+F0141,Low,Delhi,A3
+F0079,High,Gurugram,A2
+F0194, Low ,Gurugram,A3
+F0217,Low,Noida,A3
+F0109,Low,Jaipur,A1
+F0182,Low,Jaipur,A3
+F0204,High,Noida,A2
+F0174,HIGH,Gurugram,A2
+F0083,MEDIUM,Delhi,A1
+F0136,Medium,Jaipur,A3
+F0207,Low,Noida,A3
+F0191,Low,Noida,A1
+F0243,Medium,Jaipur,A3
+F0165,LOW,Jaipur,A3
+F0037,Low,Delhi,A2
+F0093,High,Noida,A1
+F0063,Medium,Gurugram,A3
+F0001,Medium,Noida,A3
+F0028,High,Jaipur,A1
+F0101,Medium,Delhi,A1
+F0237,Medium,Gurugram,A3
+F0208,High,Delhi,A2
+F0203, Low ,Delhi,A1
+F0193,High,Gurugram,A3
+F0144,Low,Noida,A1
+F0018,Low,Jaipur,A2
+F0060,Medium,Jaipur,A1
+F0245, High ,Noida,A2
+F0164,Low,Delhi,A1
+F0150,Medium,Noida,A3
+F0124,High,Jaipur,A1
+F0056,MEDIUM,Jaipur,A1
+F0017,MEDIUM,Gurugram,A2
+F0209, High ,Jaipur,A1
+F0188,High,Gurugram,A1
+F0232,Medium,Gurugram,A2
+F0088,Medium,Gurugram,A2
+F0147,Medium,Noida,A3
+F0098,High,Delhi,A2
+F0126,High,Jaipur,A3
+F0062,High,Delhi,A1
+F0082,HIGH,Jaipur,A2
+F0225, Medium ,Gurugram,A1
+F0069,Medium,Noida,A3
+F0130,High,Delhi,A3
+F0057,Medium,Gurugram,A3
+F0020,Low,Gurugram,A2
+F0087,Low,Delhi,A1
+F0071,High,Gurugram,A2
+F0138,High,Noida,A1
+F0061,High,Gurugram,A1
+F0035,Medium,Noida,A3
+F0041,HIGH,Noida,A3
+F0139, Medium ,Gurugram,A1
+F0077,Medium,Delhi,A2
+F0198,High,Gurugram,A1
+F0027,Medium,Jaipur,A3
+F0033,Medium,Jaipur,A2
+F0068,High,Noida,A2
+F0097,Low,Noida,A3
+F0084,Medium,Noida,A1
+F0111,Medium,Noida,A2
+F0106,Low,Delhi,A1
+F0186, Low ,Jaipur,A2
+F0074,Low,Gurugram,A2
+F0118,Medium,Delhi,A1
+F0151, Medium ,Noida,A3
+F0146,High,Gurugram,A2
+F0201,LOW,Jaipur,A1
+F0092,Low,Gurugram,A2
+F0179,Low,Gurugram,A3
+F0137,High,Delhi,A2
+F0175,HIGH,Gurugram,A3
+F0040, Medium ,Delhi,A1
+F0050,Medium,Jaipur,A2
+F0240,Medium,Jaipur,A3
+F0133, Medium ,Noida,A2
+F0051,Low,Jaipur,A3
+F0205,Low,Noida,A1
+F0053,High,Gurugram,A2
+F0081,Low,Noida,A1
+F0195,Medium,Noida,A1
+F0239,LOW,Delhi,A1
+F0122,Medium,Noida,A2
+F0212,High,Jaipur,A3
+F0244,Low,Gurugram,A2
+F0199,Medium,Noida,A3
+F0047, Medium ,Delhi,A1
+F0197,MEDIUM,Jaipur,A2
+F0089, Medium ,Jaipur,A1
+F0070, Medium ,Noida,A2
+F0068,High,Noida,A2
+F0236,LOW,Noida,A2
+F0059,Medium,Gurugram,A3
+F0034,High,Delhi,A1
+F0039,Low,Noida,A2
+F0104,High,Noida,A2
+F0052,Medium,Jaipur,A1
+F0108,Medium,Jaipur,A2
+F0171,High,Delhi,A3
+F0005,High,Gurugram,A2
+F0103,High,Jaipur,A3
+F0196,MEDIUM,Gurugram,A2
+F0168,Low,Noida,A3
+F0038,High,Gurugram,A3
+F0117,Low,Noida,A2
+F0125,Medium,Delhi,A1
+F0149,High,Noida,A3
+F0219,Low,Delhi,A3
+F0032,Medium,Noida,A2
+F0064,Medium,Jaipur,A2
+F0048,Low,Delhi,A1
+F0214,Medium,Delhi,A2
+F0249,MEDIUM,Jaipur,A2
+F0096,MEDIUM,Jaipur,A1
+F0178,Medium,Delhi,A2
+F0163,Low,Noida,A3
+F0008,High,Jaipur,A1
+F0105,Low,Noida,A3
+F0076,Medium,Delhi,A3
+F0211,High,Delhi,A2
+F0044,High,Jaipur,A2
+F0023,Medium,Jaipur,A1
+F0073,Medium,Noida,A1
+F0238,Medium,Delhi,A3
+F0016,Low,Gurugram,A3
+F0169,High,Jaipur,A3

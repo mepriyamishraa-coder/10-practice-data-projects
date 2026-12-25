@@ -1,0 +1,21 @@
+route,origin,destination,delivered,average_days,on_time_pct
+Bengaluru to Chennai,Bengaluru,Chennai,118,2.9,96.6
+Bengaluru to Delhi,Bengaluru,Delhi,114,2.8,97.4
+Bengaluru to Kolkata,Bengaluru,Kolkata,118,4.1,58.5
+Bengaluru to Mumbai,Bengaluru,Mumbai,129,2.7,96.9
+Chennai to Bengaluru,Chennai,Bengaluru,126,3.3,86.5
+Chennai to Delhi,Chennai,Delhi,116,3.7,79.3
+Chennai to Kolkata,Chennai,Kolkata,128,4.8,38.3
+Chennai to Mumbai,Chennai,Mumbai,124,3.6,84.7
+Delhi to Bengaluru,Delhi,Bengaluru,111,3.0,95.5
+Delhi to Chennai,Delhi,Chennai,114,2.9,95.6
+Delhi to Kolkata,Delhi,Kolkata,130,4.4,54.6
+Delhi to Mumbai,Delhi,Mumbai,129,3.1,98.4
+Kolkata to Bengaluru,Kolkata,Bengaluru,117,2.9,94.9
+Kolkata to Chennai,Kolkata,Chennai,140,2.9,96.4
+Kolkata to Delhi,Kolkata,Delhi,145,2.9,95.2
+Kolkata to Mumbai,Kolkata,Mumbai,114,2.8,92.1
+Mumbai to Bengaluru,Mumbai,Bengaluru,128,3.2,89.8
+Mumbai to Chennai,Mumbai,Chennai,117,2.8,97.4
+Mumbai to Delhi,Mumbai,Delhi,118,3.1,94.1
+Mumbai to Kolkata,Mumbai,Kolkata,115,4.1,69.6

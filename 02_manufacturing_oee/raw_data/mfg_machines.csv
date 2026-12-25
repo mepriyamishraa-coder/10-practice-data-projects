@@ -1,0 +1,9 @@
+machine_id,machine_type,line,ideal_units_per_hour
+M01,Cutting,Line A,60
+M02,Cutting,Line B,60
+M03,Drilling,Line A,45
+M04,Drilling,Line B,45
+M05,Welding,Line A,30
+M06,Welding,Line B,30
+M07,Packing,Line A,90
+M08,Packing,Line B,90

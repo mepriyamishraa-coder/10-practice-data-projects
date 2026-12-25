@@ -1,0 +1,21 @@
+product_id,product_name,category,price
+P001,Earbuds,Electronics,2290
+P002,Smart Watch,Electronics,2780
+P003,Power Bank,Electronics,1770
+P004,Bluetooth Speaker,Electronics,1870
+P005,Keyboard,Electronics,2530
+P006,Kurti,Fashion,1160
+P007,Jeans,Fashion,1390
+P008,Sneakers,Fashion,1120
+P009,Jacket,Fashion,870
+P010,Handbag,Fashion,1400
+P011,Bedsheet,Home,650
+P012,Lamp,Home,700
+P013,Cookware Set,Home,1050
+P014,Curtains,Home,1150
+P015,Wall Clock,Home,1260
+P016,Face Wash,Beauty,300
+P017,Sunscreen,Beauty,240
+P018,Lipstick,Beauty,510
+P019,Hair Oil,Beauty,260
+P020,Perfume,Beauty,270

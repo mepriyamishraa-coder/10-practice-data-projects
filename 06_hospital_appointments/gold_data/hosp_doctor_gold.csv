@@ -1,0 +1,13 @@
+doctor_id,department,appointments,no_show_pct,average_wait_minutes
+DR01,General,497,10.1,33.7
+DR02,General,523,10.7,33.6
+DR03,General,493,11.4,32.5
+DR04,Orthopedic,470,8.9,40.8
+DR05,Orthopedic,507,11.0,40.4
+DR06,Cardiology,502,10.6,29.4
+DR07,Cardiology,514,11.1,29.1
+DR08,Children,487,11.7,23.4
+DR09,Children,511,12.3,23.8
+DR10,Skin,532,11.7,21.2
+DR11,Skin,495,12.5,21.0
+DR12,Eye,469,10.4,25.0
